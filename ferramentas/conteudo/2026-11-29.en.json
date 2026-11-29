@@ -1,0 +1,927 @@
+{
+ "data": "2026-11-29",
+ "numero": "037",
+ "tipo": "semanal",
+ "resumo": "The week in which the 2027 budget was approved and promptly challenged by the Government itself, European leaders left Brussels without a deal on the common budget, Jensen Huang returned to Nvidia and Spain went to the polls.",
+ "em_2_minutos": [
+  {
+   "texto": "The 2027 budget passed thanks to the Socialists' abstention, but Montenegro says he will not apply zero VAT on a food basket or other opposition measures; Parliament debates the issue on Thursday 3 December.",
+   "destaque": 1
+  },
+  {
+   "texto": "After almost 15 hours, the 27 left Brussels without a deal on the EU budget to 2034; they will try again on 17 and 18 December. Spain's Pablo Hernández de Cos was chosen to head the ECB.",
+   "destaque": 2
+  },
+  {
+   "texto": "Spain votes today in a snap general election. Polls gave victory to Feijóo's PP, without an absolute majority, and a sharply rising Vox; the first results come in at the end of the day.",
+   "destaque": 3
+  },
+  {
+   "texto": "Nvidia reinstated Jensen Huang as chief executive and its shares rose more than 30% in a day; on Thursday, Huang testifies in public before the US Senate.",
+   "destaque": 4
+  },
+  {
+   "texto": "In the Gulf, the US disabled another ship trying to break the blockade of Iranian ports, and a drone attack in Kuwait killed two Italian technicians; Iran denies being behind it.",
+   "destaque": 5
+  },
+  {
+   "texto": "China's space station welcomed its first foreign astronaut, Pakistan's Muhammad Zeeshan Ali, who is due back on Earth in the next few days.",
+   "destaque": 10
+  }
+ ],
+ "destaques": [
+  {
+   "titulo": "2027 budget passed thanks to the Socialists' abstention, but Montenegro refuses to apply zero VAT and other opposition measures",
+   "seccao": "portugal",
+   "data": "2026-11-24",
+   "estado": "Fact: approved on 24 Nov · refusal of zero VAT is the Government's position · urgent debate on 3 Dec · President has not yet decided",
+   "texto": [
+    "Portugal has a budget for 2027, but the argument over what is in it is far from over. Luís Montenegro's government's proposal was approved on Tuesday 24 November, with votes in favour from the PSD and CDS-PP and abstentions from the PS (Socialists) and JPP. Chega, IL, Livre, PCP, BE and PAN voted against. The catch: during the article-by-article stage, the PS and the radical-right Chega joined forces to pass 273 opposition proposals, including three months of zero VAT on a basket of essential foods and a freeze on university tuition fees.",
+    "On Wednesday night, in RTP's «Grande Entrevista», Montenegro said the Government «will not carry out what it is not obliged to do». It will not draw up the list of zero-VAT foods, which he called a «merely symbolic» measure, nor make the pension bonus permanent. The argument is that these provisions are recommendations, because Parliament cannot force the Government to legislate. According to the Finance Ministry, the opposition's changes are worth around €800 million and would turn a small surplus into a deficit of 0.2% of GDP.",
+    "The opposition spoke of «disrespect» for Parliament. On Thursday, Montenegro said he would not ask the Constitutional Court to rule, and Chega requested an urgent debate, scheduled for 3 December. The President, António José Seguro, acknowledged a «difference of interpretation» and asked the Government and Parliament to resolve it. Once he receives the bill, he has eight days to decide whether to ask the Constitutional Court for a preventive review."
+   ],
+   "desenvolvimento": "On 27 November, Chega tabled a bill to apply zero VAT from 1 January to 31 March 2027 to the same basket as in 2023, with the list of products set in the law itself, according to Observador and Lusa. The PS parliamentary leader, Eurico Brilhante Dias, said the PS will not back it, because it believes the Government should define the basket. On Saturday 28, in Coimbra, PS leader José Luís Carneiro said the prime minister «must comply with the law» and that the PS will wait for the President's decision. PSD secretary-general Hugo Soares repeated that «there is no political crisis». The urgent debate is on Parliament's agenda for Thursday 3 December at 3pm.",
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Approval and votes confirmed by RTP, ECO and Renascença; Montenegro's interview by RTP, Observador and Público. Chega's bill confirmed by Observador and ZAP (both with Lusa); Carneiro's statements on 28 Nov by RTP and Observador. Brilhante Dias's position was only found in Rádio Observador's news bulletin. The debate date was confirmed on Parliament's official agenda."
+   },
+   "fontes": [
+    {
+     "nome": "RTP – budget approved (24 Nov)",
+     "url": "https://www.rtp.pt/noticias/politica/proposta-de-orcamento-do-estado-para-2027-aprovada-em-votacao-final-global_e1781227"
+    },
+    {
+     "nome": "ECO (24 Nov)",
+     "url": "https://eco.sapo.pt/2026/11/24/orcamento-do-estado-para-2027-aprovado-em-votacao-final-gracas-a-abstencao-do-ps/"
+    },
+    {
+     "nome": "RTP – Grande Entrevista (25 Nov)",
+     "url": "https://www.rtp.pt/noticias/mundo/luis-montenegro-da-entrevista-em-exclusivo-a-rtp_n1781639"
+    },
+    {
+     "nome": "Público (25 Nov)",
+     "url": "https://www.publico.pt/2026/11/25/politica/noticia/montenegro-nao-vai-implementar-medida-iva-zero-decidida-parlamento-2196331"
+    },
+    {
+     "nome": "RTP – urgent debate on 3 December (26 Nov)",
+     "url": "https://www.rtp.pt/noticias/politica/oe2027-debate-de-urgencia-requerido-pelo-chega-marcado-para-3-de-dezembro_e1781811"
+    },
+    {
+     "nome": "Observador – Chega's bill (27 Nov)",
+     "url": "https://observador.pt/2026/11/27/iva-zero-nos-alimentos-chega-desafia-montenegro-com-projeto-de-lei-e-convida-ps-a-viabiliza-lo/"
+    },
+    {
+     "nome": "ZAP / Lusa (28 Nov)",
+     "url": "https://zap.aeiou.pt/chega-iva-zero-idade-reforma-778432"
+    },
+    {
+     "nome": "RTP – Carneiro in Coimbra (28 Nov)",
+     "url": "https://www.rtp.pt/noticias/politica/primeiro-ministro-deve-cumprir-a-lei-ps-vai-aguardar-pela-decisao-de-seguro-sobre-orcamento-do-estado_n1782231"
+    },
+    {
+     "nome": "Observador – Carneiro (28 Nov)",
+     "url": "https://observador.pt/2026/11/28/carneiro-diz-que-montenegro-tem-de-cumprir-a-lei-e-pede-intervencao-de-seguro"
+    },
+    {
+     "nome": "Diário de Viseu – Hugo Soares (28 Nov)",
+     "url": "https://www.diarioviseu.pt/2026/11/28/hugo-soares-acusa-andre-ventura-de-criar-truques-para-esconder-trapalhadas-do-orcamento-deestado/"
+    },
+    {
+     "nome": "Rádio Observador via KioskNews (27 Nov)",
+     "url": "https://kiosknews.app/article/8d7f83dad4d05ceb"
+    },
+    {
+     "nome": "Portuguese Parliament agenda",
+     "url": "https://agenda.parlamento.pt/Index?handler=SectionContents"
+    }
+   ],
+   "edicao": "2026-11-25",
+   "noticia": 13,
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Façade of São Bento Palace in Lisbon, home of the Assembleia da República (Portugal's parliament)",
+    "legenda": "São Bento Palace, home of Portugal's parliament, where the 2027 budget was approved (archive photo; does not show the vote)"
+   }
+  },
+  {
+   "titulo": "EU summit ends with no deal on the budget to 2034; Hernández de Cos chosen to head the ECB",
+   "seccao": "mundo",
+   "data": "2026-11-26",
+   "estado": "Fact: no budget deal · new summit on 17–18 Dec · ECB: political choice, formal appointment in December",
+   "texto": [
+    "The 27 European Union leaders left Brussels without a deal on the long-term budget for 2028–2034. The extraordinary summit began on Thursday 26 November and ended in the early hours, after almost 15 hours. The second day was cancelled. «We have not reached an agreement», admitted European Council President António Costa.",
+    "On the table was Costa's compromise proposal, around 10% below the almost €2 trillion requested by the European Commission. For some it is too much, for others too little. Seven countries that pay in more than they get back, including Germany, the Netherlands and Sweden, want bigger cuts and refused the small-group meetings Costa organised. French President Emmanuel Macron called the cuts a «strategic mistake». Luís Montenegro said the proposal is «still not enough» without guarantees for cohesion funds and for the Azores and Madeira. The €45 billion loan to Ukraine for 2027 was also left unsettled.",
+    "One decision was taken: eurozone leaders chose Spain's Pablo Hernández de Cos, former governor of the Bank of Spain, to succeed Christine Lagarde as President of the European Central Bank (ECB). Lagarde leaves in February 2027. The appointment still has to be formalised."
+   ],
+   "desenvolvimento": "Costa says the summit helped set out «the parameters» of a possible deal in December. The next European Council is scheduled for 17 and 18 December, according to Il Sole 24 Ore and bne IntelliNews; Hernández de Cos's formal appointment should also take place then, after opinions from the European Parliament and the ECB. Expectations are low: Italy's Giorgia Meloni said «the date cannot become more important than the content», and Hungary's Péter Magyar spoke of «zero chance» of a deal before Christmas, according to Eunews.",
+   "verificacao": {
+    "independentes": 2,
+    "nota": "End of the summit without a deal confirmed by Jornal de Negócios, Eunews and Euronews; choice of Hernández de Cos by Euronews, Correio da Manhã and The Guardian (via AOL). The 17–18 December date was confirmed by Il Sole 24 Ore and bne IntelliNews. Positions on the Ukraine loan come mainly from EUalive and bne IntelliNews."
+   },
+   "fontes": [
+    {
+     "nome": "Jornal de Negócios (27 Nov)",
+     "url": "https://www.jornaldenegocios.pt/economia/europa/uniao-europeia/detalhe/reuniao-sobre-orcamento-da-ue-termina-sem-acordo-mas-costa-espera-aval-em-dezembro"
+    },
+    {
+     "nome": "Eunews (27 Nov)",
+     "url": "https://www.eunews.it/en/2026/11/27/eu-multiannual-budget-no-deal-costa-cancels-second-day-of-summit/"
+    },
+    {
+     "nome": "Euronews (27 Nov)",
+     "url": "https://www.euronews.com/2026/11/27/a-lot-of-political-theatre-eu-summit-ends-in-disarray-as-leaders-cling-to-red-lines"
+    },
+    {
+     "nome": "EUalive (27 Nov)",
+     "url": "https://eualive.net/eu-leaders-end-marathon-summit-without-budget-deal-pushing-crunch-talks-to-december/"
+    },
+    {
+     "nome": "Observador – Montenegro (26 Nov)",
+     "url": "https://observador.pt/2026/11/26/montenegro-proposta-de-costa-para-orcamento-comunitario-ainda-nao-e-suficiente/"
+    },
+    {
+     "nome": "Euronews – ECB (26 Nov)",
+     "url": "https://www.euronews.com/2026/11/26/eurozone-leaders-back-hernandez-de-cos-to-succeed-lagarde-at-ecb"
+    },
+    {
+     "nome": "The Guardian via AOL (27 Nov)",
+     "url": "https://www.aol.com/articles/spain-pablo-hern-ndez-cos-175054000.html"
+    },
+    {
+     "nome": "Il Sole 24 Ore (27 Nov)",
+     "url": "https://en.ilsole24ore.com/art/the-budget-is-dividing-europe-but-costa-insists-an-agreement-is-needed-in-december-AJbRxPUC"
+    },
+    {
+     "nome": "bne IntelliNews via Yahoo (27 Nov)",
+     "url": "https://www.yahoo.com/news/politics/articles/eu-summit-breaks-without-budget-103628690.html"
+    }
+   ],
+   "edicao": "2026-11-27",
+   "noticia": 9,
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "The Europa building, seat of the European Council, in Brussels",
+    "legenda": "The Europa building in Brussels, where EU leaders meet (archive photo; does not show the summit)"
+   }
+  },
+  {
+   "titulo": "Spain votes today in a snap election: polls gave the PP victory without a majority and a sharply rising Vox",
+   "seccao": "mundo",
+   "data": "2026-11-29",
+   "estado": "Fact: voting under way today · PP win and PP–Vox majority were poll forecasts · results at the end of the day",
+   "texto": [
+    "Spaniards are electing a new parliament today, Sunday 29 November, in a snap general election. Polling stations opened at 9am (8am Lisbon time) and close at 8pm (7pm Lisbon time). Some 38.6 million voters are called to the polls, 2.7 million of them living abroad, according to the newspaper Demócrata. Results start to be published in real time at 9pm Madrid time (8pm Lisbon time).",
+    "Socialist Prime Minister Pedro Sánchez called the election on 5 October, two days after parliament rejected decrees on housing, Spaniards' main concern. The polling average cited by Observador a week before the vote gave around 31% to Alberto Núñez Feijóo's People's Party (PP, centre-right), around 28% to Sánchez's PSOE and close to 19% to the far-right Vox, which would almost double its seats. Together, PP and Vox would pass the 176-seat majority in the 350-seat chamber. These are forecasts, not results: the gap between PP and PSOE narrowed during the campaign.",
+    "Feijóo has already said he would govern with Vox, with «red lines». Sánchez closed his campaign in Madrid saying he can still win. If no candidate wins the confidence of parliament within two months of the first vote, there will be a fresh election."
+   ],
+   "desenvolvimento": "At the time this issue went to press, voting was under way and there were no turnout figures yet. The Spanish government releases 2pm turnout at 2.30pm Madrid time (1.30pm Lisbon time) and 6pm turnout at 6.30pm, and expects to speak about the provisional results at around 10.30pm Madrid time, according to PressDigital. Votes from Spaniards living abroad only enter the general count, from 4 to 7 December, so some seats may still change after tonight.",
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Date, times and campaign context confirmed by RTP, Observador, Euronews and the Spanish government's official page (La Moncloa). The number of voters and the counting of votes from abroad are only in Demócrata; the times of the government's briefings only in PressDigital."
+   },
+   "fontes": [
+    {
+     "nome": "La Moncloa – guide to the 29N election",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/paginas/guia-dudas-elecciones-generales-29n.aspx"
+    },
+    {
+     "nome": "Demócrata (29 Nov)",
+     "url": "https://www.democrata.es/elecciones-generales-espana/abren-colegios-electorales-29n-con-386-millones-votantes-convocados-mas-16-millones-participan-por-primera-vez/"
+    },
+    {
+     "nome": "PressDigital (29 Nov)",
+     "url": "https://www.pressdigital.es/articulo/politica/2026-11-29/6113189-gobierno-dara-datos-participacion-1400-1800"
+    },
+    {
+     "nome": "RTP (27 Nov)",
+     "url": "https://www.rtp.pt/noticias/mundo/eleicoes-em-espanha-sanchez-confiante-na-vitoria-apesar-de-sondagens-desfavoraveis_n1782171"
+    },
+    {
+     "nome": "Observador – polls (22 Nov)",
+     "url": "https://observador.pt/2026/11/22/sondagens-anunciam-governo-pp-vox-a-uma-semana-de-legislativas-ideologicas-em-espanha/"
+    },
+    {
+     "nome": "Euronews (27 Nov)",
+     "url": "https://www.euronews.com/2026/11/27/spain-general-election-is-vox-set-to-be-the-kingmaker-and-how-crucial-is-the-housing-issue"
+    },
+    {
+     "nome": "Observador – Feijóo and Vox (8 Nov)",
+     "url": "https://observador.pt/2026/11/08/nao-depende-de-mim-com-linhas-vermelhas-e-acordos-claros-feijoo-admite-coligacao-de-governo-com-o-vox/"
+    }
+   ],
+   "edicao": "2026-11-28",
+   "noticia": 9,
+   "imagem": {
+    "commons": "Pedro Sánchez se reúne con el presidente nacional del Partido Popular, Alberto Núñez Feijóo (4).jpg",
+    "tipo": "arquivo",
+    "alt": "Pedro Sánchez and Alberto Núñez Feijóo at a meeting in the Moncloa Palace, Madrid",
+    "legenda": "Pedro Sánchez receives Alberto Núñez Feijóo at the Moncloa at an earlier meeting (archive photo; does not show the campaign or the vote)"
+   }
+  },
+  {
+   "titulo": "Nvidia U-turn: Jensen Huang returns as chief executive and shares jump more than 30% in a day",
+   "seccao": "tecnologia",
+   "data": "2026-11-23",
+   "estado": "Fact: reinstatement decided by the board on 23 Nov · Trump says he «convinced» the board · internal investigation continues",
+   "texto": [
+    "Jensen Huang is back at Nvidia, the biggest maker of chips for artificial intelligence (AI). On Monday 23 November, the board unanimously decided to reinstate the founder as chief executive, with immediate effect. The previous weekend, the same board was saying it would not take him back. Huang had left this month after admitting a relationship with a former executive at a customer in Singapore who, according to the New York Times, was in contact with Chinese intelligence.",
+    "Nvidia says that, after hearing from senior US government officials, it concluded that Huang's return poses no national security risk. Donald Trump said he «convinced» the board. The market reacted strongly: the shares rose more than 30% during the session, after a week in which the company had lost more than 20%. A committee of independent directors is still investigating whether Huang was targeted by foreign espionage."
+   ],
+   "desenvolvimento": "On Friday 27, Bloomberg revealed documents showing that servers with Blackwell chips, which cannot be sold to China without a licence, are in a data centre in Shanghai; one of them was pledged as collateral for a loan of around $14 million. It is not known who took them there. Next week, Huang gives a closed-door interview to three House committees (1 December) and testifies in public before the Senate Banking Committee on Thursday 3 at 3pm Lisbon time, alongside Commerce Secretary Howard Lutnick, according to Just the News, CBS and Fortune. Fortune also cites the Washington Post, which says Nvidia donated $25 million to the new White House ballroom; it was not possible to read the original article.",
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Reinstatement confirmed by Nvidia's filing with the SEC, Fox Business and Yahoo Finance. The Shanghai story has a single primary source (Bloomberg), read through Tom's Hardware and The Next Web. The congressional schedule was confirmed by three sources; the ballroom donation was only found in Fortune, citing the Washington Post."
+   },
+   "fontes": [
+    {
+     "nome": "Nvidia – SEC filing (23 Nov)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
+    },
+    {
+     "nome": "Fox Business (23 Nov)",
+     "url": "https://www.foxbusiness.com/markets/nvidia-reinstates-jensen-huang-ceo"
+    },
+    {
+     "nome": "Yahoo Finance (23 Nov)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-surge-over-30-183222460.html"
+    },
+    {
+     "nome": "Tom's Hardware (28 Nov)",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang"
+    },
+    {
+     "nome": "The Next Web (27 Nov)",
+     "url": "https://thenextweb.com/news/nvidia-blackwell-chips-alice-huang-shanghai-data-centre-bloomberg"
+    },
+    {
+     "nome": "Just the News (23 Nov)",
+     "url": "https://justthenews.com/government/congress/senate-banking-committee-schedules-jensen-huang-testimony-december-3"
+    },
+    {
+     "nome": "CBS News (23 Nov)",
+     "url": "https://www.cbsnews.com/news/jensen-huang-congress-reinstatement-nvidia/"
+    },
+    {
+     "nome": "Fortune (28 Nov)",
+     "url": "https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/"
+    }
+   ],
+   "edicao": "2026-11-24",
+   "noticia": 7
+  },
+  {
+   "titulo": "Gulf: US disables another ship trying to break the Iran blockade, and drones kill two Italian technicians in Kuwait",
+   "seccao": "mundo",
+   "data": "2026-11-26",
+   "estado": "Facts: ship disabled and deaths in Kuwait · Iranian responsibility is Kuwait's accusation, denied by Tehran · mines: Iranian claims",
+   "texto": [
+    "The war in the Gulf remains stuck in a dangerous stalemate. A US military aircraft fired on the stern of the merchant ship Pacific Archer, flying the flag of Palau, as it tried to break the US blockade of Iranian ports in the Gulf of Oman. The strike was announced on Friday 27 November by US Central Command. The ship lost propulsion and the crew was unhurt, according to the military.",
+    "On Thursday 26, a drone attack on a facility in Kuwait killed two Italian technicians who were maintaining an air-defence system for Rheinmetall Italia. Kuwait says the drones were Iranian; Iran denies it and speaks of a ploy by Israel and the US. On the Iranian side, the Revolutionary Guards say tankers that tried to cross the Strait of Hormuz by «unauthorised» routes hit mines, which has not been independently confirmed."
+   ],
+   "desenvolvimento": "On Saturday 28, the Iranian agency Tasnim claimed two more tankers had been hit in Hormuz, without independent confirmation, according to The American Conservative. Rome prosecutors opened an investigation into the deaths of the two Italians, and Kuwait summoned the Iranian ambassador, according to La Verità. Iran's foreign minister, Abbas Araghchi, proposed a joint investigation. UN Secretary-General António Guterres condemned the attack and warned of «devastating consequences», according to EA WorldView.",
+   "verificacao": {
+    "independentes": 2,
+    "nota": "The attack on the Pacific Archer was confirmed by AP (via PBS), Al Jazeera, Euronews and The New Arab; sources differ on the exact day of the firing (26 or 27 Nov), so we give the date of the announcement. Deaths in Kuwait confirmed by ABC News and Gulf News. The new tankers hit are an Iranian claim cited by a single source; the Rome investigation only in La Verità; Guterres's reaction only in EA WorldView."
+   },
+   "fontes": [
+    {
+     "nome": "AP via PBS (27 Nov)",
+     "url": "https://www.pbs.org/newshour/world/u-s-military-says-it-disabled-another-ship-that-tried-to-breach-naval-blockade-on-iranian-ports"
+    },
+    {
+     "nome": "Al Jazeera (27 Nov)",
+     "url": "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade"
+    },
+    {
+     "nome": "Euronews (28 Nov)",
+     "url": "https://www.euronews.com/2026/11/28/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports"
+    },
+    {
+     "nome": "The New Arab (28 Nov)",
+     "url": "https://www.newarab.com/news/us-military-fires-ship-attempting-breach-iran-blockade"
+    },
+    {
+     "nome": "ABC News (26 Nov)",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
+    },
+    {
+     "nome": "Gulf News (26 Nov)",
+     "url": "https://gulfnews.com/world/mena/middle-east-conflict-saudi-refinery-attack-kills-worker-iran-denies-deadly-kuwait-strike-1.500761343"
+    },
+    {
+     "nome": "The American Conservative (28 Nov)",
+     "url": "https://www.theamericanconservative.com/iran-war-day-274-u-s-iran-trade-tanker-strikes/"
+    },
+    {
+     "nome": "La Verità (28 Nov)",
+     "url": "https://www.laverita.info/inchieste/italiani-uccisi-kuwait-inchiesta"
+    },
+    {
+     "nome": "EA WorldView (28 Nov)",
+     "url": "https://eaworldview.com/2026/11/us-war-on-iran-kuwait-strike-italians/"
+    }
+   ],
+   "edicao": "2026-11-28",
+   "noticia": 10
+  },
+  {
+   "titulo": "Tension on NATO's eastern flank: AWACS plane for Poland as Russia accuses Estonia of being «on the verge» of «open war»",
+   "seccao": "mundo",
+   "data": "2026-11-23",
+   "estado": "Facts: AWACS authorised · Estonian border closes on 1 Dec · Russian threat is a statement · Estonia denies accusations",
+   "texto": [
+    "The week began with NATO responding to the three Russian cruise missiles that fell in south-eastern Poland on 20 November, injuring no one. On Monday 23, after an extraordinary meeting of the 32 allies' ambassadors, the alliance authorised sending an AWACS to Poland: an aircraft with a large radar on its back that sees very far and helps detect low-flying targets. Warsaw says the aim is to deter, «not to escalate». Poland's other requests, such as F-35 fighters and more air defence, are left for later.",
+    "The same day, Russia accused Estonia of «hostile actions» that it said were «on the verge of provoking open war». The warning was delivered to Estonia's representative in Moscow, in protest at Tallinn's decision to close the land border. Estonia accuses Russian military intelligence of ordering an attempted arson attack on a military drone factory near Tallinn, which Moscow denies. The Estonian government replied that the country «has never allowed, and never will allow» its territory to be used for another country's military operations."
+   ],
+   "desenvolvimento": "The border closure is confirmed for Tuesday 1 December at 7am local time (5am Lisbon time) at the Narva, Luhamaa, Koidula and Saatse crossings, according to RTÉ and Estonian public broadcaster ERR; freight trains will keep running. According to Euronews, the measure lasts six months, with a review at the end. No new official Russian reaction was found after 25 November. NATO foreign ministers meet in Brussels on Wednesday 2 December, according to the alliance itself.",
+   "verificacao": {
+    "independentes": 2,
+    "nota": "AWACS deployment confirmed by the Polish agency PAP (via Radio PIK and Polsat), TVP World and Notes from Poland. Russian threat confirmed by Al Jazeera and RTÉ. Date and crossings of the border closure confirmed by RTÉ/ERR and Euronews; the six-month duration only in Euronews. Ministers' meeting confirmed on NATO's website."
+   },
+   "fontes": [
+    {
+     "nome": "TVP World (23 Nov)",
+     "url": "https://tvpworld.com/96644624/poland-nato-to-deploy-awacs-after-kh-101-missile-incidents"
+    },
+    {
+     "nome": "Notes from Poland (24 Nov)",
+     "url": "https://notesfrompoland.com/2026/11/24/nato-to-send-surveillance-aircraft-to-poland-after-russian-missile-strikes/"
+    },
+    {
+     "nome": "Al Jazeera (23 Nov)",
+     "url": "https://www.aljazeera.com/news/2026/11/23/russia-threatens-hostile-estonia-with-open-war"
+    },
+    {
+     "nome": "RTÉ (23 Nov)",
+     "url": "https://www.rte.ie/news/world/2026/1123/1600353-russia-estonia-finland/"
+    },
+    {
+     "nome": "RTÉ / ERR (25 Nov)",
+     "url": "https://www.rte.ie/news/a-european-perspective/2026/1125/1600637-estonia-russia-border/"
+    },
+    {
+     "nome": "Euronews via Yahoo (27 Nov)",
+     "url": "https://ca.news.yahoo.com/estonia-prepares-close-five-road-085716892.html"
+    },
+    {
+     "nome": "NATO – press conference ahead of the ministers' meeting (25 Nov)",
+     "url": "https://www.nato.int/en/news-and-events/events/media-advisories/2026/11/25/pre-ministerial-press-conference-of-the-nato-secretary-general"
+    }
+   ],
+   "edicao": "2026-11-25",
+   "noticia": 9
+  },
+  {
+   "titulo": "A week of strikes: three in four CP trains cancelled at the peak of the stoppage, and Porto's metro cut to two routes",
+   "seccao": "portugal",
+   "data": "2026-11-24",
+   "estado": "Facts: CP data · train drivers' strike ended on 27 Nov · union says more strikes possible · new notices for 30 Nov and 2 Dec",
+   "texto": [
+    "It was a hard week for train passengers. CP (Portugal's national railway) drivers, called out by the SMAQ union, went on strike from 23 to 27 November, with full stoppages on Tuesday and Wednesday. On Tuesday 24, up to 7pm, CP cancelled 795 of 1,062 scheduled trains, almost 75%; only minimum-service trains ran, concentrated at rush hour. The drivers want their purchasing power restored, better working conditions and more rail safety.",
+    "Tuesday was also a day of national strikes by education, nursing and retail unions against the budget, with a CGTP union rally outside Parliament. On Friday 27, it was the turn of Porto metro drivers: only the Yellow Line and the shared trunk between Senhora da Hora and Estádio do Dragão ran."
+   ],
+   "desenvolvimento": "On the final day, Friday 27, the strike had little effect: CP cancelled 55 of 1,065 trains up to 7pm (5.2%), according to Lusa. SMAQ president António Domingues spoke of «massive» turnout, said the union had «hit a wall of silence» from CP and the Government, and warned that «the strikes will continue» until the problems are solved; a decision on further action is due this week. There are new strike notices in the public sector: on Monday 30 by several unions, and on Wednesday 2 December a strike across the whole public administration called by FESINAP, according to the website Simula. With the 1 December public holiday in between, Filinto Lima, head of the school principals' association, advises parents to check every morning whether their school is open, according to Cidade Hoje.",
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Strike figures confirmed by Jornal Económico, RTP and Público (CP data); Friday's balance and SMAQ's statements by DN/Lusa. Porto metro service confirmed by Rádio Metropolitana. The new strike notices were confirmed by Simula (which compiles the official list of strike notices) and by Cidade Hoje, which attributes the strike on the 30th to a different union; no second source was found for the full list."
+   },
+   "fontes": [
+    {
+     "nome": "Jornal Económico (24 Nov)",
+     "url": "https://jornaleconomico.sapo.pt/noticias/greve-dos-maquinistas-da-cp-cancela-quase-75-dos-comboios-ate-as-1900/"
+    },
+    {
+     "nome": "RTP (25 Nov)",
+     "url": "https://www.rtp.pt/noticias/economia/suprimidos-70-dos-comboios-durante-a-manha-maquinistas-da-cp-cumprem-segundo-dia-de-greve_n1781294"
+    },
+    {
+     "nome": "Público (24 Nov)",
+     "url": "https://www.publico.pt/2026/11/24/sociedade/noticia/greve-maquinistas-cp-86-comboios-suprimidos-ate-7h-paralisacao-total-ate-quarta-2196069"
+    },
+    {
+     "nome": "DN / Lusa – Friday's balance (27 Nov)",
+     "url": "https://www.dn.pt/sociedade/greve-na-cp-leva-supresso-de-55-dos-1065-comboios-previstos-at-s-1900"
+    },
+    {
+     "nome": "DN / Lusa – drivers consider new strikes (27 Nov)",
+     "url": "https://www.dn.pt/sociedade/maquinistas-admitem-novas-greves-perante-muro-de-silncio-da-cp-e-do-governo"
+    },
+    {
+     "nome": "Rádio Metropolitana Porto (26 Nov)",
+     "url": "https://www.radiometropolitanaporto.pt/greve-dos-maquinistas-reduz-circulacao-do-metro-do-porto-na-sexta-feira/"
+    },
+    {
+     "nome": "Simula – 2 December strike (27 Nov)",
+     "url": "https://simula.pt/noticias/greve-2-dezembro-2026-quem-abrange"
+    },
+    {
+     "nome": "Simula – 30 November strike (26 Nov)",
+     "url": "https://simula.pt/noticias/greve-30-novembro-2026-quem-abrange/"
+    },
+    {
+     "nome": "Cidade Hoje (28 Nov)",
+     "url": "https://cidadehoje.sapo.pt/segunda-e-quarta-de-greve-com-feriado-na-terca-escolas-podem-parar-e-so-reabrir-na-quinta"
+    }
+   ],
+   "edicao": "2026-11-25",
+   "noticia": 14
+  },
+  {
+   "titulo": "CrowdStrike buys Zscaler for $43.9 billion, in a week of attacks on AFP, FIFA and SAP",
+   "seccao": "ciberseguranca",
+   "data": "2026-11-23",
+   "estado": "Deal announced, needs regulator and shareholder approval · attacks confirmed by the victims · attackers unknown",
+   "texto": [
+    "Two of the world's biggest cybersecurity companies are joining forces. CrowdStrike announced on Monday 23 November that it will buy Zscaler for around $43.9 billion, paid in shares, the largest deal ever in the sector. CrowdStrike protects computers and user accounts; Zscaler protects companies' connections to the internet and to applications. The deal still needs approval from regulators and shareholders and is only expected to close between August 2027 and January 2028.",
+    "The week showed why the sector is growing. The French news agency AFP was attacked on 26 November and took offline the portal where client newspapers download stories, photos and videos. FIFA confirmed that hackers accessed «a limited set» of personal and business data. And Germany's SAP, the business software giant, confirmed it is investigating an incident, after the German press reported that hackers used employees' access keys to reach its code."
+   ],
+   "desenvolvimento": "There has been no news on the CrowdStrike–Zscaler deal since the announcement. As of 27 November, the AFP Forum portal was still offline «until further notice», with no attacker identified and no confirmation of data theft, according to Le Monde Informatique. SAP says it has no evidence of unauthorised access to customer data. In FIFA's case, a hacking group claimed the attack, but FIFA has not confirmed it is the same incident.",
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Deal confirmed by CrowdStrike's filing with the SEC, SecurityWeek and TheStreet. The AFP attack confirmed by Le Monde Informatique and Génération NT; FIFA by Al Jazeera and DW; SAP by SecurityWeek, citing Der Spiegel, DPA and Handelsblatt. The claim of responsibility for the FIFA attack has not been confirmed."
+   },
+   "fontes": [
+    {
+     "nome": "CrowdStrike – SEC filing (23 Nov)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000035/crwd-20261123xex991.htm"
+    },
+    {
+     "nome": "SecurityWeek – CrowdStrike and Zscaler (23 Nov)",
+     "url": "https://www.securityweek.com/crowdstrike-to-acquire-zscaler-in-43-9-billion-deal/"
+    },
+    {
+     "nome": "TheStreet (23 Nov)",
+     "url": "https://www.thestreet.com/investing/crowdstrike-record-quarter-zscaler-deal-crwd-zs"
+    },
+    {
+     "nome": "Le Monde Informatique (27 Nov)",
+     "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-contre-l-afp-la-plateforme-afp-forum-mise-hors-ligne"
+    },
+    {
+     "nome": "Génération NT (26 Nov)",
+     "url": "https://www.generation-nt.com/actualites/afp-forum-cyberattaque-medias-2085174"
+    },
+    {
+     "nome": "Al Jazeera – FIFA (26 Nov)",
+     "url": "https://www.aljazeera.com/sports/2026/11/26/fifa-says-personal-and-business-information-stolen-in-cyberattack"
+    },
+    {
+     "nome": "DW via Newswire (28 Nov)",
+     "url": "https://www.newswire.lk/2026/11/28/fifa-says-cyberattack-against-it-accessed-a-limited-set-of-data/"
+    },
+    {
+     "nome": "SecurityWeek – SAP (27 Nov)",
+     "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/"
+    }
+   ],
+   "edicao": "2026-11-24",
+   "noticia": 1
+  },
+  {
+   "titulo": "Chats from 21 million Character.AI users go to auction on Tuesday; 42 US attorneys general try to stop the sale",
+   "seccao": "ia",
+   "data": "2026-11-25",
+   "estado": "Auction set for 1 Dec, unless postponed · states' opposition in court · ruling on the sale expected on 3–4 Dec",
+   "texto": [
+    "The private conversations of more than 21 million US accounts on Character.AI, a platform for chatting with artificial intelligence characters, could be sold at auction. The company went bankrupt in October and wants to sell its assets under the supervision of a Delaware court. They include chat histories and personal data; more than 2.1 million of the accounts belong to minors, according to TechCrunch.",
+    "A coalition of 42 US state attorneys general has asked the court to stop the sale. The known bidder for the chats is an anonymous company, Smirks and Pangs Acquisition, set up on 13 November, which is offering $10 million. The attorneys general say nothing prevents the buyer from reselling the information and want children's chats and sensitive data kept out of any sale. «Character.AI promised consumers their data would not be sold», said California Attorney General Rob Bonta."
+   ],
+   "desenvolvimento": "As of Friday 27, there was no news of a court ruling or a postponement. According to the company's own notice, the auction is scheduled for Tuesday 1 December at 10am New York time (3pm Lisbon time), «unless cancelled or adjourned», and the hearing at which the judge decides whether to approve the sale is set for 3 and 4 December. Disney has also made a $20 million offer, but for a licence to the technology, without personal data.",
+   "verificacao": {
+    "independentes": 2,
+    "nota": "The attorneys general's opposition confirmed by TechCrunch, Engadget and American Bazaar. The auction and hearing schedule confirmed on Character.AI's blog and by PPC Land. It was not possible to consult the case on the court's official website."
+   },
+   "fontes": [
+    {
+     "nome": "TechCrunch (25 Nov)",
+     "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
+    },
+    {
+     "nome": "Engadget (25 Nov)",
+     "url": "https://www.engadget.com/2328630/state-ags-are-trying-to-stop-characterai-from-auctioning-off-users-chat-histories/"
+    },
+    {
+     "nome": "American Bazaar (27 Nov)",
+     "url": "https://americanbazaaronline.com/2026/11/27/42-attorneys-general-move-to-block-character-ai-sale-493251/"
+    },
+    {
+     "nome": "Character.AI – bankruptcy notice (5 Nov)",
+     "url": "https://blog.character.ai/chapter-11-update-and-transaction-notice/"
+    },
+    {
+     "nome": "PPC Land (15 Nov)",
+     "url": "https://ppc.land/character-ai-users-chats-face-a-10m-sale-to-smirks-and-pangs/"
+    }
+   ],
+   "edicao": "2026-11-26",
+   "noticia": 5
+  },
+  {
+   "titulo": "China's space station welcomes its first foreign astronaut, Pakistan's Muhammad Zeeshan Ali",
+   "seccao": "espaco",
+   "data": "2026-11-25",
+   "estado": "Fact: launch and docking on 25 Nov · return «in the coming days», no official date",
+   "texto": [
+    "China's Tiangong space station has welcomed a foreign astronaut for the first time. The Shenzhou-24 spacecraft lifted off at 00:18 Lisbon time on Wednesday 25 November from the Jiuquan centre in north-west China and docked with the station about three and a half hours later. On board was Pakistani pilot Muhammad Zeeshan Ali, 40, the first Pakistani citizen to reach orbit, together with China's Tang Hongbo and Wu Yi.",
+    "Ali's stay is short: between 5 and 10 days, with scientific experiments along the way. Tang and Wu stay for about six months. There is another first in the crew handover: Shenzhou-23 commander Zhu Yangzhu stays in orbit for about a year, the longest ever stay by a Chinese astronaut, to study how the body copes with long missions. China presents Tiangong as a hub for international cooperation, at a time when the International Space Station may be retired around 2030."
+   ],
+   "desenvolvimento": "Xinhua said on 27 November that Shenzhou-23 will return «in the coming days», without giving a date. Ali flies back in that spacecraft with Zhang Zhiyuan and Li Jiaying, Hong Kong's first astronaut. An estimate based on airspace closure notices, cited by SpacePolicyOnline, points to a landing tonight between 21:06 and 21:36 Lisbon time, but it is not official. Also today, weather permitting, the Cygnus XL cargo ship «Jim Lovell» leaves Florida at 15:47 Lisbon time for the International Space Station.",
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Launch and docking confirmed by Reuters (via the Kathmandu Post), Space.com and the Express Tribune. Xinhua's announcement on the return and the estimated time were found in SpacePolicyOnline; the time is an unofficial estimate. The Cygnus launch was confirmed by Space Coast Daily and Starlust, but the outcome was not yet known at press time."
+   },
+   "fontes": [
+    {
+     "nome": "Reuters via Kathmandu Post (25 Nov)",
+     "url": "https://kathmandupost.com/world/2026/11/25/china-s-shenzhou-24-docks-at-space-station-with-pakistani-national-as-first-foreign-astronaut"
+    },
+    {
+     "nome": "Space.com (25 Nov)",
+     "url": "https://www.space.com/space-exploration/human-spaceflight/china-shenzhou-24-first-international-astronaut-launch-tiangong-space-station"
+    },
+    {
+     "nome": "Express Tribune (25 Nov)",
+     "url": "https://tribune.com.pk/story/2642235/shenzhou-24-carrying-pakistans-first-astronaut-docks-at-chinas-space-station"
+    },
+    {
+     "nome": "SpacePolicyOnline (27 Nov)",
+     "url": "https://spacepolicyonline.com/events/shenzhou-23-returns-with-pakistani-astronaut-nov-29-2026-est-dongfeng-china-406-436-pm-est/"
+    },
+    {
+     "nome": "Space Coast Daily – Cygnus (29 Nov)",
+     "url": "https://spacecoastdaily.com/2026/11/spacex-to-launch-northrop-grumman-cargo-mission-sunday-morning-from-cape-canaveral/"
+    },
+    {
+     "nome": "Starlust – Cygnus (29 Nov)",
+     "url": "https://starlust.org/spacex-set-to-launch-final-iss-cargo-mission-of-2026-on-november-29-heres-where-to-watch-live/"
+    }
+   ],
+   "edicao": "2026-11-25",
+   "noticia": 17
+  }
+ ],
+ "semana_que_vem": [
+  {
+   "quando": "Monday 30 Nov",
+   "texto": "INE, Portugal's statistics office, publishes its flash estimate of November inflation and third-quarter national accounts. Fuel prices are expected to fall, according to the ACP motoring club's forecast, already factoring in the partial cut to the fuel-tax (ISP) discount. Strikes have been called in parts of the public sector."
+  },
+  {
+   "quando": "Tuesday 1 Dec (public holiday)",
+   "texto": "Estonia closes its border crossings with Russia at 7am local time. The auction of Character.AI chats is scheduled, unless postponed. President António José Seguro's «Open Presidency» on social cohesion begins, running until Friday 4 in the Lisbon region and the Alentejo."
+  },
+  {
+   "quando": "Wednesday 2 Dec",
+   "texto": "NATO foreign ministers meet in Brussels. ESA publishes the fourth major catalogue from the Gaia mission, with around 2 billion stars and other objects. Public administration strike called by FESINAP."
+  },
+  {
+   "quando": "Thursday 3 Dec",
+   "texto": "Urgent debate in Parliament at 3pm, requested by Chega, on the budget measures the Government says it will not apply. At the same time, Nvidia's Jensen Huang testifies in public before the US Senate. The hearing on the sale of Character.AI's assets begins (3 and 4 Dec)."
+  },
+  {
+   "quando": "Friday to Monday, 4–7 Dec",
+   "texto": "Spain carries out the general count of votes, including those of voters living abroad, which could still change some seats in parliament."
+  }
+ ],
+ "quiz": [
+  {
+   "pergunta": "Which party abstained in the final vote on the 2027 budget, allowing it to pass?",
+   "opcoes": [
+    "PS (Socialists)",
+    "Chega",
+    "Liberal Initiative (IL)",
+    "Livre"
+   ],
+   "certa": 0,
+   "explicacao": "The PS and JPP abstained; only the PSD and CDS-PP voted in favour, while Chega, IL, Livre, PCP, BE and PAN voted against.",
+   "destaque": 1
+  },
+  {
+   "pergunta": "Which opposition measure approved in the budget did Luís Montenegro say the Government will not apply?",
+   "opcoes": [
+    "Scrapping motorway tolls",
+    "Zero VAT on a basket of essential foods",
+    "An income-tax cut for all brackets"
+   ],
+   "certa": 1,
+   "explicacao": "In RTP's «Grande Entrevista», Montenegro called it a «merely symbolic» measure and said he will not draw up the list of zero-VAT foods.",
+   "destaque": 1
+  },
+  {
+   "pergunta": "Who did eurozone leaders choose to succeed Christine Lagarde as President of the European Central Bank?",
+   "opcoes": [
+    "Klaas Knot",
+    "Markus Brunnermeier",
+    "Pablo Hernández de Cos",
+    "Mário Centeno"
+   ],
+   "certa": 2,
+   "explicacao": "Spain's Pablo Hernández de Cos, former governor of the Bank of Spain; the appointment still has to be formalised.",
+   "destaque": 2
+  },
+  {
+   "pergunta": "How much did Nvidia's shares rise during the session in which Jensen Huang was reinstated as chief executive?",
+   "opcoes": [
+    "About 5%",
+    "More than 30%",
+    "About 12%"
+   ],
+   "certa": 1,
+   "explicacao": "The shares rose more than 30% during the session on 23 November, after a week in which the company had lost more than 20%.",
+   "destaque": 4
+  },
+  {
+   "pergunta": "Who was killed in the drone attack on a facility in Kuwait on 26 November?",
+   "opcoes": [
+    "Two US soldiers",
+    "Two Italian technicians",
+    "Two Indian sailors",
+    "Two French diplomats"
+   ],
+   "certa": 1,
+   "explicacao": "Two Italian technicians who were maintaining an air-defence system for Rheinmetall Italia were killed.",
+   "destaque": 5
+  },
+  {
+   "pergunta": "What kind of aircraft did NATO send to Poland after the Russian missiles fell?",
+   "opcoes": [
+    "An AWACS surveillance aircraft",
+    "A refuelling tanker",
+    "A squadron of F-35 fighters"
+   ],
+   "certa": 0,
+   "explicacao": "The deployment of an AWACS, a plane with a large radar that helps detect low-flying targets, was authorised; the request for F-35s was left for later.",
+   "destaque": 6
+  },
+  {
+   "pergunta": "On Tuesday 24 November, what share of scheduled trains did CP cancel up to 7pm because of the drivers' strike?",
+   "opcoes": [
+    "About a quarter",
+    "About half",
+    "Almost three quarters",
+    "All of them"
+   ],
+   "certa": 2,
+   "explicacao": "795 of the 1,062 scheduled trains were cancelled, almost 75%.",
+   "destaque": 7
+  },
+  {
+   "pergunta": "Which cybersecurity company announced it is buying Zscaler for around $43.9 billion?",
+   "opcoes": [
+    "Palo Alto Networks",
+    "CrowdStrike",
+    "Check Point",
+    "Microsoft"
+   ],
+   "certa": 1,
+   "explicacao": "CrowdStrike announced the all-share deal on 23 November; it still needs approval from regulators and shareholders.",
+   "destaque": 8
+  },
+  {
+   "pergunta": "Which country is the first foreign astronaut to reach China's Tiangong space station from?",
+   "opcoes": [
+    "India",
+    "Pakistan",
+    "Russia",
+    "Brazil"
+   ],
+   "certa": 1,
+   "explicacao": "Pakistani pilot Muhammad Zeeshan Ali reached Tiangong on 25 November aboard Shenzhou-24.",
+   "destaque": 10
+  }
+ ],
+ "agenda_aviso": "Information gathered on the morning of 29 November from the websites of Casa da Música, Teatro Municipal do Porto, Teatro Nacional São João, Serralves, Planetário do Porto and Agenda Porto. It was not possible to open the Coliseu's listings (they require JavaScript), so it was left out. The TNSJ page gives no prices and does not say whether «Auto da Barca do Inferno» is sold out, and the 2 December performance comes from the weekly schedule on the page, not from a separately listed date: check with the box office. Sold out: Al Di Meola (Casa da Música, 29th, 21:00). For the planetarium sessions on the 30th and the 2nd, the film is chosen on the day; the Planetarium is closed on Sunday 29. Left out for lack of space: the workshop «Som de Lá e de Cá» (Casa da Música, 29th, 10:00 and 11:30, €12.50) and «Un'estate violenta» (Valerio Zurlini) at the Casa do Cinema Manoel de Oliveira (29th, 17:00). Getting around: no strike was found on the Porto metro or STCP buses between 29 November and 2 December. On STCP, from 30 November lines 18 and 22 are suspended because of roadworks on Rua da Restauração and the 900 changes route; on the 30th, line 500 also changes route (roadworks on Av. Brasil); and on 1 December lines 701 and 703 to 707 change route because of the São Silvestre race in Valongo. Where it says «To be confirmed», the information was not in the source.",
+ "agenda": [
+  {
+   "dia": "2026-11-29",
+   "eventos": [
+    {
+     "nome": "«Brahms, the Second Symphony» – family concert",
+     "descricao": "The Porto Casa da Música Symphony Orchestra, conducted by Michael Sanderling, introduces and discusses Brahms's luminous Symphony No. 2.",
+     "horario": "12:00",
+     "tipo": "Music / Family",
+     "local": "Casa da Música (Sala Suggia), Av. da Boavista, 604-610, Porto",
+     "preco": "€14",
+     "url": "https://casadamusica.com/event/brahms-a-segunda-sinfonia/?selected_session=44152",
+     "ligacao": "Casa da Música",
+     "nota": "Date, time, hall and price confirmed today; not sold out. Ages 6+. Discounts for Friends, under-30s and students."
+    },
+    {
+     "nome": "«Auto da Barca do Inferno» (The Boat to Hell), directed by Marta Pazos",
+     "descricao": "Gil Vicente's play reinvented through dance and visual arts, on a quay where an Angel and a Devil decide the fate of souls.",
+     "horario": "16:00",
+     "tipo": "Theatre",
+     "local": "Teatro Nacional São João, Praça da Batalha, Porto",
+     "preco": "To be confirmed",
+     "url": "https://www.tnsj.pt/pt/espetaculos/7266/auto-da-barca-do-inferno/",
+     "ligacao": "Teatro Nacional São João",
+     "nota": "Sunday performance at 16:00 confirmed, with a talk afterwards. The page gives no price or availability. Ages 14+, about 1h30; contains full nudity."
+    },
+    {
+     "nome": "«The Epic of the Bani Hilal» – Bashar Murkus and Khulood Basel (Khashabi Theatre)",
+     "descricao": "Seven performers from Palestine recreate the Arab epic of the Bani Hilal with song, dance, shadow theatre and puppets.",
+     "horario": "17:00",
+     "tipo": "Theatre",
+     "local": "Teatro Campo Alegre (Auditório), Rua das Estrelas, 4150-762 Porto",
+     "preco": "€9",
+     "url": "https://www.teatromunicipaldoporto.pt/pt/programa/bashar-murkus-khulood-basel-khashabi-theatre-al-sirah-al-hilaliyyah-a-epopeia-de-ban-hil-l/",
+     "ligacao": "Teatro Municipal do Porto",
+     "nota": "Date, time and price confirmed. 2h40 with interval, ages 16+, in Arabic and Amharic with Portuguese and English subtitles. The page does not say whether it is sold out."
+    },
+    {
+     "nome": "ONCEIM plays Stephen O'Malley and François J. Bonnet",
+     "descricao": "The ONCEIM orchestra performs «Gruidés», a long, hypnotic piece by O'Malley, and «Orbes» by Bonnet, inspired by Milton's «Paradise Lost».",
+     "horario": "18:30",
+     "tipo": "Music",
+     "local": "Auditório do Museu de Serralves, Rua D. João de Castro, 210, Porto",
+     "preco": "€13",
+     "url": "https://www.serralves.pt/en/atividades-serralves/2911-onceim-plays-stephen-oand39malley-francois-j-bonnet/",
+     "ligacao": "Serralves",
+     "nota": "Date, time and price confirmed; €9 for Friends of Serralves, students, ages 12–18 and over-65s. Part of the Focus Stephen O'Malley series. Tickets on sale."
+    },
+    {
+     "nome": "Paus – farewell concert (Misty Fest)",
+     "descricao": "After 18 years, the Lisbon band bids farewell to the stage with its «Enterro» (Burial) tour, between rock, krautrock and African music.",
+     "horario": "21:30",
+     "tipo": "Music",
+     "local": "Casa da Música (Sala 2), Av. da Boavista, 604-610, Porto",
+     "preco": "€20",
+     "url": "https://casadamusica.com/en/event/paus-2/",
+     "ligacao": "Casa da Música",
+     "nota": "Date, time, hall and price confirmed today; not sold out. Ages 6+."
+    }
+   ]
+  },
+  {
+   "dia": "2026-11-30",
+   "eventos": [
+    {
+     "nome": "Praça da Fantasia",
+     "descricao": "The Boavista roundabout becomes a Christmas village with an ice rink, Santa's house, merry-go-rounds and dozens of stalls.",
+     "horario": "11:00–22:00",
+     "tipo": "Family",
+     "local": "Praça Mouzinho de Albuquerque (Rotunda da Boavista), Porto",
+     "preco": "Free entry",
+     "url": "https://www.agenda-porto.pt/evento/praca-da-fantasia/",
+     "ligacao": "Agenda Porto",
+     "nota": "Last entry at 21:30; open until 10 January. Entry is free, but the page does not give the price of each attraction."
+    },
+    {
+     "nome": "Public planetarium session",
+     "descricao": "Under the dome of the Porto Planetarium, the film for the session is chosen by the first visitors to arrive.",
+     "horario": "16:00",
+     "tipo": "Science / Family",
+     "local": "Planetário do Porto – Centro Ciência Viva, Rua das Estrelas, s/n, 4150-762 Porto",
+     "preco": "€6.60 (adult); €4.40 (ages 3–17 and over-65s); €15.40 (family)",
+     "url": "https://www.planetario.up.pt/pt/planear/horarios",
+     "ligacao": "Planetário do Porto",
+     "nota": "16:00 session confirmed; the film is chosen on the day. Until 16:00 there are only school sessions."
+    },
+    {
+     "nome": "Eliana Glass + Anne Paceo + Mammal Hands (Misty Fest)",
+     "descricao": "A night of contemporary jazz with Eliana Glass's ballads, drummer Anne Paceo's album «Atlantis» and the British trio Mammal Hands.",
+     "horario": "20:00",
+     "tipo": "Music",
+     "local": "Casa da Música (Sala Suggia), Av. da Boavista, 604-610, Porto",
+     "preco": "€20 to €40",
+     "url": "https://casadamusica.com/event/mammal-hands-anne-paceo/",
+     "ligacao": "Casa da Música",
+     "nota": "Date, time and prices confirmed (choir €20, 2nd stalls and box €22, 1st stalls €25, VIP €40); not sold out. Ages 6+."
+    },
+    {
+     "nome": "«Victor comme tout le monde», by Pascal Bonitzer",
+     "descricao": "An actor steeped in the work of Victor Hugo sees his melancholy routine shaken by the return of the daughter he had drifted away from.",
+     "horario": "21:30",
+     "tipo": "Cinema",
+     "local": "Teatro Campo Alegre (Cine-Estúdio), Rua das Estrelas, 4150-762 Porto",
+     "preco": "€5.50",
+     "url": "https://www.teatromunicipaldoporto.pt/pt/programa/victor-como-toda-a-gente-pascal-bonitzer/",
+     "ligacao": "Teatro Municipal do Porto",
+     "nota": "Screening and price confirmed. France, 2026, 1h28, ages 12+, subtitled. The page does not say whether it is sold out."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-01",
+   "eventos": [
+    {
+     "nome": "Praça da Fantasia on the holiday",
+     "descricao": "On the public holiday, the Boavista Christmas village is open all day, with an ice rink, Christmas train and market.",
+     "horario": "11:00–22:00",
+     "tipo": "Family",
+     "local": "Praça Mouzinho de Albuquerque (Rotunda da Boavista), Porto",
+     "preco": "Free entry",
+     "url": "https://www.agenda-porto.pt/evento/praca-da-fantasia/",
+     "ligacao": "Agenda Porto",
+     "nota": "Opening hours for 1 December confirmed on the page. The page does not give the price of each attraction."
+    },
+    {
+     "nome": "Planetarium on the holiday: «Somos os Guardiões» and «3clipse»",
+     "descricao": "Two sessions under the dome of the Porto Planetarium on the holiday afternoon.",
+     "horario": "15:00 and 16:00",
+     "tipo": "Science / Family",
+     "local": "Planetário do Porto – Centro Ciência Viva, Rua das Estrelas, s/n, 4150-762 Porto",
+     "preco": "€6.60 (adult); €4.40 (ages 3–17 and over-65s); €15.40 (family)",
+     "url": "https://www.planetario.up.pt/pt/planear/horarios",
+     "ligacao": "Planetário do Porto",
+     "nota": "«Somos os Guardiões» (We Are the Guardians) at 15:00 and «3clipse» at 16:00. Holiday hours: building open 14:00–17:30."
+    },
+    {
+     "nome": "Mário Daniel + Nook: «Christmas Wonder»",
+     "descricao": "Magician Mário Daniel and the band Nook combine illusionism and jazz to give new life to classic Christmas songs.",
+     "horario": "18:00",
+     "tipo": "Music / Family",
+     "local": "Avenida dos Aliados, Porto",
+     "preco": "Free entry",
+     "url": "https://www.agenda-porto.pt/evento/112-mario-daniel-nook-christmas-wonder/",
+     "ligacao": "Agenda Porto",
+     "nota": "Date, time, venue and free entry confirmed. With Portuguese Sign Language interpretation."
+    },
+    {
+     "nome": "François J. Bonnet & Stephen O'Malley: Cylene",
+     "descricao": "The duo Cylene, created in 2018 for the Atonal festival, plays «serene and anxious» music, like the calm before or after a storm.",
+     "horario": "18:30",
+     "tipo": "Music",
+     "local": "Auditório do Museu de Serralves, Rua D. João de Castro, 210, Porto",
+     "preco": "€13",
+     "url": "https://www.serralves.pt/en/atividades-serralves/0112-francois-j-bonnet-andamp-stephen-oand39malley-cylene/",
+     "ligacao": "Serralves",
+     "nota": "Date, time and price confirmed; reduced ticket €9. Tickets on sale."
+    },
+    {
+     "nome": "«Victor comme tout le monde», by Pascal Bonitzer",
+     "descricao": "French comedy-drama about an actor who recites Victor Hugo every night and reconnects with his daughter.",
+     "horario": "18:00 and 21:30",
+     "tipo": "Cinema",
+     "local": "Teatro Campo Alegre (Cine-Estúdio), Rua das Estrelas, 4150-762 Porto",
+     "preco": "€5.50",
+     "url": "https://www.teatromunicipaldoporto.pt/pt/programa/victor-como-toda-a-gente-pascal-bonitzer/",
+     "ligacao": "Teatro Municipal do Porto",
+     "nota": "Two screenings confirmed. The page does not say whether it is sold out."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-02",
+   "eventos": [
+    {
+     "nome": "Praça da Fantasia",
+     "descricao": "Ice rink, merry-go-rounds and Christmas market at the Boavista roundabout, open until the evening.",
+     "horario": "11:00–22:00",
+     "tipo": "Family",
+     "local": "Praça Mouzinho de Albuquerque (Rotunda da Boavista), Porto",
+     "preco": "Free entry",
+     "url": "https://www.agenda-porto.pt/evento/praca-da-fantasia/",
+     "ligacao": "Agenda Porto",
+     "nota": "Opening hours confirmed; last entry at 21:30. The page does not give the price of each attraction."
+    },
+    {
+     "nome": "Public planetarium session",
+     "descricao": "In the late afternoon there is a session open to the public, with the film chosen by the first visitors.",
+     "horario": "16:00",
+     "tipo": "Science / Family",
+     "local": "Planetário do Porto – Centro Ciência Viva, Rua das Estrelas, s/n, 4150-762 Porto",
+     "preco": "€6.60 (adult); €4.40 (ages 3–17 and over-65s); €15.40 (family)",
+     "url": "https://www.planetario.up.pt/pt/planear/horarios",
+     "ligacao": "Planetário do Porto",
+     "nota": "16:00 session confirmed; the film is chosen on the day."
+    },
+    {
+     "nome": "«Auto da Barca do Inferno» (The Boat to Hell), directed by Marta Pazos",
+     "descricao": "Gil Vicente revisited by Marta Pazos: souls on a quay, between the Angel and the Devil, told through dance and visual arts.",
+     "horario": "19:00",
+     "tipo": "Theatre",
+     "local": "Teatro Nacional São João, Praça da Batalha, Porto",
+     "preco": "To be confirmed",
+     "url": "https://www.tnsj.pt/pt/espetaculos/7266/auto-da-barca-do-inferno/",
+     "ligacao": "Teatro Nacional São João",
+     "nota": "The page lists Wednesday performances at 19:00 during the run (12 Nov to 13 Dec), but does not list the 2nd separately. Price and availability to be confirmed. Ages 14+."
+    },
+    {
+     "nome": "«Boulez and Zappa» – Remix Ensemble Casa da Música",
+     "descricao": "The Remix Ensemble, with conductor Susanne Blumenthal and soprano Christina Bock, pairs Boulez's «Le marteau sans maître» with Zappa's «The Perfect Stranger».",
+     "horario": "19:30",
+     "tipo": "Music",
+     "local": "Casa da Música (Sala Suggia), Av. da Boavista, 604-610, Porto",
+     "preco": "€22 to €26",
+     "url": "https://casadamusica.com/event/boulez-e-zappa/?selected_session=44156",
+     "ligacao": "Casa da Música",
+     "nota": "Date, time, hall and prices confirmed; not sold out. Discounts for under-30s, students and over-65s. Ages 6+."
+    },
+    {
+     "nome": "«Victor comme tout le monde», by Pascal Bonitzer",
+     "descricao": "Pascal Bonitzer's new film follows a Parisian actor torn between the stage and life.",
+     "horario": "21:30",
+     "tipo": "Cinema",
+     "local": "Teatro Campo Alegre (Cine-Estúdio), Rua das Estrelas, 4150-762 Porto",
+     "preco": "€5.50",
+     "url": "https://www.teatromunicipaldoporto.pt/pt/programa/victor-como-toda-a-gente-pascal-bonitzer/",
+     "ligacao": "Teatro Municipal do Porto",
+     "nota": "Screening confirmed. The page does not say whether it is sold out."
+    }
+   ]
+  }
+ ],
+ "linkedin_abertura": "In one week, the 2027 budget was approved and promptly called into question by the Government itself, Europe postponed a deal on its own budget and Spain went to the polls."
+}
