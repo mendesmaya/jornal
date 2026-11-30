@@ -1,0 +1,65 @@
+[
+ {
+  "id": 1,
+  "ficheiro": "img/01-alberto-n-ez-feij-o-2025.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025.jpg?width=1000",
+  "commons": "Alberto Núñez Feijóo 2025.jpg",
+  "reserva": "assets/reserva-mundo.svg"
+ },
+ {
+  "id": 2,
+  "ficheiro": "img/02-job-centre-plus-liquorice-way-pontefract-8th-april-2023.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Job_Centre_Plus%2C_Liquorice_Way%2C_Pontefract_%288th_April_2023%29.jpg?width=1000",
+  "commons": "Job Centre Plus, Liquorice Way, Pontefract (8th April 2023).jpg",
+  "reserva": "assets/reserva-ciberseguranca.svg"
+ },
+ {
+  "id": 3,
+  "ficheiro": "img/03-narva-hermann-castle-and-ivangorod-fortress.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Narva_Hermann_Castle_and_Ivangorod_Fortress.jpg?width=1000",
+  "commons": "Narva Hermann Castle and Ivangorod Fortress.jpg",
+  "reserva": "assets/reserva-mundo.svg"
+ },
+ {
+  "id": 4,
+  "ficheiro": "img/04-manif-greve-geral-portugal-dezembro-11-2025.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Manif._Greve_Geral%2C_Portugal_Dezembro%2C_11_2025.jpg?width=1000",
+  "commons": "Manif. Greve Geral, Portugal Dezembro, 11 2025.jpg",
+  "reserva": "assets/reserva-portugal.svg"
+ },
+ {
+  "id": 5,
+  "ficheiro": "img/05-the-cygnus-xl-cargo-spacecraft-approaches-the-international-.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Cygnus_XL_cargo_spacecraft_approaches_the_International_Space_Station_%28iss073e0816153%29.jpg?width=1000",
+  "commons": "The Cygnus XL cargo spacecraft approaches the International Space Station (iss073e0816153).jpg",
+  "reserva": "assets/reserva-espaco.svg"
+ },
+ {
+  "id": 6,
+  "ficheiro": "img/06-ben-stiller-at-the-2024-toronto-international-film-festival-.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ben_Stiller_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg?width=1000",
+  "commons": "Ben Stiller at the 2024 Toronto International Film Festival (cropped).jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ },
+ {
+  "id": 7,
+  "ficheiro": "img/07-pessoa-chapeu.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pessoa_chapeu.jpg?width=1000",
+  "commons": "Pessoa chapeu.jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ },
+ {
+  "id": 8,
+  "ficheiro": "img/08-35mm-film-audio-macro.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/35mm_film_audio_macro.jpg?width=1000",
+  "commons": "35mm film audio macro.jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ },
+ {
+  "id": 9,
+  "ficheiro": "img/09-garagem-passos-manuel-an-art-deco-multi-storey-garage-532762.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Garagem_Passos_Manuel_-_an_art_deco_multi-storey_garage_%2853276206093%29.jpg?width=1000",
+  "commons": "Garagem Passos Manuel - an art deco multi-storey garage (53276206093).jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ }
+]

@@ -1,0 +1,1076 @@
+{
+ "data": "2026-11-30",
+ "numero": "038",
+ "resumo": "Spain turns right: Feijóo's PP wins the election and, with Vox, has a majority; Estonia closes its border with Russia today; in Portugal, strikes in health and schools on the eve of the bank holiday; and a cyberattack leaves millions of Britons without online access to their pensions.",
+ "tema_palavras": "words from this edition",
+ "noticias": [
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Cyberattack leaves millions of Britons without online access to pensions and benefits; Government says payments are continuing",
+   "estado": "Attack confirmed by the DWP · online services still down · origin and restoration timetable unclear",
+   "data": "2026-11-29",
+   "texto": [
+    "The UK's Department for Work and Pensions (DWP), the biggest-spending government department in the country, confirmed on Saturday 28 November that it had been the target of a deliberate cyberattack. The problem was detected on Thursday night and the department shut down several services as a precaution. On Sunday, the online portals for the State Pension, Universal Credit (the main welfare benefit) and PIP (support for disabled people) were still inaccessible to millions of people.",
+    "What the Government says. The DWP describes the attack as «an attempt to gain unauthorised access» to its systems and says there is no evidence that personal data has been compromised. Internal systems are back up, but access from outside remains suspended, with no date for its return. The Education Secretary, Lucy Powell, told the BBC that payments will continue and that the payments system was not affected. The DWP makes around 2.5 million payments a day.",
+    "Even so, some claimants told the BBC they had not received money they were expecting. From this Monday, the department is reinforcing its phone lines for people with urgent queries, and those unable to attend interviews or update their details online will not be penalised. The investigation is in the hands of the UK's National Cyber Security Centre (NCSC) and the Government's cyber coordination centre; the data protection authority is also in contact with the department.",
+    "What we still don't know: who is behind the attack and how they got in. On Friday, Downing Street said there was no indication that other departments had been targeted. The consumer association Which? warns of fake messages and calls in the name of the DWP or banks, which tend to exploit cases like this."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "The main facts match in the BBC (read in the Yahoo News republication, 29 Nov), the Associated Press (published by SecurityWeek, 30 Nov) and BusinessCloud (30 Nov). Lucy Powell's statements, the cases of missing payments and the data protection authority's contact come from the BBC; Downing Street's position comes from the AP. The pages of Reuters, The Guardian and the official notice on gov.uk could not be opened. The image's Commons page could not be opened; the file name comes from Commons search results."
+   },
+   "fontes": [
+    {
+     "nome": "BBC (via Yahoo News) – «DWP deploys extra staff with services still offline after cyber attack» (29 Nov)",
+     "url": "https://www.yahoo.com/news/world/articles/dwp-deploys-extra-staff-services-192041637.html"
+    },
+    {
+     "nome": "SecurityWeek / Associated Press – «UK's Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack» (30 Nov)",
+     "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/"
+    },
+    {
+     "nome": "BusinessCloud – «DWP portals remain down after cyber attack» (30 Nov)",
+     "url": "https://businesscloud.co.uk/news/dwp-portals-remain-down-after-cyber-attack/"
+    }
+   ],
+   "imagem": {
+    "commons": "Job Centre Plus, Liquorice Way, Pontefract (8th April 2023).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Front of a Jobcentre Plus employment centre in Pontefract, England",
+    "legenda": "A Jobcentre Plus, the DWP's network of offices, in Pontefract, England (2023 illustrative image; does not show the attack)"
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Oeiras council confirms attack on its «O Meu Bairro» platform: user data was taken and all passwords cancelled",
+   "estado": "Unauthorised access confirmed by the council · volume of data disclosed only by the alleged attacker, not confirmed",
+   "data": "2026-11-27",
+   "texto": [
+    "Oeiras City Council (near Lisbon) confirmed that its «O Meu Bairro» (My Neighbourhood) platform, where residents report problems on public roads, was the target of unauthorised access on 26 November. Whoever got in managed to obtain data on registered users. The council says it blocked the access shortly after detecting it, cancelled all passwords and notified the competent authorities.",
+    "What data? The council did not specify. A user of the social network X claimed the attack and says they took around 74 GB: more than 33,000 accounts, nearly 26,000 phone numbers, almost 10,000 taxpayer numbers and cemetery records. These figures come only from the alleged attacker and have not been confirmed by the council, according to Observador. The message threatens to release the data within seven days.",
+    "What to do. The council warns that fraudulent text messages are circulating in the platform's name, which may use the stolen data to look genuine. The municipal services do not send this kind of message: the advice is not to open links, not to reply and to delete them. When the platform comes back, each user will have to create a new password.",
+    "On Friday, the Oeiras Interativa portal, which the platform is part of, was showing a maintenance page. The council has not said whether it has identified the perpetrator or when the service will return to normal."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "The confirmation of the unauthorised access, the cancelling of passwords and the warning about fake text messages match in Observador (27 Nov) and TugaTech (28 Nov), both based on information from the council. The alleged attacker's figures (74 GB, accounts, taxpayer numbers, cemetery records) and the threat of release come only from Observador, which did not confirm them. It was not possible to find out which «competent authorities» were notified (CNCS, PJ or CNPD). The TSF page could not be opened."
+   },
+   "fontes": [
+    {
+     "nome": "Observador – «Município de Oeiras alvo de ataque informático. “Obtenção indevida” de dados levou autarquia a implementar medidas de segurança» (Oeiras municipality hit by cyberattack. “Improper obtaining” of data led council to implement security measures) (27 Nov)",
+     "url": "https://observador.pt/2026/11/27/municipio-de-oeiras-alvo-de-ataque-informatico-obtencao-indevida-de-dados-levou-autarquia-a-implementar-medidas-de-seguranca/"
+    },
+    {
+     "nome": "TugaTech – «Plataforma O Meu Bairro de Oeiras sofre ataque e expõe dados» (Oeiras's O Meu Bairro platform suffers attack and exposes data) (28 Nov)",
+     "url": "https://tugatech.com.pt/t95301-plataforma-o-meu-bairro-de-oeiras-sofre-ataque-e-expoe-dados"
+    }
+   ]
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Attack on the College Board, which runs the SAT exam, in the middle of the US university application season; organisation points to AI tools",
+   "estado": "Attack confirmed by the College Board · use of AI is the organisation's preliminary assessment · FBI involved",
+   "data": "2026-11-29",
+   "texto": [
+    "The College Board, the American non-profit organisation that runs the SAT exam, the AP exams and a financial aid application service, confirmed a cyberattack on the systems where accounts are created and where the CSS Profile is submitted, the form many universities use to award financial aid. The organisation disclosed the case on Friday 27 November, and on Sunday night the CSS Profile was still offline.",
+    "What was affected? According to ABC News, the attackers were able to see basic information from some accounts and, in some cases, request password resets. The College Board says there is no evidence of access to scores or exam content, that the group affected is small and that the investigation is still at an early stage. For now, it is also not possible to create new accounts.",
+    "The organisation's preliminary assessment is that the attack used «sophisticated AI tools», the same ones that were used to break into other large institutions. A spokesperson spoke of signs of ARTEX or another attack tool using AI «agents» (programs that carry out tasks on their own). The FBI, which had already warned this month about the use of ARTEX against companies and public bodies, is cooperating.",
+    "Why does this matter? The US application season runs until around 1 January, and the College Board serves more than 7 million students a year. The organisation has given no date for restoring the services."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "The confirmation of the attack, the systems affected and the reference to AI tools match in ABC News (29 Nov) and CBS News. The mention of ARTEX, the password resets, the absence of access to scores and the cooperation with the FBI come from ABC; the number of students and the application calendar come from CBS. The FBI did not comment to ABC. The link to ARTEX is a suspicion of the organisation, not confirmed by the authorities."
+   },
+   "fontes": [
+    {
+     "nome": "ABC News – «College Board investigating possible AI cyberattack that exposed user data» (29 Nov)",
+     "url": "https://abcnews.com/US/college-board-investigating-ai-cyberattack-exposed-user-data/story?id=138522837"
+    },
+    {
+     "nome": "CBS News – «College Board financial aid profiles, student registration hit by cyberattack…»",
+     "url": "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/"
+    }
+   ]
+  },
+  {
+   "seccao": "ia",
+   "titulo": "OpenAI hits back and sues Apple: accuses it of stealing secrets and pressuring suppliers to stall its first device",
+   "estado": "Counterclaim filed in court · both companies' accusations unproven · trial set for July 2027",
+   "data": "2026-11-27",
+   "texto": [
+    "The war between OpenAI and Apple has escalated. On Friday 27 November, in a federal court in San José, California, the owner of ChatGPT filed a counterclaim accusing Apple of stealing its trade secrets and of pressuring shared suppliers not to work with it, at a time when it is preparing its first physical device.",
+    "What OpenAI says. According to the documents cited by Decrypt and TechCrunch, Apple allegedly «coerced and threatened» manufacturers that work for both companies, asking them to identify who was on OpenAI projects and pressuring at least one to stop work. OpenAI also accuses a former employee, who returned to Apple, of taking information about its plans and suppliers, and says Apple's exit rules are «traps» to accuse those who leave of theft.",
+    "How it started. Apple moved first, in July: it sued OpenAI, its hardware unit io Products and two former Apple employees, accusing them of taking confidential files. A judge indicated it was «highly likely» to grant Apple's request for an injunction, and in October OpenAI undertook not to use the secrets in question. Apple told the Financial Times that the counterclaim is an attempt to divert attention.",
+    "The trial in Apple's case is set for 19 July 2027. In 2024, the two companies had formed a partnership to bring ChatGPT to Siri."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "The counterclaim and the main accusations match in TechCrunch (28 Nov) and Decrypt. The date and court (San José), the details about suppliers, the former employee, the injunction and the trial date come from Decrypt. Apple's reaction comes from the Financial Times (cited by TechCrunch); the story was first broken by Bloomberg (cited). The court documents were not consulted directly."
+   },
+   "fontes": [
+    {
+     "nome": "TechCrunch – «OpenAI's new countersuit accuses Apple of ‘unlawfully pressuring vendors’» (28 Nov)",
+     "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+    },
+    {
+     "nome": "Decrypt – «OpenAI Turns the Tables on Apple With Its Own Trade-Secret Theft Claims»",
+     "url": "https://decrypt.co/384222/openai-countersuit-apple-trade-secret-theft-claims&gsessionid=Kheg-AB0wDQSkOvauyxaMrPLdDxoS2ekCVl5gUr7-xg8Z-b935AwuA"
+    }
+   ]
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Rumour that AI can already break one of the ciphers that protect the internet leads 21 cryptographers to set up a response group; there is no evidence",
+   "estado": "Rumour without public evidence · expert group set up · first statement yet to be published",
+   "data": "2026-11-29",
+   "texto": [
+    "Twenty-one of the world's best-known cryptographers set up a group on Sunday 29 November to assess discoveries that could call into question the encryption used on the internet. It is called the Cryptography Incident Review Group and it was born amid a rumour that spread on social media: that a major AI lab had allegedly managed, in secret, to break RSA-2048. So far, there is no public evidence whatsoever that this has happened.",
+    "Why does this matter? RSA-2048 is one of the systems that protect secure connections, digital signatures and many transactions. If it were broken in practice, the protection of a large part of the internet would have to be replaced quickly.",
+    "How the rumour grew. The claim appeared in a post on X on 28 November. The next day, Elon Musk replied that he had heard the same from «a few people», without giving evidence or sources. Coinbase said it saw no signs of an immediate practical threat, and the scientist Scott Aaronson wrote that the theoretical result he was aware of does not endanger the cryptography in use. No AI lab commented.",
+    "The group includes, in a personal capacity, names such as Dan Boneh (Stanford), Matthew Green (Johns Hopkins), Vinod Vaikuntanathan (MIT) and the German Alexander May (Ruhr University Bochum). Vaikuntanathan said some claims are exaggerated and others «simply wrong», but argues that the most advanced AI models should be used to test ciphers before attackers do. The group's first official statement has not yet been published."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "The setting up of the group, its members and the absence of evidence match in Techzine (30 Nov, which cites CoinDesk) and Hacked.com. The timeline of the rumour, Musk's reply, Coinbase's position and Scott Aaronson's comment come from Hacked.com; Vaikuntanathan's statements come from Techzine. The author of the original post, a private individual, is not named. None of the sources consulted says which lab was involved."
+   },
+   "fontes": [
+    {
+     "nome": "Techzine Global – «Cryptography Incident Review Group counters ability to break encryption» (30 Nov)",
+     "url": "https://www.techzine.eu/news/security/146134/cryptography-incident-review-group-counters-ability-to-break-encryption/"
+    },
+    {
+     "nome": "Hacked.com – «Musk Confirms He's Heard the Rumor That AI Cracked RSA-2048» (29 Nov)",
+     "url": "https://hacked.com/news/musk-ai-rsa-2048-encryption-rumor/"
+    }
+   ]
+  },
+  {
+   "seccao": "ia",
+   "titulo": "In hard maths, pupils feel more at ease with a teacher than with an AI tutor, Cambridge study finds",
+   "estado": "Study published in a scientific journal · small sample, a single school and a single human tutor",
+   "data": "2026-11-28",
+   "texto": [
+    "A study by the University of Cambridge, in the UK, compared how 149 pupils aged 16 to 18 handle very difficult maths problems — above A-level, the exam at the end of secondary school — with three types of help: a teacher, an AI tutor (Khan Academy's Khanmigo Lite) or a simple internet search without AI. The work appeared in the British Journal of Educational Technology and was reported at the weekend.",
+    "The results. With the teacher, pupils attempted more problems in the first round and found the questions less difficult. With the AI, they said they put in more effort. At the end, 5.8% of pupils with a teacher felt stressed, compared with 19.2% of those who used the AI and 32% of those who only had the internet search. The researcher Megan Ennion explains that the chatbot is worse than a teacher at reading signs such as confusion or frustration.",
+    "The authors themselves urge caution: there was a single school, a single teacher, 20-minute sessions and a version of the tutor used in 2024 and 2025. How much the pupils learned was not measured. Their conclusion is not against AI: it can help with independent study, but the teacher is still needed when a pupil gets stuck."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "The study design and main conclusions match in the BBC (read in the Yahoo News republication, 28 Nov) and Digital Trends (29 Nov). The stress percentages and Megan Ennion's quote come from the BBC; the limitations (a single human tutor, the Khanmigo version, learning not measured) come from Digital Trends. The BBC writes that pupils «solved» more problems with the teacher; Digital Trends says attempts were measured, not correct answers, so «attempted» was chosen. The scientific paper was not consulted directly."
+   },
+   "fontes": [
+    {
+     "nome": "BBC (via Yahoo News) – «Human tutors beat AI at difficult maths teaching» (28 Nov)",
+     "url": "https://www.yahoo.com/news/world/articles/human-tutors-beat-ai-difficult-162356000.html"
+    },
+    {
+     "nome": "Digital Trends – «Human teachers beat AI tutors at helping students through difficult maths» (29 Nov)",
+     "url": "https://www.digitaltrends.com/computing/human-teachers-beat-ai-tutors/"
+    }
+   ]
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "SpaceX denies Washington Post report: says it is «patently false» that Iran used Starlink to attack US forces",
+   "estado": "Washington Post report based on anonymous sources · denied by SpaceX · Pentagon says it is unaware of the report",
+   "data": "2026-11-29",
+   "texto": [
+    "Elon Musk's SpaceX demanded on Sunday 29 November that the Washington Post retract and apologise for a story published on Saturday. According to the newspaper, Iran allegedly used the Starlink satellite network in the first days of the war with the US, which began on 28 February, to help attack American forces. The company calls it «patently false» and says it has no evidence, either internal or from the Pentagon, that this happened.",
+    "What the newspaper says. Citing two anonymous sources, the Post writes that Musk was irritated to learn of two unauthorised uses of Starlink linked to Iran. A confidential report delivered to the Defence Secretary, Pete Hegseth, reportedly says that Iran used the service as back-up communications, after the US attacked its traditional systems, and to coordinate drone attacks. The Pentagon said it had no knowledge of that report.",
+    "Starlink is not licensed to operate in Iran, although Musk has said the service is active in the country. Democratic congressman Jim Himes, who will chair the House of Representatives intelligence committee, told CNN that the case is on the list of things SpaceX has to answer for.",
+    "Why does this matter? Starlink has become a central piece in modern wars — from Ukraine to the Gulf — and SpaceX has military contracts with the US. The case once again raises the question of how much power a private company has over who uses these connections."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "The content of the Washington Post story, SpaceX's denial and the Pentagon's response match in Al Jazeera (29 Nov) and TechCrunch (29 Nov). Jim Himes's statements come from TechCrunch; the Pentagon's response was given to Reuters (cited by Al Jazeera). The original Washington Post article (cited) was not consulted directly. No reaction from Iran was found."
+   },
+   "fontes": [
+    {
+     "nome": "Al Jazeera – «‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US» (29 Nov)",
+     "url": "https://www.aljazeera.com/amp/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us"
+    },
+    {
+     "nome": "TechCrunch – «SpaceX denies that Starlink was used by Iranian military against U.S.» (29 Nov)",
+     "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+    }
+   ]
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "Belgium halts work on Google data centre: it was building without a valid permit and planned to use water from a river in the middle of a drought",
+   "estado": "Stop order complied with by Google · permit revoked in August · court to decide from 7 January",
+   "data": "2026-11-28",
+   "texto": [
+    "Google has stopped work on a data centre near Charleroi, in Wallonia, in southern Belgium, after the regional government ordered it to stop for lack of a valid permit. The order was given on Thursday 26 November and made public on Friday. The project occupies a former 50-hectare mining site, between Farciennes and Aiseau-Presles, and had around 300 workers on site.",
+    "How it got here. In 2024, Google received a permit for three air-cooled data centres. It then changed the project: it merged two buildings and wanted to cool them with water from the river Sambre — 600 cubic metres an hour, of which less than a quarter would return to the river. In August, after an appeal by residents, the regional minister François Desquesnes revoked the permit. Google appealed to the Council of State in October, but carried on building without waiting for the decision.",
+    "It was Greenpeace, with satellite images, that showed the work was continuing. The Walloon government spokesperson spoke of a «serious infringement» and the illegal construction of a three-hectare building. Google says it has complied with the order and wants to respect local law. The court hearing is set for 7 January 2027.",
+    "The case adds to other protests in Europe against large data centres for artificial intelligence, which use a lot of energy and water. The region has been in drought since the spring. In Portugal, the environmental group Quercus last week challenged the installation of an AI data centre in Coruche."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "The stop order, the location, the issue of the Sambre water and Google's response match in AFP (read on Yahoo News, 28 Nov) and The Next Web (27 Nov). The timeline of the permit, the water and worker figures, Greenpeace's role and the hearing date come from The Next Web; the quote from spokesperson Nicolas Yernaux and the drought come from AFP. The reference to Coruche comes only from the headline of an Observador story of 24 Nov, seen on the Technology section page; the article was not opened."
+   },
+   "fontes": [
+    {
+     "nome": "AFP (via Yahoo News) – «Google halts construction of Belgian data centre on authorities' order» (28 Nov)",
+     "url": "https://www.yahoo.com/news/world/articles/google-halts-construction-belgian-data-135150686.html"
+    },
+    {
+     "nome": "The Next Web – «Belgium's Wallonia halts Google data centre after permit was revoked» (27 Nov)",
+     "url": "https://thenextweb.com/news/google-data-centre-wallonia-halt-farciennes-permit"
+    },
+    {
+     "nome": "Observador – Technology section (headline «Quercus contesta centro de dados para IA em Coruche» (Quercus challenges AI data centre in Coruche), 24 Nov)",
+     "url": "https://observador.pt/seccao/tecnologia/"
+    }
+   ]
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Spain turns right: Feijóo's PP wins the election, Vox rises to 52 seats and together they have a majority; Sánchez concedes defeat",
+   "estado": "Provisional results (more than 99% counted) · overseas vote still to come · PP–Vox deal yet to be negotiated",
+   "data": "2026-11-29",
+   "texto": [
+    "Alberto Núñez Feijóo's People's Party (PP, centre-right) won Spain's snap general election on Sunday 29 November, but without an absolute majority. With more than 99% of the votes counted, the PP won 132 seats, Pedro Sánchez's PSOE 116 and the far-right Vox 52, according to the AP. PP and Vox together have 184 of the 350 seats, above the 176 needed for a majority. Sánchez conceded defeat and phoned Feijóo to congratulate him.",
+    "Who won and who lost? The PP loses a few seats compared with 2023 (it had 137) and becomes dependent on Vox, which goes from 33 to 52 seats. The Socialists lose five. On the left, Ada Colau's Frente Ampla (Broad Front) is held to 13 seats, well below Sumar's 31 in 2023, according to Interior Ministry results published by El Español. The Catalan pro-independence ERC rises to 11. Turnout was 79.5%, almost equal to the 1982 record (79.97%). The vote of Spaniards living abroad has yet to be counted, which may shift a seat or two.",
+    "«Spain asked for change, and a resounding change», said Feijóo. The Vox leader, Santiago Abascal, summed up the night with «mission accomplished». Sánchez spoke of «a sad night for the country» and promised: «We will govern again sooner than we think», according to AFP. He asked «progressive Spain» «not to give up» and said the PSOE will be in opposition to the new Government. He remains in office until there is a new executive. Abroad, Donald Trump, Emmanuel Macron and Javier Milei congratulated the winner.",
+    "What now? Feijóo is expected to be the next prime minister, but there is still no deal with Vox. According to Australia's ABC, the PP prefers a single-party Government, supported by Vox in parliament; Vox wants ministers in proportion to its seats. If it joins the Government, it will be the first time the far right has governed Spain since Franco's death in 1975. The two parties already govern together in four regions. The new parliament meets for the first time on 23 December, according to the decree that called the election, and only then is there a vote on who governs."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Seats for the PP (132), PSOE (116) and Vox (52), the 184 majority and turnout of 79.52% from the AP (cited by the Kyiv Post and Australia's ABC, with more than 99% counted). El Español, with Interior Ministry data at 99.99%, gives the PP 134 because it includes the 2 seats of UPN, the PP's ally in Navarre (PP+Vox+UPN = 186); it also gives Frente Ampla 13, ERC 11, PSOE −5 and Vox +19. Heraldo de León (at 97% counted) gave slightly different figures. Quotes from Feijóo, Abascal and Sánchez («sad night», «we will govern again») and reactions from Macron and Milei from AFP (via La Nación); «not to give up» and the PSOE's opposition from Heraldo de León. PP and Vox positions on the deal from Australia's ABC. The 23 December date from the Council of Ministers statement (Moncloa, 5 Oct). The date for counting the overseas vote has not been confirmed. The official results website could not be opened. Image: file name found in a Commons search; the page could not be opened."
+   },
+   "fontes": [
+    {
+     "nome": "ABC News (Australia) – «Spanish election may bring far-right party into government for first time since Franco» (30 Nov)",
+     "url": "https://www.abc.net.au/news/2026-11-30/spain-election-results-may-bring-far-right-party-into-coalition/107441758"
+    },
+    {
+     "nome": "Kyiv Post (with AP) – «Spain's Right Secures 184 Seats as Vox Surges to 52» (30 Nov)",
+     "url": "https://www.kyivpost.com/post/91581"
+    },
+    {
+     "nome": "El Español – «Elecciones generales en España 29-N 2026: resultados, escaños y diputados» (Spanish general election 29-N 2026: results, seats and MPs)",
+     "url": "https://www.elespanol.com/elecciones/generales/"
+    },
+    {
+     "nome": "La Nación (AFP) – «Feijóo celebra \"un cambio contundente\" en España y Sánchez promete volver a gobernar» (Feijóo celebrates \"a resounding change\" in Spain and Sánchez promises to govern again) (29 Nov)",
+     "url": "https://www.nacion.com/el-mundo/feijoo-celebra-un-cambio-contundente-en-espana-y/LFDGAEU7AJAEPMPWYNAZPNICZE/story/"
+    },
+    {
+     "nome": "Heraldo de León – «Sánchez encaja la derrota y pide a la izquierda que \"no se rinda\" ante Feijóo» (Sánchez takes the defeat and asks the left \"not to give up\" against Feijóo) (29 Nov)",
+     "url": "https://www.heraldodeleon.es/actualidad/nacional/sanchez-encaja-derrota-pide-izquierda-que-rinda-feijoo/20261129234518120446.html"
+    },
+    {
+     "nome": "La Moncloa – Council of Ministers summary: calling of the election (5 Oct)",
+     "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261005-referencia-convocatoria-elecciones.aspx"
+    }
+   ],
+   "imagem": {
+    "commons": "Alberto Núñez Feijóo 2025.jpg",
+    "tipo": "arquivo",
+    "alt": "Portrait of Alberto Núñez Feijóo, leader of Spain's People's Party",
+    "legenda": "Alberto Núñez Feijóo, leader of the PP, in a 2025 photograph (archive image; does not show election night)"
+   },
+   "manchete": true
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Estonia closes its border with Russia today for at least six months; Moscow speaks of a «new Iron Curtain»",
+   "estado": "Closure decided by the Estonian Government (fact) · sabotage attributed to Russia: Tallinn's accusation, denied by Moscow",
+   "data": "2026-11-30",
+   "texto": [
+    "Estonia closes all car and pedestrian crossings on its border with Russia today, Monday 30 November, at 19:00 local time (17:00 Lisbon time), including the Narva bridge. They will remain closed for at least six months, according to AFP, cited by Euronews and RTÉ. From tomorrow, only one rail link will stay open, for freight only.",
+    "Why? The Estonian Government says it is a matter of national security, after a failed arson attempt at a drone factory near Tallinn, Threod Systems, in early November. The Estonian authorities say the attack was ordered by Russian military intelligence (GRU); eight people were arrested, according to Al Jazeera. «Russia is intensifying attacks in Estonia and across Europe», wrote the prime minister, Kristen Michal. Moscow denies it and calls it a «new Iron Curtain»; the Russian Foreign Ministry had already warned of a growing risk of «open war».",
+    "Who is affected? Narva has around 50,000 inhabitants, more than 95% of them Russian-speaking, and many have family on the other side of the river. The council asked for an exemption for residents, and a petition against the closure was close to the 4,000 signatures needed to reach parliament. Crossings had already fallen from more than 4 million a year before 2022 to around 760,000 in 2026, according to Estonian public broadcaster ERR, cited by AFP.",
+    "With this step, Russia loses another of its few land links to the European Union: Finland closed its 1,340 kilometres of border in December 2023."
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "The closure time, the minimum duration of six months, the freight-only rail link, Kristen Michal's quote, the Russian reaction, the ERR figures and the situation in Narva come from AFP (published by Euronews and RTÉ, which carry the same dispatch). The decision to close on 1 December, the name Threod Systems, the attribution to the GRU and the eight arrests come from Al Jazeera (15 Nov), an independent source for the background. Russia denies the accusations."
+   },
+   "fontes": [
+    {
+     "nome": "Euronews (AFP) – «Last people cross from Estonia into Russia ahead of border closure after alleged sabotage attempt» (30 Nov)",
+     "url": "https://euronews.com/2026/11/30/last-people-cross-from-estonia-into-russia-ahead-of-border-closure-after-alleged-sabotage-"
+    },
+    {
+     "nome": "RTÉ (AFP) – «Estonia to close Russian border today as tensions mount» (30 Nov)",
+     "url": "https://www.rte.ie/news/2026/1130/1601108-estonia-closes-border-last-people-cross/"
+    },
+    {
+     "nome": "Al Jazeera – «Estonia to close border crossings with Russia after attack on drone maker» (15 Nov)",
+     "url": "https://www.aljazeera.com/amp/news/2026/11/15/estonia-to-close-border-crossings-with-russia-after-attack-on-drone-maker"
+    }
+   ],
+   "imagem": {
+    "commons": "Narva Hermann Castle and Ivangorod Fortress.jpg",
+    "tipo": "arquivo",
+    "alt": "Hermann Castle, in Narva, Estonia, and the Ivangorod fortress, in Russia, separated by the river Narva",
+    "legenda": "Narva castle (Estonia) and the Ivangorod fortress (Russia), facing each other across the border (archive image; does not show the closure)"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Duterte goes on trial today at the International Criminal Court for crimes against humanity in the «war on drugs»",
+   "estado": "Start of trial scheduled for today (fact) · charges unproven; Duterte denies them",
+   "data": "2026-11-30",
+   "texto": [
+    "The former president of the Philippines Rodrigo Duterte, aged 81, goes on trial today, Monday 30 November, at the International Criminal Court (ICC) in The Hague, in the Netherlands. He is charged with crimes against humanity — murder and attempted murder — linked to his campaign against drug trafficking, according to the AP and dpa. Duterte denies all the charges.",
+    "What is at stake? There are three charges, covering the period from November 2011 to March 2019: killings in Davao, when he was mayor, allegedly through the so-called «Davao Death Squad»; killings of chosen targets in 2016 and 2017, by then as president; and killings in «clearance operations» between 2016 and 2018. The prosecution lists 84 murders and two attempted murders, which it says are only a sample. The Philippine police speak of more than 6,000 dead in the anti-drug operations; human rights organisations speak of up to 30,000.",
+    "The prosecution wants to hear between 70 and 100 witnesses, many with protected identities, and the trial is expected to last months, according to the AP. The defence says the killings do not amount to crimes against humanity, that the case should not be at the ICC and that Duterte's frail health prevents him from taking full part; an independent panel found him fit to stand trial. If convicted, the maximum sentence is life imprisonment.",
+    "Duterte was arrested and handed over to the court in March 2025. The Philippines left the ICC in 2019, but the court retains jurisdiction over crimes committed before the withdrawal. «For thousands of victims' families, this trial represents something that was denied to them for years», Ritz Lee Santos III, of Amnesty International Philippines, told the AP."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "The date, age, charges, number of cases and Duterte's denial from the AP (via the Korea Times, 30 Nov) and dpa (via Yahoo, 30 Nov). Details of the three charges, the number of witnesses, death toll estimates, the defence's arguments, the medical panel, the maximum sentence and the Amnesty quote only from the AP. The stories consulted were written before the hearing: it is not yet known whether Duterte was in the courtroom or how he responded to the charges. The start time has not been confirmed (the ICC page with practical information did not open)."
+   },
+   "fontes": [
+    {
+     "nome": "AP via The Korea Times – «Ex-Philippine President Duterte's trial opens at International Criminal Court over drug crackdown» (30 Nov)",
+     "url": "https://www.koreatimes.co.kr/world/20261130/ex-philippine-president-dutertes-trial-opens-at-international-criminal-court-over-drug-crackdown"
+    },
+    {
+     "nome": "dpa via Yahoo News – «ICC trial of former Philippine president Duterte to begin in The Hague» (30 Nov)",
+     "url": "https://www.yahoo.com/news/world/articles/icc-trial-former-philippine-president-043334030.html"
+    },
+    {
+     "nome": "GMA News – «LIVE UPDATES: Rodrigo Duterte trial at ICC, Day 1» (30 Nov)",
+     "url": "https://gmanetwork.com/news/topstories/nation/1011161/live-updates-rodrigo-duterte-trial-at-icc-day-1-nov-30-2026/story"
+    }
+   ]
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Taiwan: opposition holds Taipei, but the ruling party doubles its local governments and has its best result in ten years; Beijing insists on «reunification»",
+   "estado": "Results of the 28 Nov local elections (fact) · final count by party varies slightly between sources",
+   "data": "2026-11-29",
+   "texto": [
+    "The Kuomintang (KMT, the main opposition party, closer to Beijing) held on to Taipei city hall in Taiwan's local elections on Saturday 28 November. But the ruling Democratic Progressive Party (DPP) won 10 of the 22 cities and counties, double its 2022 tally, and had its best result in ten years, according to Al Jazeera and the Taiwanese agency CNA, cited by The Independent. The KMT took 11.",
+    "In Taipei, the mayor, Chiang Wan-an, was re-elected with around 53.8% of the vote, against 45.6% for the DPP's Puma Shen, with 90% of polling stations counted. Shen — whom the Chinese police say is wanted for «separatism» — conceded defeat: «The results are there and I lost», he said, calling the day «a victory for democracy». The DPP took the city of Taichung from the KMT after eight years, as well as several counties, and won the popular vote across the island for the first time since 2014, according to CNA.",
+    "Beijing responded on Sunday. The Chinese Government's Taiwan Affairs Office said political changes on the island do not alter «the direction and trend» of relations and that «reunification» is «inevitable». Taiwan's President, Lai Ching-te, maintains that only the Taiwanese decide their future. Local elections do not change policy towards China, which is a matter for the central Government, but they are seen as a test ahead of the 2028 presidential election."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "10 of 22 for the DPP and the Chinese reaction from Al Jazeera (29 Nov) and The Independent (via Yahoo, with CNA data); 11 for the KMT, the popular vote and the Taipei percentages (90% counted) only from The Independent/CNA. TaiwanPlus (Taiwan's public television) gave the DPP 9 cities and counties and around 53% to Chiang; the count of 10 from the two other sources was followed. The Chinese Office's statement was translated from slightly different English versions. Turnout not confirmed."
+   },
+   "fontes": [
+    {
+     "nome": "Al Jazeera – «China insists on 'reunification' after Taiwan governing party's poll gains» (29 Nov)",
+     "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains"
+    },
+    {
+     "nome": "The Independent via Yahoo News UK – «Taiwan's ruling party gains ground in crucial local polls: 'A victory for democracy'» (29 Nov)",
+     "url": "https://uk.news.yahoo.com/taiwan-china-friendly-opposition-fends-041630712.html"
+    },
+    {
+     "nome": "TaiwanPlus – «KMT Taipei Mayor Chiang Wan-An Wins Second Term as DPP Expands Local Footprint» (29 Nov)",
+     "url": "https://www.taiwanplus.com/news/taiwan-news/politics/261129002/kmt-taipei-mayor-chiang-wan-an-wins-second-term-as-dpp-expands-local-footprint"
+    },
+    {
+     "nome": "Al Jazeera – «Taiwan opposition party wins re-election in Taipei mayoral race» (28 Nov)",
+     "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race"
+    }
+   ]
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Strikes in hospitals and schools on the eve of the bank holiday; on Wednesday the civil service walks out and on Friday there is a new round of pay talks",
+   "estado": "Strikes called and under way today · turnout not yet known · talks scheduled for 4 Dec",
+   "data": "2026-11-30",
+   "texto": [
+    "There is a 24-hour national strike this Monday, 30 November, in the health services and in schools. On a day when many people are taking a «bridge» day off before Tuesday's bank holiday, workers at hospitals, local health units and other Ministry of Health services, including in the Azores and Madeira, are walking out, as are non-teaching staff in schools — operational and technical assistants, senior and specialist technicians. On Wednesday 2 December there is another 24-hour strike, this time for the whole civil service.",
+    "Who called it and why. The health strike was called by the national union of workers in public-purpose services and entities (STTS). The union speaks of 14- and 16-hour shifts, appraisals years overdue and careers that go nowhere, and says that, with no answer from the Government, the strike is «the tool that remains». It has called a rally for 10:00 outside the Hospital de Santa Maria in Lisbon. In schools, the strike was called by STMO, which wants dedicated career structures and pay scales and more staff per pupil. When operational assistants are missing, some schools may not even open, especially pre-schools and primary schools.",
+    "And patients? In hospitals there are minimum services set by an arbitration tribunal: A&E, inpatient care, intensive care, haemodialysis, cancer treatment and urgent surgery are guaranteed. For schools, as of Sunday, no minimum services had been published. Teachers in the Fenprof union are also on an overtime strike today and from 2 to 5 December.",
+    "Wednesday's strike has been called by Fesinap, a federation of independent unions, and could reach hospitals, schools, local councils and courts, where minimum services are already in place. Among other things, it wants a tax-free meal allowance of €10.20 a day. On Friday 4 December, the Government sits down again with the three largest civil service unions (Frente Comum, Fesap and STE), at their request. The Government says it is honouring the agreement on 2.3% rises for 2027 and gives no sign of going further; the unions are asking for more than 5%, and Frente Comum as much as 15%, because of rising inflation."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "The unions, scope and demands of today's strike match in DN and Notícias ao Minuto (both based on Lusa) and PressNET. The minimum services in health (arbitration ruling ARB/36/2026) and Fenprof's strike notice come from Simula, which compiles the official DGAEP list. The Fesinap strike on 2 Dec and its demands come from 24 Notícias and O Almeirinense; the minimum services in the courts come from the DGAJ (cited by Simula). The 4 Dec meeting and the proposals come from ECO (Lusa) and Observador. Turnout figures were not known at the time of going to press. The image is an archive one: the file has already been used and confirmed in the 20 Nov edition."
+   },
+   "fontes": [
+    {
+     "nome": "DN (Lusa) – «Trabalhadores da saúde e não docentes estão em greve nesta véspera de feriado» (Health workers and non-teaching staff on strike on the eve of the bank holiday) (30 Nov)",
+     "url": "https://www.dn.pt/sociedade/trabalhadores-da-sade-e-no-docentes-esto-em-greve-nesta-vspera-de-feriado"
+    },
+    {
+     "nome": "Notícias ao Minuto – «Trabalhadores da Saúde e não docentes em greve nacional hoje» (Health workers and non-teaching staff on national strike today) (30 Nov)",
+     "url": "https://www.noticiasaominuto.com/pais/3092224/trabalhadores-da-saude-e-nao-docentes-em-greve-nacional-hoje"
+    },
+    {
+     "nome": "PressNET – «Trabalhadores da saúde e não docentes em greve nacional esta segunda-feira» (Health workers and non-teaching staff on national strike this Monday) (30 Nov)",
+     "url": "https://pressnet.pt/2026/11/30/trabalhadores-da-saude-e-nao-docentes-em-greve-nacional-esta-segunda-feira/"
+    },
+    {
+     "nome": "Simula – «Greve 30 de novembro: professores, saúde e serviços mínimos» (30 November strike: teachers, health and minimum services)",
+     "url": "https://simula.pt/noticias/greve-30-novembro-2026-quem-abrange/"
+    },
+    {
+     "nome": "Simula – «Greve de 2 de dezembro: quem abrange e os serviços mínimos» (2 December strike: who it covers and the minimum services)",
+     "url": "https://simula.pt/noticias/greve-2-dezembro-2026-quem-abrange/"
+    },
+    {
+     "nome": "24 Notícias – «Quatro greves podem fechar escolas até 2 de dezembro» (Four strikes could close schools until 2 December) (19 Nov)",
+     "url": "https://24noticias.sapo.pt/atualidade/artigos/quatro-greves-podem-fechar-escolas-ate-2-de-dezembro"
+    },
+    {
+     "nome": "O Almeirinense – strikes on 30 November and 2 December (17 Nov)",
+     "url": "https://www.almeirinense.com/2026/11/17/greves-podem-afetar-escolas-saude-e-servicos-publicos-a-20-e-30-de-novembro-e-2-de-dezembro/"
+    },
+    {
+     "nome": "ECO – «Governo e sindicatos da Função Pública em negociação suplementar a 4 de dezembro» (Government and civil service unions in supplementary negotiations on 4 December) (26 Nov)",
+     "url": "https://eco.sapo.pt/2026/11/26/governo-e-sindicatos-da-funcao-publica-em-negociacao-suplementar-a-4-de-dezembro/"
+    },
+    {
+     "nome": "Observador – «Governo reúne com sindicatos da função pública a 4 de dezembro para negociação suplementar sobre salários» (Government meets civil service unions on 4 December for supplementary pay negotiations) (26 Nov, cited)",
+     "url": "https://observador.pt/2026/11/26/governo-reune-com-sindicatos-da-funcao-publica-a-4-de-dezembro-para-negociacao-suplementar-sobre-salarios/"
+    }
+   ],
+   "imagem": {
+    "commons": "Manif. Greve Geral, Portugal Dezembro, 11 2025.jpg",
+    "tipo": "arquivo",
+    "alt": "Demonstrators at a protest during the general strike of 11 December 2025 in Portugal",
+    "legenda": "Protest during the general strike of 11 December 2025 (archive image; does not show this Monday's strike)"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Spain turns right and Portuguese parties react each in their own way: Montenegro congratulates his «friend» Feijóo, the PS stands by Sánchez, Chega celebrates Vox",
+   "estado": "Statements published on X on election night · near-final results",
+   "data": "2026-11-29",
+   "texto": [
+    "The PP's victory in Sunday's Spanish election, on 29 November, drew quick reactions in Portugal. The prime minister, Luís Montenegro, said he had phoned Alberto Núñez Feijóo to congratulate him and promised joint work. The PS (the Socialist Party) showed support for Pedro Sánchez's Socialists, and Chega celebrated the rise of Vox, the far-right party that is expected to be decisive for the new Government in Madrid.",
+    "Montenegro wrote on the social network X that he had just spoken to his «friend» Feijóo, praised his «remarkable record in Galicia» and his «deep knowledge of Portugal», and concluded: «Let's work together to make our countries stronger.» On polling day itself, Feijóo had said that a PP Government would make cooperation with Portugal a priority.",
+    "On the opposition side, the tone was different. The PS, also on X, argued that the result shows the need to bring progressive forces together against the far right and reaffirmed its commitment to Iberian cooperation, with brief congratulations to Feijóo. André Ventura, the leader of Chega, congratulated Vox and declared that «corrupt socialism» had ended in Spain and will end across Europe.",
+    "What came out of the ballot boxes? With more than 99% of the votes counted, the PP won 132 seats (134 counting the two of UPN, its ally in Navarre), the PSOE 116 and Vox 52. Together, PP and Vox pass the absolute majority of 176 seats in the Congress. Turnout, at around 79.5%, was close to the 1982 record. If Feijóo forms a government, Lisbon and Madrid will be governed by parties from the same European political family, the European People's Party."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Montenegro's statements match in DN/Madeira (Lusa) and Jornal de Negócios. The reactions of the PS and Chega come only from Rádio Observador's 01:00, 03:00 and 08:00 news bulletins of 30 Nov (without the full text of the messages). Seats and turnout harmonised with the story in the World section: PP 132, PSOE 116 and Vox 52 according to the AP (more than 99% counted); A Bola and El Español give the PP 134 because they add the 2 UPN seats; turnout of 79.5% according to the AP and Lusa. Feijóo's statement about Portugal comes from Observador's liveblog."
+   },
+   "fontes": [
+    {
+     "nome": "DNOTICIAS.PT (Lusa) – «Montenegro felicita Feijóo pela sua vitória e espera trabalho conjunto» (Montenegro congratulates Feijóo on his victory and hopes for joint work) (29 Nov)",
+     "url": "https://www.dnoticias.pt/2026/11/29/514726-montenegro-felicita-feijoo-pela-sua-vitoria-e-espera-trabalho-conjunto/"
+    },
+    {
+     "nome": "Jornal de Negócios – «Montenegro felicita Feijóo pela vitória do PP e espera trabalho conjunto» (Montenegro congratulates Feijóo on the PP's victory and hopes for joint work) (29 Nov)",
+     "url": "https://www.jornaldenegocios.pt/economia/detalhe/montenegro-felicita-feijoo-pela-vitoria-do-pp-e-espera-trabalho-conjunto"
+    },
+    {
+     "nome": "Observador – «1h. Espanha. Montenegro felicita Feijóo, PS apoia Sánchez, Chega celebra Vox» (1 a.m. Spain. Montenegro congratulates Feijóo, PS backs Sánchez, Chega celebrates Vox) (30 Nov)",
+     "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2461/"
+    },
+    {
+     "nome": "Observador – «3h. Espanha. Direita controla agora todo o poder institucional» (3 a.m. Spain. The right now controls all institutional power) (30 Nov)",
+     "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2511/"
+    },
+    {
+     "nome": "Observador – «As notícias das 8h» (The 8 a.m. news) (30 Nov)",
+     "url": "https://observador.pt/programas/noticiario/as-noticias-das-8h-2593/"
+    },
+    {
+     "nome": "A Bola – «Oficial: PP vence eleições em Espanha e pode governar com o apoio do Vox» (Official: PP wins election in Spain and can govern with Vox's support) (30 Nov)",
+     "url": "https://abola.pt/noticias/oficial-pp-vence-eleicoes-em-espanha-e-pode-governar-com-o-apoio-do-vox-2026112923590460258"
+    },
+    {
+     "nome": "Observador – liveblog of the Spanish election (29 Nov)",
+     "url": "https://observador.pt/liveblogs/eleicoes-em-espanha-urnas-ja-abriram-e-pedro-sanchez-foi-o-primeiro-candidato-a-votar/"
+    }
+   ],
+   "imagem": {
+    "commons": "Luis Montenegro at EPP Summit, 21 March, Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "Luís Montenegro at a European People's Party summit in Brussels",
+    "legenda": "Luís Montenegro at an EPP summit in Brussels (archive image; not from this week)"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "1 December bank holiday: the Restoration ceremony stays in Restauradores, now free of tents, and Seguro sets off on four days of «Open Presidency»",
+   "estado": "Ceremony and Open Presidency announced for 1 Dec · full programme of the visit not released",
+   "data": "2026-11-30",
+   "texto": [
+    "Tuesday 1 December is a bank holiday: Restoration of Independence Day, which marks the end of Spanish rule in 1640. The traditional ceremony in Praça dos Restauradores, in Lisbon, with a military parade and flowers at the monument, will indeed take place there, attended by the President of the Republic. On Saturday 28 November, the Municipal Police removed the last tents of the housing protest camp that had occupied the square for two weeks.",
+    "The operation took place without violence, according to Observador. Most of the protesters had already left on Friday; around half a dozen tents remained. The movement says it was given a choice: either take them down, or have them taken down. José Ribeiro e Castro, president of the Sociedade Histórica da Independência de Portugal (the Historical Society of Portuguese Independence), which organises the celebrations, accepts «lighter» structures and some guests standing, and wants to open the Museu da Restauração (Restoration Museum), in the Palácio da Independência, afterwards. The camp says it will not return to Restauradores after the ceremonies.",
+    "On the same day, António José Seguro begins his second «Presidência Aberta» (Open Presidency, a tour of the country), devoted to social cohesion. It lasts four days, until 4 December, starting in the Lisbon Metropolitan Area and ending in the Alentejo. The President wants to hear from families, social institutions, local leaders and businesses. On 3 December he meets in Arraiolos with the mayors of the Alentejo and the MPs elected by the region; on the 4th, in Beja, he visits the Santa Casa da Misericórdia (a charitable institution) and gives a class at the Universidade Sénior (University of the Third Age).",
+    "Why does this matter? Seguro has been insisting on housing, wages and access to healthcare, and has said social cohesion «is not a slogan». The visit falls in the week of the urgent debate on the Budget, scheduled for Thursday 3 December in Parliament. In the first Open Presidency, in April, through the areas hit by the storms, the final report criticised a «culture of improvisation» in the State's response."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "The removal of the tents, Ribeiro e Castro's statements, the Restoration Museum and the movement's position come from Observador (28 Nov); Público reported the removal on the same day (headline read, article not opened). The President's attendance at the ceremonies and the start of the Open Presidency on 1 Dec come from Jornal Económico's agenda. The dates and theme of the Open Presidency match in Observador (Lusa) and CNN Portugal; the Arraiolos and Beja programme comes only from Lidador Notícias. The programme for 1 and 2 Dec was not found. What the protest camp's assembly decided on Sunday was not reported in the sources consulted. The time of the ceremony has not been confirmed."
+   },
+   "fontes": [
+    {
+     "nome": "Observador – «Polícia Municipal desmonta restantes tendas da Acampada nos Restauradores» (Municipal Police take down remaining tents of the Restauradores protest camp) (28 Nov)",
+     "url": "https://observador.pt/2026/11/28/policia-municipal-desmonta-restantes-tendas-da-acampada-nos-restauradores-movimento-discute-proximos-passos-no-domingo/"
+    },
+    {
+     "nome": "Público – «Polícia retira tendas da acampada dos Restauradores para cerimónia do 1.º de Dezembro» (Police remove tents of the Restauradores camp for the 1 December ceremony) (28 Nov, cited)",
+     "url": "https://www.publico.pt/2026/11/28/sociedade/noticia/policia-retira-tendas-acampada-restauradores-celebracoes-1-dezembro-2196682"
+    },
+    {
+     "nome": "Jornal Económico – «Topo da Agenda: o que não pode perder nos mercados e na economia esta semana» (Top of the agenda: what not to miss in markets and the economy this week)",
+     "url": "https://jornaleconomico.sapo.pt/noticias/topo-da-agenda-o-que-nao-pode-perder-nos-mercados-e-na-economia-esta-semana-140/"
+    },
+    {
+     "nome": "Observador (Lusa) – «Seguro faz Presidência Aberta entre 1 e 4 de dezembro sobre coesão social» (Seguro holds Open Presidency on social cohesion from 1 to 4 December) (18 Nov)",
+     "url": "https://observador.pt/2026/11/18/seguro-faz-presidencia-aberta-entre-1-e-4-de-dezembro-sobre-coesao-social/"
+    },
+    {
+     "nome": "CNN Portugal – «Seguro realiza segunda Presidência Aberta entre Lisboa e o Alentejo dedicada à coesão social» (Seguro holds second Open Presidency between Lisbon and the Alentejo devoted to social cohesion) (18 Nov)",
+     "url": "https://cnnportugal.iol.pt/presidencia-aberta/antonio-jose-seguro/seguro-realiza-segunda-presidencia-aberta-entre-lisboa-e-o-alentejo-dedicada-a-coesao-social/20261118/6afd7348d34e5a653d7348c0"
+    },
+    {
+     "nome": "Lidador Notícias – «Presidente da República estará em Beja a 4 de dezembro no âmbito da segunda Presidência Aberta» (President of the Republic to be in Beja on 4 December as part of the second Open Presidency) (27 Nov)",
+     "url": "https://lidadornoticias.pt/coesao-social-presidente-da-republica-estara-em-beja-a-4-de-dezembro-no-ambito-segunda-presidencia-aberta/"
+    },
+    {
+     "nome": "ECO – «ECO da Semana: Inflação, debate de urgência sobre OE2027 e emprego nos EUA» (ECO of the week: inflation, urgent debate on the 2027 Budget and US jobs) (29 Nov)",
+     "url": "https://eco.sapo.pt/2026/11/29/eco-da-semana-inflacao-debate-de-urgencia-sobre-oe2027-e-emprego-nos-eua/"
+    }
+   ],
+   "imagem": {
+    "commons": "Restauradores Square Lisbon (13991523924).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Praça dos Restauradores, in Lisbon, with the obelisk in the centre",
+    "legenda": "Praça dos Restauradores, in Lisbon (illustrative image; does not show the ceremonies or the protest camp)"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "More than 2,000 tonnes of food in two days: Food Bank fills its warehouses with the help of 40,000 volunteers",
+   "estado": "Figures released by the Federation of Food Banks · donations continue until 8 December",
+   "data": "2026-11-30",
+   "texto": [
+    "The Portuguese gave more than 2,086 tonnes of food to the Banco Alimentar Contra a Fome (Food Bank Against Hunger) over the weekend of 28 and 29 November. The collection took place in around 2,100 supermarkets in 21 regions, with more than 40,000 volunteers. The figures were released this Monday by the Portuguese Federation of Food Banks Against Hunger.",
+    "Where does the food go? From next week, the food goes to 2,400 charities, which hand it out as food parcels or meals to around 345,000 people in proven need. Isabel Jonet, president of the federation, thanked volunteers of all ages and of all political convictions. In the district of Braga alone, 158 tonnes were collected; in Madeira, 29.3.",
+    "Those who did not go shopping at the weekend, or who live abroad, can still help until 8 December: with vouchers on sale at supermarket tills or online, on the alimentestaideia.pt website.",
+    "The campaign comes in a year of pressure on families. The Food Bank points out that, according to EAPN Portugal, the poverty rate rises from 15.4% to 26.8% when housing costs are taken into account, and that almost half of poor adults (47.6%) are in work. In 2025, the 21 food banks distributed more than 25,000 tonnes of food, around 101 tonnes per working day."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "The national figures (2,086 tonnes, 2,100 shops, 40,000 volunteers, 2,400 institutions, 345,000 people, 8 Dec deadline) and the EAPN data match in Observador (Lusa) and Postal do Algarve, both based on the federation's statement; the sources contain no comparison with previous campaigns. The 158 t for Braga comes from the newspaper O Minho (headline) and the 29.3 t for Madeira from DNOTICIAS.PT (headline); these articles were not opened."
+   },
+   "fontes": [
+    {
+     "nome": "Observador (Lusa) – «Doadas mais de duas mil toneladas de alimentos ao Banco Alimentar em dois dias» (More than two thousand tonnes of food donated to the Food Bank in two days) (30 Nov)",
+     "url": "https://observador.pt/2026/11/30/doadas-mais-de-duas-mil-toneladas-de-alimentos-ao-banco-alimentar-em-dois-dias/"
+    },
+    {
+     "nome": "Postal – «Banco Alimentar recolhe mais de 2.086 toneladas de alimentos com a ajuda de 40 mil voluntários» (Food Bank collects more than 2,086 tonnes of food with the help of 40,000 volunteers) (30 Nov)",
+     "url": "https://postal.pt/nacional/banco-alimentar-recolhe-mais-de-2-086-toneladas-de-alimentos-com-a-ajuda-de-40-mil-voluntarios/"
+    },
+    {
+     "nome": "O Minho – «Banco Alimentar angaria 158 toneladas de alimentos no distrito de Braga» (Food Bank raises 158 tonnes of food in the district of Braga) (cited)",
+     "url": "https://ominho.pt/banco-alimentar-angaria-158-toneladas-de-alimentos-no-distrito-de-braga/"
+    },
+    {
+     "nome": "DNOTICIAS.PT – «Banco Alimentar da Madeira recolhe 29,3 toneladas de alimentos em campanha solidária» (Madeira Food Bank collects 29.3 tonnes of food in charity campaign) (29 Nov, cited)",
+     "url": "https://www.dnoticias.pt/2026/11/29/514729-banco-alimentar-da-madeira-recolhe-293-toneladas-de-alimentos-em-campanha-solidaria/"
+    }
+   ]
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "Cargo ship «Jim Lovell» on its way to the Space Station: it left on time on Sunday and arrives early on Tuesday morning",
+   "estado": "Launch confirmed on 29 Nov · capture by the robotic arm scheduled for Tuesday 1 Dec, around 07:35 (Lisbon time)",
+   "data": "2026-11-29",
+   "texto": [
+    "It left right on schedule. Northrop Grumman's Cygnus XL cargo ship «Jim Lovell» was launched on Sunday 29 November at 15:47 Lisbon time, on a SpaceX Falcon 9 rocket, from Cape Canaveral, in Florida. It is carrying around 5 tonnes of scientific experiments and supplies to the International Space Station, where it is due to arrive early on Tuesday morning, 1 December.",
+    "What is known since lift-off? According to NASA, the spacecraft opened its two solar panels, which power it during the roughly two-day journey to the station. The rocket's first stage came back to land at Cape Canaveral around eight minutes after lift-off, according to the specialist website Basenor. The weather forecast, which gave 60% odds on Friday, did not spoil the plans in the end.",
+    "Arrival is scheduled for 07:35 Lisbon time on Tuesday, a bank holiday in Portugal. NASA astronauts Jessica Watkins and Luke Delaney will grab the spacecraft with the Canadarm2 robotic arm. The ground team will then attach it to the Earth-facing port of the Unity module. NASA is broadcasting the arrival live from 06:10 Lisbon time, but not the installation.",
+    "On board are dozens of experiments designed for long journeys, from the Moon to Mars: a small greenhouse for growing food in microgravity, studies on muscle loss, on how cancer spreads and on medicines, and a radiation sensor. The spacecraft honours Jim Lovell, astronaut on the Apollo 8 and Apollo 13 missions. It stays docked until May 2027 and then burns up on re-entry into the atmosphere, loaded with rubbish."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Launch at 10:47 EST on 29 Nov (15:47 Lisbon time), the location, the cargo (~11,000 pounds, around 5 tonnes), the opening of the solar panels, capture at 02:35 EST on 1 Dec (07:35 Lisbon time) by Jessica Watkins and Luke Delaney, coverage from 01:10 EST (06:10 Lisbon time), installation on Unity's Earth-facing port without a broadcast and the stay until May 2027 confirmed in NASA's blogs of 29 Nov. Basenor (29 Nov) independently confirms the on-time launch, the separation of the spacecraft, the journey of around two days and the planned capture, and is the only source consulted for the return of the first stage (landing at LZ-40, around eight minutes after lift-off). Experiments according to SpaceAndSky and the United States Tribune (29 Nov, based on NASA). The time conversions and the conversion from pounds to tonnes are ours. The 28 Nov edition announced the launch; what is new is the confirmed departure."
+   },
+   "fontes": [
+    {
+     "nome": "NASA – «Cygnus XL Cargo Craft Launches Atop Falcon 9 Rocket to Resupply Crew» (29 Nov)",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/"
+    },
+    {
+     "nome": "NASA – «Cygnus XL Deploys Solar Arrays and Orbits Earth Toward Station» (29 Nov)",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth-toward-station/"
+    },
+    {
+     "nome": "Basenor – «SpaceX Launches Cygnus NG-25 to ISS, Lands Booster at LZ-40» (29 Nov)",
+     "url": "https://www.basenor.com/blogs/news/spacex-launches-cygnus-ng-25-to-iss-lands-booster-at-lz-40"
+    },
+    {
+     "nome": "SpaceAndSky – «Cygnus XL CRS-25 launch on Falcon 9 to the ISS» (29 Nov)",
+     "url": "https://spaceandsky.com/cygnus-xl-crs-25-falcon-9-launch-lovell-station/"
+    },
+    {
+     "nome": "United States Tribune – «NASA launches Northrop Grumman CRS-25 cargo to ISS»",
+     "url": "https://unitedstatestribune.com/science/nasa-launches-northrop-grumman-crs-25-cargo-to-iss/"
+    }
+   ],
+   "imagem": {
+    "commons": "The Cygnus XL cargo spacecraft approaches the International Space Station (iss073e0816153).jpg",
+    "tipo": "arquivo",
+    "alt": "Cygnus XL cargo ship, with its solar panels open, approaching the International Space Station, with the Earth in the background",
+    "legenda": "A Cygnus XL approaching the International Space Station on an earlier mission, in 2025 (NASA archive image; does not show the spacecraft launched on Sunday)"
+   }
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "Pakistan's first astronaut is back on Earth, with Hong Kong's first astronaut and another Chinese astronaut",
+   "estado": "Landing confirmed by the Xinhua agency on 30 Nov (Beijing time) · all three crew members in good health",
+   "data": "2026-11-30",
+   "texto": [
+    "Mission accomplished. The capsule of the Chinese spacecraft Shenzhou-23 landed in the early hours of this Monday, 30 November, Beijing time (Sunday night in Lisbon), at the Dongfeng landing site, in Inner Mongolia, in northern China. It was carrying the Pakistani Muhammad Zeeshan Ali, the first foreigner to visit the Chinese space station Tiangong, and the Chinese Zhang Zhiyuan and Li Jiaying. According to the official Xinhua agency, all three are in good health.",
+    "Ali stayed only around five days in orbit. He arrived at the station on 25 November, on Shenzhou-24, and returned on another spacecraft, with two of the crew members who had been there since the end of May. Zhang and Li clocked up 189 days in space, according to the Chinese newspaper Global Times. Li Jiaying, also known as Lai Ka-ying, is Hong Kong's first astronaut and, according to Reuters, the fourth Chinese woman to go into space.",
+    "Their luggage included samples from experiments. Among them, according to the Global Times, the first batch of cyanobacteria from a joint China–Pakistan study, micro-organisms that could one day help produce oxygen and food at bases on the Moon or Mars, and rice from the first generation grown from seeds sent to the station in May. Reuters says Ali was in charge of four joint experiments, in life sciences and materials science.",
+    "Three crew members remain on the station: Tang Hongbo and Wu Yi, who arrived with Ali, and the Shenzhou-23 commander, Zhu Yangzhu, who will stay around a year in orbit, the longest stay ever by a Chinese astronaut. It was the first mission of the Chinese crewed programme with a foreign astronaut, at a time when China aims to put people on the Moon by 2030 and the US wants to return there in 2028, according to the AP."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Landing at Dongfeng on 30 Nov (Beijing time), the crew and their good health according to Xinhua and Bernama; Ali's return and a Shenzhou-23 crew member staying for a year confirmed by the AP (via the Korea Times) and Reuters (via ThePrint, which published the story at 22:00 Lisbon time on Sunday, so the landing was earlier, on Sunday night in Lisbon). None of the agency sources read gave the exact time; a website with AI-generated text (Asia Daily) gives 05:21 Beijing time (21:21 Lisbon time), which was not used. 189 days, cyanobacteria, rice and the launch on 24 May according to the Global Times; the AP says Shenzhou-23 left in June, so «since the end of May» is used. Fourth Chinese woman in space and Ali's four experiments according to Reuters. Zhu Yangzhu's name comes from the 25 Nov edition and Asia Daily; the AP only says that one crew member stays for a year."
+   },
+   "fontes": [
+    {
+     "nome": "Xinhua – «Shenzhou-23 return capsule touches down, astronauts all sound» (30 Nov)",
+     "url": "https://english.news.cn/20261130/18144fb3e27e4832b1846a27975c6111/c.html"
+    },
+    {
+     "nome": "Global Times – Shenzhou-23 crew returns to Earth with China-Pakistan cyanobacteria samples (30 Nov)",
+     "url": "https://www.globaltimes.cn/page/202611/1375313.shtml"
+    },
+    {
+     "nome": "ThePrint (Reuters) – «China's Shenzhou-23 spacecraft carrying Pakistani astronaut lands» (30 Nov)",
+     "url": "https://theprint.in/world/chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-lands/3112657/"
+    },
+    {
+     "nome": "The Korea Times (AP) – «Pakistani, 2 Chinese astronauts return to Earth after China's first space mission with foreigner» (30 Nov)",
+     "url": "https://www.koreatimes.co.kr/world/20261130/pakistani-2-chinese-astronauts-return-to-earth-after-chinas-first-space-mission-with-foreigner"
+    },
+    {
+     "nome": "Bernama – «Shenzhou-23 Return Capsule Touches Down, Astronauts All Sound» (30 Nov)",
+     "url": "https://www.bernama.com/en/world/news.php?id=2641412"
+    }
+   ]
+  }
+ ],
+ "cultura": [
+  {
+   "rubrica": "cinema",
+   "titulo": "«Os Novos Sogros do Pior» (Focker-in-Law): Greg Focker becomes the father-in-law and Ariana Grande steals the show, but critics found the recipe reheated",
+   "ficha": {
+    "Original title": "Focker-in-Law (2026; USA)",
+    "Director": "John Hamburg; fourth film in the series that began with «Meet the Parents» (2000)",
+    "Cast": "Ben Stiller (Greg Focker), Robert De Niro (Jack Byrnes), Ariana Grande (Olivia), Skyler Gisondo (Henry), Teri Polo, Owen Wilson, Blythe Danner and Beanie Feldstein",
+    "Release in Portugal": "Thursday 26 November 2026 (distributed by NOS Audiovisuais); in the USA on 25 November; rated PG-13 in the USA; around 105 minutes",
+    "Reviews": "Mostly negative reviews: between 23% and 35% positive reviews on Rotten Tomatoes in the first few days, depending on the number of reviews counted (27% from 44 reviews, according to CBR)"
+   },
+   "texto": [
+    "The Fockers are back in Portuguese cinemas. «Os Novos Sogros do Pior» (Focker-in-Law), the fourth comedy in the series that began with «Meet the Parents», opened on Thursday 26 November. Directed by John Hamburg, it brings Ben Stiller and Robert De Niro together again and adds Ariana Grande to the cast. International critics, however, gave it a lukewarm reception.",
+    "The premise turns the story on its head. Now it is Greg Focker (Ben Stiller) who is on the side of the suspicious father-in-law. His son, Henry, wants to propose to his girlfriend, and Greg does not think the choice is a wise one at all. Olivia (Ariana Grande) is a life coach and former FBI hostage negotiator — and old Jack Byrnes (Robert De Niro), Greg's father-in-law, thinks she is perfect. The result is a family weekend full of misunderstandings.",
+    "The strong points, according to the reviews consulted, lie above all with Ariana Grande. Mark Kennedy, of the AP news agency, says she is the one who holds the film together and gives it exactly the shake-up the series needed; he even found it very funny. Peter Gray, of the AU Review, liked a character-driven studio comedy that does not try to be more than it is, and Linda Marric, of HeyUGuys, spoke of harmless fun.",
+    "The weak points are the repetition. Guy Lodge, of Variety, saw a tired sequel, in which the jokes seem stuck in time; Frank Scheck, of the Hollywood Reporter, regrets seeing Stiller and De Niro repeat the same routine; David Ehrlich, of IndieWire, compares it to Thanksgiving dinner leftovers; Gabrielle Moss, of Collider, feels it lacks the chemistry between the two leads that sustained the series. In short, according to the assessment that emerges from the reviews consulted: for those who like the Fockers and Ariana Grande, there are laughs, but almost everything feels like it has been seen before."
+   ],
+   "fontes": [
+    {
+     "nome": "filmSPOT – Films of the week: new releases in cinemas (26 November 2026)",
+     "url": "https://filmspot.pt/artigo/os-filmes-da-semana-estreias-nas-salas-de-cinema-26-de-novembro-2026-15118/"
+    },
+    {
+     "nome": "Magazine.HD – 10 films open this week in Portuguese cinemas and these are the 3 best (26 November)",
+     "url": "https://www.magazine-hd.com/apps/wp/estreiam-10-filmes-esta-semana-cinemas-portugueses-3-melhores-26-novembro/"
+    },
+    {
+     "nome": "Forbes, via Yahoo – «Focker In-Law»: Rotten Tomatoes Critics Splatter «Meet The Parents» Sequel (Tim Lammers, 23 Nov)",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/focker-law-rotten-tomatoes-critics-173135878.html"
+    },
+    {
+     "nome": "CBR – Robert De Niro's Return to Beloved Franchise After 16 Years Debuts With Brutal RT Score",
+     "url": "https://www.cbr.com/focker-in-law-rotten-tomatoes-score/"
+    },
+    {
+     "nome": "Enstarz – Focker-in-Law is landing with critics at 23 percent on Rotten Tomatoes (25 Nov)",
+     "url": "https://www.enstarz.com/articles/246732/20261125/focker-law-meet-parents-sequel-reviews.htm"
+    }
+   ],
+   "nota": "Release in Portugal on 26 Nov, Portuguese title, distributor NOS Audiovisuais and synopsis according to filmSPOT (article on the week's releases) and Magazine.HD (which also gives the wider cast and the film's place as the fourth comedy about the Focker family). Roles, the PG-13 rating and the reviews from the Hollywood Reporter, Variety, AU Review and HeyUGuys according to Forbes (35% from 20 reviews, 23 Nov); Olivia as a life coach, 105 minutes and the reviews from the AP, IndieWire, Collider and Variety according to CBR (27% from 44 reviews); 23% according to Enstarz (25 Nov). Rotten Tomatoes changed a lot in the first few days, hence a range is given. Forbes describes Blythe Danner as «Jack's wife and Greg's mother», which appears to be a slip (in the earlier films she is Pam's mother), so her role is not given. The reviews were read through these aggregators, not on the original pages. Cinemas, showtimes, versions and the Portuguese age rating were not confirmed; the filmSPOT page with the list of November releases could not be opened. The assessment emerges from the reviews consulted, not from our own viewing. The image is illustrative and was chosen from Commons search results; the file page could not be opened and the description comes from the file name.",
+   "imagem": {
+    "commons": "Ben Stiller at the 2024 Toronto International Film Festival (cropped).jpg",
+    "tipo": "ilustrativa",
+    "alt": "The actor Ben Stiller at a public event",
+    "legenda": "Ben Stiller, who plays Greg Focker again, at the Toronto International Film Festival in 2024 (illustrative image; does not show the film)"
+   }
+  },
+  {
+   "rubrica": "artista",
+   "titulo": "Fernando Pessoa died 91 years ago: the poet who multiplied himself into dozens of authors and left a trunk with more than 27,000 papers",
+   "ficha": {
+    "Birth and death": "13 June 1888, in Lisbon; 30 November 1935, at the Hospital de São Luís dos Franceses, in Lisbon, aged 47",
+    "Field": "Poetry, prose, criticism and translation; Portuguese modernism",
+    "Essential works": "«Mensagem» (Message, 1934), the only book in Portuguese published in his lifetime; poems by the heteronyms Alberto Caeiro, Ricardo Reis and Álvaro de Campos; «Livro do Desassossego» (The Book of Disquiet), by Bernardo Soares (first assembled in 1982); «35 Sonnets» and «Antinous» (1918), in English",
+    "Hallmark": "The heteronyms: invented authors, each with their own biography, style and view of the world",
+    "Why now": "91 years since his death on 30 November; exhibition «A Arca Eterna: Fernando Pessoa e a Posteridade» (The Eternal Ark: Fernando Pessoa and Posterity) at the Casa Fernando Pessoa, in Campo de Ourique, Lisbon, until 10 January 2027"
+   },
+   "texto": [
+    "Fernando Pessoa died 91 years ago, on 30 November 1935, at the Hospital de São Luís dos Franceses, in Lisbon. He was 47 and almost unknown: only around a tenth of what he wrote was published in his lifetime. Today he is the most widely read Portuguese poet in the world — and a rare case in literature, because he did not write as one author, but as many.",
+    "His life began in Lisbon, on 13 June 1888, but his youth was spent far away. From the age of seven he lived in Durban, in South Africa, where his stepfather was the Portuguese consul. He learned English so well that his first poems were written in that language. He returned to Lisbon in 1905 and never left again. He earned his living as a translator and commercial correspondent, writing letters in English and French for companies, and spent the rest of his time writing for himself and for avant-garde magazines. In 1915 he was part of the magazine «Orpheu», which launched modernism in Portugal.",
+    "What makes him unique are the heteronyms. Pessoa invented dozens of authors — Britannica speaks of more than 70 personalities —, each with their own style and way of seeing the world. There are three main ones: Alberto Caeiro, the poet of nature and simple things; Ricardo Reis, a classicist, concerned with fate; and Álvaro de Campos, an engineer, modern and restless, with a style reminiscent of Walt Whitman. Bernardo Soares, the author of «The Book of Disquiet», was for Pessoa a «semi-heteronym», who appeared when he was «tired or sleepy». Under his own name he signed «Mensagem» (Message, 1934), the only book in Portuguese that he published.",
+    "The final curiosity lies in what he left behind. Pessoa kept everything in a trunk, which in the end held more than 27,000 unpublished manuscripts. The publication of these papers began in 1942 and the inventory only started in 1968; «The Book of Disquiet» was only assembled in 1982. The last sentence he wrote, on 29 November, the day before his death, was in English: «I know not what tomorrow will bring». In 2009, his papers were classified as an asset of national interest. Until 10 January, the Casa Fernando Pessoa, in Lisbon, is devoting the exhibition «A Arca Eterna» (The Eternal Ark) to them."
+   ],
+   "fontes": [
+    {
+     "nome": "Imprensa Nacional – «I know not what tomorrow will bring» — 83 years since Pessoa's death",
+     "url": "https://imprensanacional.pt/i-know-not-what-tomorrow-will-bring-83-anos-do-desaparecimento-de-pessoa/"
+    },
+    {
+     "nome": "Encyclopaedia Britannica – Fernando Pessoa",
+     "url": "https://www.britannica.com/biography/Fernando-Pessoa"
+    },
+    {
+     "nome": "Casa Fernando Pessoa – Fernando Pessoa (works)",
+     "url": "https://casafernandopessoa.pt/en/fernando-pessoa/work/fernando-pessoa"
+    },
+    {
+     "nome": "Casa Fernando Pessoa – The Eternal Ark: Fernando Pessoa and Posterity",
+     "url": "https://casafernandopessoa.pt/en/cfp/eternal-ark-fernando-pessoa-and-posterity"
+    }
+   ],
+   "nota": "Date, place and cause of death (liver crisis, not mentioned in the text), age, around a tenth of the work published in his lifetime, works published in his lifetime, the trunk with more than 27,000 manuscripts, publication since 1942, inventory since 1968, the last sentence dated 29 Nov and the classification of his papers (2009 decree) according to the Imprensa Nacional. Birth, Durban (from the age of seven, stepfather a consul), return in 1905, commercial translator, «Orpheu» (1915), more than 70 personalities, the description of the heteronyms, the comparison of Campos with Whitman, «Mensagem» receiving little attention and «The Book of Disquiet» assembled in 1982 according to Britannica. «Mensagem» as the only book in Portuguese, the heteronyms presented in «Orpheu» and «Athena» and Bernardo Soares as a semi-heteronym («tired or sleepy») according to the Casa Fernando Pessoa. The idea of «commercial correspondent» (letters in English and French) is general knowledge, consistent with Britannica's «commercial translation». The exhibition «A Arca Eterna» is on the Casa Fernando Pessoa page until 10 Jan 2027; Time Out gives other dates, on a page of uncertain date, so free entry on 30 Nov is not mentioned. The statement «the most widely read Portuguese poet in the world» is a common assessment, not a measured fact. The image was chosen from Commons search results; the file page could not be opened and the description comes from the file name.",
+   "imagem": {
+    "commons": "Pessoa chapeu.jpg",
+    "tipo": "arquivo",
+    "alt": "Old black-and-white photograph of Fernando Pessoa, wearing a hat",
+    "legenda": "Fernando Pessoa wearing a hat, in an old photograph (archive image)"
+   }
+  },
+  {
+   "rubrica": "sabias",
+   "titulo": "Did you know that cinema switched to 24 frames per second because of sound?",
+   "texto": [
+    "A film is nothing more than a sequence of still photographs, shown so quickly that the brain joins them into movement. In cinema, the rule is to show 24 frames per second. That number was not chosen because it is ideal for the eyes: it was fixed in 1927, when cinema began to talk, because of sound.",
+    "Before that, everyone did it their own way. In the silent era, many cameras were hand-cranked, turned by hand by the operator, and the speed varied from film to film and even from scene to scene. Around 16 frames per second became an informal standard, because it was the lowest speed that still gave fluid movement — and film stock costs money. In the cinema, projectionists also had leeway to speed up or slow down.",
+    "With sound, that was no longer possible. The soundtrack now ran on the film itself, alongside the images, and if the reel ran faster or slower, the voices became too high or too low and no longer matched the lips. A constant speed was needed. The engineers of the Vitaphone and Movietone systems concluded that 24 frames per second was the minimum that did not spoil the sound quality. It was a compromise: more frames would use more film stock.",
+    "Almost a hundred years later, the number has stuck. Some tried going higher: Peter Jackson shot «The Hobbit» trilogy at 48 frames per second, and many viewers felt it looked like video rather than cinema. We have grown so used to 24 frames that this slight judder in the movement has become, for us, the very look of cinema. Next time you watch a film in a cinema, you'll know where that rhythm comes from."
+   ],
+   "fontes": [
+    {
+     "nome": "Encyclopaedia Britannica – Motion-picture technology: Introduction of sound",
+     "url": "https://www.britannica.com/technology/motion-picture-technology/Introduction-of-sound"
+    },
+    {
+     "nome": "MUBI Notebook – «Dreams Per Second: A History of the Frame Rate» (Bilge Ebiri)",
+     "url": "https://mubi.com/notebook/posts/dreams-per-second-a-history-of-the-frame-rate"
+    },
+    {
+     "nome": "Sortir à Paris – Film: Why is 24 frames per second still the standard?",
+     "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/356235-cinema-why-24-frames-per-second-remains-the-benchmark"
+    }
+   ],
+   "nota": "Standardisation in 1927 at 24 frames per second (90 feet per minute on 35 mm), variable speeds in the silent era and the need for a constant speed to synchronise sound and image according to Britannica. Hand-cranked cameras, 16 frames per second as an informal standard because it was the lowest speed with fluid movement and cheap, 24 as the minimum that did not harm the sound according to the Vitaphone and Movietone engineers, and «The Hobbit» at 48 frames per second being poorly received according to MUBI. The compromise between sound quality and the cost of film stock, and double the film stock at 48 frames, according to Sortir à Paris (which cites Adobe). The idea that projectionists could speed up or slow down and the effect of speed on the pitch of voices are general explanations, not confirmed in the sources read in these terms; the optical soundtrack on the film refers to Movietone sound (Vitaphone used discs). The image was chosen from Commons search results; the file page could not be opened and the description comes from the file name.",
+   "imagem": {
+    "commons": "35mm film audio macro.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Enlarged detail of a 35 mm cinema film, with the perforations and the sound strip next to the images",
+    "legenda": "35 mm film seen close up, with the soundtrack recorded alongside the images (illustrative image)"
+   }
+  },
+  {
+   "rubrica": "movimento",
+   "titulo": "Maus Hábitos: the fourth floor of an art deco garage in Porto that for a quarter of a century has brought together concerts, exhibitions, residencies and food",
+   "ficha": {
+    "Origin": "Turn of the millennium (around 2000), as an artists' residency project with a bar, created by visual artists",
+    "Where": "Rua de Passos Manuel, 178, 4th floor, Porto (Garagem Passos Manuel building, from 1939)",
+    "Field": "Music, visual arts, performance, artists' residencies, parties and food",
+    "Participants": "Artistic programming by Saco Azul – Associação Cultural (a cultural association); emerging and established artists, Portuguese and foreign; partner collectives such as Porta-Jazz",
+    "Why now": "Weekly programme; this week, concerts by Mães Solteiras (3 Dec) and FOGO FOGO (4 Dec), cabaret and fairs on Saturdays"
+   },
+   "texto": [
+    "In Porto, there is a cultural venue on the fourth floor of a garage. Maus Hábitos (Bad Habits) moved in around the year 2000 to the Garagem Passos Manuel building, an art deco construction from 1939, in the city centre. It was born as an artists' residency project with a bar and is today one of the best-known places in the city to see concerts, exhibitions and performances. It calls itself an «Espaço de Intervenção Cultural» (Space for Cultural Intervention).",
+    "The starting idea was simple: to create a place where things could happen. According to Maus Hábitos itself, it was founded by a group of visual artists. In the early years, between 2000 and 2006, it worked as a permanent artists' residency, and the photographer Daniel Pires documented that time. With success, night gradually mixed with day, and the space took on the identity of those who passed through. Its motto is experimentation without judgement and without institutionalisation: it is not a gallery, a studio, a nightclub or a theatre, but it borrows a little from each.",
+    "What goes on there? The artistic programming is run by Saco Azul, a cultural association. There are concerts, with an eye on emerging names in independent and alternative music; exhibitions every month, in a trapezoid-shaped white room; a gallery for large-format photography and digital art; residencies; dance nights at the weekend; and dinners in which the concert hall becomes a restaurant, with cinema, improvised jazz or live podcasts. On Saturdays there are themed fairs, for records, art or second-hand clothes.",
+    "Why does this matter? Because an independent venue like this gives a stage to those who are just starting out and connects the city's artists, audiences and collectives. On Tuesdays, for example, it hosts «Jazz à Mesa» (Jazz at the Table), by the Porta-Jazz association. This week, according to the venue's listings, there is a concert by Mães Solteiras on Thursday 3 December, and by FOGO FOGO on Friday the 4th. The full programme is on the Maus Hábitos website."
+   ],
+   "fontes": [
+    {
+     "nome": "Maus Hábitos – About",
+     "url": "https://maushabitos.com/en/about/"
+    },
+    {
+     "nome": "Maus Hábitos – O Maus (The Maus)",
+     "url": "https://www.maushabitos.com/en/o-maus"
+    },
+    {
+     "nome": "Maus Hábitos – Picture Generation, 18 years of Bad Habits (28 Mar 2014)",
+     "url": "https://maushabitos.com/en/events/280314-picture-generation-18-years-of-bad-habits"
+    },
+    {
+     "nome": "Open House Porto 2018 – Garagem Passos Manuel",
+     "url": "https://2018.openhouseporto.com/en/places/garagem-passos-manuel"
+    },
+    {
+     "nome": "Visit Porto – Maus Hábitos – Espaço de Intervenção Cultural",
+     "url": "https://visitporto.travel/en-GB/poi/5cd04b52f979e000011cf7d2"
+    },
+    {
+     "nome": "RTP – Maus Hábitos acolhe exposição de cinco artistas sobre a temática da serra (Maus Hábitos hosts exhibition by five artists on the theme of the mountains) (10 Sep 2020)",
+     "url": "https://www.rtp.pt/noticias/cultura/maus-habitos-acolhe-exposicao-de-cinco-artistas-sobre-a-tematica-da-serra_n1257983"
+    }
+   ],
+   "nota": "The move to the 4th floor of the Garagem Passos Manuel around 2000, the 1939 building (architect Mário Abreu) and the address according to Open House Porto. Founding by visual artists, the spaces (trapezoid room, MUPI gallery), activities, Saco Azul, Saturday fairs and listings (Jazz à Mesa with Porta-Jazz on 1 Dec, Mães Solteiras on 3 Dec, FOGO FOGO on 4 Dec) according to the Maus Hábitos «About» page. The permanent residency between 2000 and 2006, Daniel Pires's photographs and the project's evolution according to the 2014 event page. The definition («it is not a gallery, studio, nightclub, theatre…») according to Visit Porto; the motto of experimentation without institutionalisation according to the «O Maus» page. RTP confirms the name «Espaço de Intervenção Cultural» and the role of Saco Azul. The founding date varies across sources (the Maus Hábitos page speaks of 1999; Sábado marked 15 years in 2016; the 2014 page speaks of 18 years), hence «around the year 2000» and «a quarter of a century». The founders' names and the times and prices of this week's concerts were not confirmed. No photograph of the venue's interior was found on Commons: an image of the garage building is used, chosen from Commons search results; the file page could not be opened and the description comes from the file name.",
+   "imagem": {
+    "commons": "Garagem Passos Manuel - an art deco multi-storey garage (53276206093).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Front of the art deco Garagem Passos Manuel building, in Porto",
+    "legenda": "The Garagem Passos Manuel, a 1939 art deco building in Porto, on whose fourth floor Maus Hábitos operates (illustrative image; does not show the interior or an event)"
+   }
+  }
+ ],
+ "agenda_aviso": "Getting around: according to Metro do Porto, the train drivers' strike called by SMAQ (the national train drivers' union) extends until Friday 4 December, but with a «slight» impact and a service close to normal. On Monday 30, Wednesday 2 and Thursday 3, the Yellow line (D) runs every 5 minutes from 07:00 to 10:00 and every 6 minutes from 16:00 to 20:00; the Blue (A) every 12 minutes from 07:00 to 10:00 and every 15 from 10:00 to 22:00; the Orange (F) every 12 minutes from 07:00 to 10:00 and every 15 until 20:00; the Red (B) and the Green (C) every 15 minutes at peak times; and the Violet (E) every 30 minutes. On the bank holiday on Tuesday 1, the operator does not expect disruption and runs its usual bank holiday timetable. STCP (Porto's bus company) is increasing journeys by 20% on the bank holidays of 1 and 8 December and uses Saturday timetables on those days (Rádio Metropolitana Porto and Viva Porto, 26 and 27 November). On the STCP website: from today, 30, lines 18 and 22 are suspended and the 900 changes route because of roadworks on Rua da Restauração; today the 500 also changes route (roadworks on Av. Brasil); and on 1 December lines 701 and 703 to 707 are diverted for the Corrida de São Silvestre de Valongo (a road race). No STCP strike was found. At CP (Portuguese Railways), the train drivers' strike ended on 27 November; there are reports (JN and TSF) that the union is threatening a new strike in December, but none was found scheduled for these four days (the articles could not be opened, only the headlines). Sources consulted today: the Casa da Música listings (English version) and the «Boulez e Zappa» page; the «Panda Bear & Sonic Boom» and «L'amour du risque» pages of the Teatro Municipal do Porto; the Serralves listings and the «Cylene» page; the Porto Planetarium's timetables and price list; on Agenda Porto, the Christmas programme, the «Natal no Porto 2026» page and the pages of the events mentioned; the Time Out Porto page on the «Auto da Barca do Inferno»; and the Metro do Porto notice about the strike. It was not possible to open: the TNSJ page and box office (so the performances and price of the «Auto da Barca do Inferno» come only from Time Out), the general programme of the Teatro Municipal do Porto, the page for «Victor como toda a gente» (left out, although previous editions listed performances until 6 December), the Praça da Fantasia page (Agenda Porto's Christmas page only confirms that it runs from 28 November to 10 January, at the Rotunda da Boavista, with no daily or bank holiday opening hours) and the Coliseu website. There are no concerts in the Casa da Música listings on 1 and 3 December. The Planetarium only opens to the public at 16:00 on weekdays. No sold-out information was found for any of the events. Where «To be confirmed» appears or a detail is missing, it was not in the source.",
+ "agenda": [
+  {
+   "dia": "2026-11-30",
+   "eventos": [
+    {
+     "nome": "Planetarium session chosen by the audience",
+     "descricao": "In the late afternoon on weekdays, the Porto Planetarium opens its dome to the general public for a session whose film is chosen by the first visitors to arrive.",
+     "horario": "16:00",
+     "tipo": "Family / Science",
+     "local": "Planetário do Porto – Centro Ciência Viva, Rua das Estrelas, s/n, 4150-762 Porto",
+     "preco": "€6.60 (adult); €4.40 (ages 3–17 and over-65s); €15.40 (family); free up to age 2",
+     "url": "https://www.planetario.up.pt/pt/planear/horarios",
+     "ligacao": "Planetário do Porto",
+     "nota": "The 16:00 session on Monday 30 confirmed today in the calendar on the timetable page (until 16:00 there are sessions for schools); prices confirmed today in the price list (30% discount with a U. Porto card or Porto. card, not combinable and not valid on the family ticket). Box office: 226 089 800. Running time not given."
+    },
+    {
+     "nome": "The 8x4 choir at Largo do Amor de Perdição",
+     "descricao": "The 8x4 group brings music to the square, in one of the concerts of Porto's Christmas Programme, which this year extends to the parishes with choirs and classical music in churches, auditoriums and hospitals.",
+     "horario": "18:00",
+     "tipo": "Christmas / Music (free)",
+     "local": "Largo do Amor de Perdição (Campo dos Mártires da Pátria), Porto",
+     "preco": "Free entry",
+     "url": "https://www.agenda-porto.pt/evento/3011-coro-8x4/",
+     "ligacao": "Agenda Porto",
+     "nota": "Date, time, venue and free entry confirmed today on Agenda Porto (Porto Christmas Programme). The page gives no repertoire or running time. Outdoors: may depend on the weather."
+    },
+    {
+     "nome": "Eliana Glass + Anne Paceo + Mammal Hands (Misty Fest)",
+     "descricao": "A night of contemporary jazz in three parts: the voice and piano of Eliana Glass, drummer Anne Paceo with the album «Atlantis» and the British trio Mammal Hands with «Circada».",
+     "horario": "20:00",
+     "tipo": "Music",
+     "local": "Casa da Música (Sala Suggia), Av. da Boavista, 604-610, 4149-071 Porto",
+     "preco": "€20 to €40",
+     "url": "https://casadamusica.com/en/event/mammal-hands-anne-paceo-2/?selected_session=50687",
+     "ligacao": "Casa da Música",
+     "nota": "Date, time, hall and prices reconfirmed today in the Casa da Música listings (English version), with no sold-out notice. Each artist's programme and the M/6 (age) rating come from previous editions. Running time not given. Event repeated from previous editions."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-01",
+   "eventos": [
+    {
+     "nome": "Planetarium on the bank holiday: «Somos os Guardiões» (We Are the Guardians) and «3clipse»",
+     "descricao": "On the bank holiday, the Porto Planetarium has two sessions for the general public, one at 15:00 and the other at 16:00.",
+     "horario": "15:00 («Somos os Guardiões») and 16:00 («3clipse»)",
+     "tipo": "Family / Science",
+     "local": "Planetário do Porto – Centro Ciência Viva, Rua das Estrelas, s/n, 4150-762 Porto",
+     "preco": "€6.60 (adult); €4.40 (ages 3–17 and over-65s); €15.40 (family); free up to age 2",
+     "url": "https://www.planetario.up.pt/pt/planear/horarios",
+     "ligacao": "Planetário do Porto",
+     "nota": "Sessions and titles for 1 December reconfirmed today in the calendar on the timetable page (Saturdays and bank holidays: sessions at 15:00 and 16:00); prices confirmed today in the price list. The page does not describe the sessions or give an age range or running time. Box office: 226 089 800. Event repeated from previous editions."
+    },
+    {
+     "nome": "Coro Mille Voci – Christmas concert",
+     "descricao": "The Porto choir, founded in 1992 and still conducted by maestro António Diogo, sings a repertoire ranging from 17th-century polyphony to contemporary music.",
+     "horario": "16:00",
+     "tipo": "Christmas / Music (free)",
+     "local": "Igreja Paroquial de Santo António das Antas, Porto",
+     "preco": "Free entry",
+     "url": "https://www.agenda-porto.pt/evento/0112-coro-mille-voci/",
+     "ligacao": "Agenda Porto",
+     "nota": "Date, time, venue and free entry confirmed today on Agenda Porto (Porto Christmas Programme, recommended for families). The page does not give the church's exact address or the running time."
+    },
+    {
+     "nome": "Mário Daniel + Nook: «Christmas Wonder»",
+     "descricao": "The magician Mário Daniel and the group Nook combine illusionism and jazz to breathe new life into classic Christmas songs, with humour and plenty of audience participation, for the whole family.",
+     "horario": "18:00",
+     "tipo": "Christmas / Music and magic (free)",
+     "local": "Avenida dos Aliados, Porto",
+     "preco": "Free entry",
+     "url": "https://www.agenda-porto.pt/evento/112-mario-daniel-nook-christmas-wonder/",
+     "ligacao": "Agenda Porto",
+     "nota": "Date, time, venue and free entry reconfirmed today on Agenda Porto and on the «Natal no Porto 2026» page, with Portuguese Sign Language interpretation and access ramps. Running time not given. Outdoors: may depend on the weather. Event repeated from previous editions."
+    },
+    {
+     "nome": "François J. Bonnet & Stephen O'Malley: Cylene",
+     "descricao": "The duo, born in 2018 from a commission by the Atonal festival, makes music that is at once serene and restless, reminiscent of the calm before or after the storm.",
+     "horario": "18:30",
+     "tipo": "Music (Stephen O'Malley Focus)",
+     "local": "Auditório do Museu de Serralves, Rua D. João de Castro, 210, Porto",
+     "preco": "€13; €9 (Friends of Serralves, students, ages 12–18 and over-65s)",
+     "url": "https://www.serralves.pt/en/atividades-serralves/0112-francois-j-bonnet-andamp-stephen-oand39malley-cylene/",
+     "ligacao": "Serralves",
+     "nota": "Date, time, hall and prices reconfirmed today on the concert page and in the Serralves listings (it is the only activity in the listings between 30 November and 3 December), with a link to tickets and no sold-out notice. Running time not given. The address comes from previous editions. Event repeated from previous editions."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-02",
+   "eventos": [
+    {
+     "nome": "Planetarium session chosen by the audience",
+     "descricao": "In the late afternoon on weekdays, the Porto Planetarium opens its dome to the general public for a session whose film is chosen by the first visitors to arrive.",
+     "horario": "16:00",
+     "tipo": "Family / Science",
+     "local": "Planetário do Porto – Centro Ciência Viva, Rua das Estrelas, s/n, 4150-762 Porto",
+     "preco": "€6.60 (adult); €4.40 (ages 3–17 and over-65s); €15.40 (family); free up to age 2",
+     "url": "https://www.planetario.up.pt/pt/planear/horarios",
+     "ligacao": "Planetário do Porto",
+     "nota": "The 16:00 session on Wednesday 2 confirmed today in the calendar on the timetable page (until 16:00 there are sessions for schools); prices confirmed today in the price list (30% discount with a U. Porto card or Porto. card, not combinable and not valid on the family ticket). Box office: 226 089 800. Running time not given."
+    },
+    {
+     "nome": "Rock School Porto – Christmas concert",
+     "descricao": "A show in two parts: first, student bands play live pop and rock; then a choir presents a Christmas set.",
+     "horario": "18:30",
+     "tipo": "Christmas / Music (free)",
+     "local": "Largo do Amor de Perdição (Campo dos Mártires da Pátria), Porto",
+     "preco": "Free entry",
+     "url": "https://www.agenda-porto.pt/evento/0212-rock-school-porto/",
+     "ligacao": "Agenda Porto",
+     "nota": "Date, time, venue, free entry and running time (around 60 minutes) confirmed today on Agenda Porto (Porto Christmas Programme), which also mentions a sensory regulation room and a play area for children, both free. At the same time and in the same square, the Rancho Folclórico do Porto (a folk dance group) is billed («Ranchos pela Cidade»). Outdoors: may depend on the weather."
+    },
+    {
+     "nome": "«Auto da Barca do Inferno» (The Ship of Hell), by Gil Vicente, directed by Marta Pazos",
+     "descricao": "Dead, the characters arrive at a quay where an Angel and a Devil decide who goes on to Paradise and who goes to Hell; the 1517 play returns to the stage in a co-production with the Centro Dramático Galego (Galician Drama Centre).",
+     "horario": "19:00",
+     "tipo": "Theatre",
+     "local": "Teatro Nacional São João, Praça da Batalha, Porto",
+     "preco": "€7 to €16.80 (according to Time Out Porto)",
+     "url": "https://www.tnsj.pt/pt/espetaculos/7266/auto-da-barca-do-inferno/",
+     "ligacao": "TNSJ",
+     "nota": "The Wednesday 2 session at 19:00 and prices confirmed today only on the Time Out Porto page, which lists performances until 12 December (running until the 13th). It was not possible to open the TNSJ page or the box office today: age rating, running time and availability to be confirmed (previous editions gave around 1h30)."
+    },
+    {
+     "nome": "«Boulez e Zappa» (Boulez and Zappa) – Remix Ensemble Casa da Música",
+     "descricao": "The Remix Ensemble, conducted by Susanne Blumenthal and with soprano Christina Bock, pairs Pierre Boulez's «Le marteau sans maître» with Frank Zappa's «The Perfect Stranger».",
+     "horario": "19:30",
+     "tipo": "Music",
+     "local": "Casa da Música (Sala Suggia), Av. da Boavista, 604-610, 4149-071 Porto",
+     "preco": "€22 to €26",
+     "url": "https://casadamusica.com/en/event/boulez-and-zappa/?selected_session=47278",
+     "ligacao": "Casa da Música",
+     "nota": "M/6 (age rating). Date, time, hall, performers, programme and prices (€26 in rows A–K, €24 in L–U, €22 in UU–YY; discounts for Friends, under-30s, students and over-65s, among others) confirmed today on the concert page and in the listings, with no sold-out notice. Running time not given. Event repeated from yesterday's edition."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-03",
+   "eventos": [
+    {
+     "nome": "Compagnie Bakélite: «L'amour du risque»",
+     "descricao": "A ballet of robot vacuum cleaners: a man is expecting a romantic candlelit dinner, but the automatic service, run by artificial intelligence, goes haywire and the machines seem to take on human intentions.",
+     "horario": "10:30 and 14:30",
+     "tipo": "Theatre / Family",
+     "local": "Teatro Rivoli, Praça D. João I, 4000-295 Porto (Pequeno Auditório)",
+     "preco": "€2.50",
+     "url": "https://www.teatromunicipaldoporto.pt/en/programa/compagnie-bak-lite-l-amour-du-risque-amor-ao-risco/",
+     "ligacao": "Teatro Municipal do Porto",
+     "nota": "M/6 (age rating), 30 minutes. Performances (3rd at 10:30 and 14:30; 4th at 10:30; 5th at 16:00), hall and price confirmed today on a mirror version of the Teatro Municipal do Porto page (tickets on BOL), which shows no sold-out notice. Weekday morning performances may have many school groups: on Saturday 5 there is a performance at 16:00."
+    },
+    {
+     "nome": "Planetarium session chosen by the audience",
+     "descricao": "In the late afternoon on weekdays, the Porto Planetarium opens its dome to the general public for a session whose film is chosen by the first visitors to arrive.",
+     "horario": "16:00",
+     "tipo": "Family / Science",
+     "local": "Planetário do Porto – Centro Ciência Viva, Rua das Estrelas, s/n, 4150-762 Porto",
+     "preco": "€6.60 (adult); €4.40 (ages 3–17 and over-65s); €15.40 (family); free up to age 2",
+     "url": "https://www.planetario.up.pt/pt/planear/horarios",
+     "ligacao": "Planetário do Porto",
+     "nota": "The 16:00 session on Thursday 3 confirmed today in the calendar on the timetable page (until 16:00 there are sessions for schools); prices confirmed today in the price list (30% discount with a U. Porto card or Porto. card, not combinable and not valid on the family ticket). Box office: 226 089 800. Running time not given."
+    },
+    {
+     "nome": "«Beat Raíz», by Balleteatro",
+     "descricao": "Contemporary urban dance drawing on Portuguese cultural roots, linking tradition and the present, the collective and the individual.",
+     "horario": "18:30",
+     "tipo": "Christmas / Dance (free)",
+     "local": "Largo do Amor de Perdição (Campo dos Mártires da Pátria), Porto",
+     "preco": "Free entry",
+     "url": "https://www.agenda-porto.pt/evento/0312-beat-raiz/",
+     "ligacao": "Agenda Porto",
+     "nota": "Date, time, venue and free access confirmed today on Agenda Porto (Porto Christmas Programme), with a sensory regulation room and a play area for children. Running time not given. At the same time and in the same square, the Rancho Folclórico de Paranhos (a folk dance group) is billed. Outdoors: may depend on the weather."
+    },
+    {
+     "nome": "«Auto da Barca do Inferno» (The Ship of Hell), by Gil Vicente, directed by Marta Pazos",
+     "descricao": "Dead, the characters arrive at a quay where an Angel and a Devil decide who goes on to Paradise and who goes to Hell; the 1517 play returns to the stage in a co-production with the Centro Dramático Galego (Galician Drama Centre).",
+     "horario": "19:00",
+     "tipo": "Theatre",
+     "local": "Teatro Nacional São João, Praça da Batalha, Porto",
+     "preco": "€7 to €16.80 (according to Time Out Porto)",
+     "url": "https://www.tnsj.pt/pt/espetaculos/7266/auto-da-barca-do-inferno/",
+     "ligacao": "TNSJ",
+     "nota": "The Thursday 3 session at 19:00 and prices confirmed today only on the Time Out Porto page, which lists performances until 12 December (running until the 13th). It was not possible to open the TNSJ page or the box office today: age rating, running time and availability to be confirmed (previous editions gave around 1h30)."
+    },
+    {
+     "nome": "Panda Bear & Sonic Boom: «A ? of WHEN»",
+     "descricao": "The duo presents their second joint album: ten songs with harp loops, steel drums, pedal steel and echoes of mariachi, about digital fatigue, political confusion and ecological anxiety, but in an optimistic spirit.",
+     "horario": "21:30",
+     "tipo": "Music",
+     "local": "Teatro Rivoli, Praça D. João I, 4000-295 Porto (Grande Auditório)",
+     "preco": "€12",
+     "url": "https://teatromunicipaldoporto.pt/en/programa/panda-bear-sonic-boom-a-of-when/",
+     "ligacao": "Teatro Municipal do Porto",
+     "nota": "M/6 (age rating), 1 hour. Date, time, hall and price confirmed today on the Teatro Municipal do Porto page (tickets on BOL), which shows no sold-out notice."
+    }
+   ]
+  }
+ ],
+ "em_2_minutos": [
+  {
+   "texto": "Feijóo's PP won the Spanish general election without a majority; with Vox, which rose to 52 seats, it has 184 of 350 seats. Sánchez conceded defeat.",
+   "noticia": 9
+  },
+  {
+   "texto": "Estonia closes all car and pedestrian crossings to Russia today, at 17:00 Lisbon time, for at least six months, and accuses Moscow of sabotage; Russia denies it.",
+   "noticia": 10
+  },
+  {
+   "texto": "Health and schools on strike today, with minimum services in hospitals; on Wednesday there is a civil service strike and, on Friday, the Government and unions return to pay talks.",
+   "noticia": 13
+  },
+  {
+   "texto": "A cyberattack on the UK's Department for Work and Pensions has left millions without online access to pensions and benefits; the Government says payments are continuing.",
+   "noticia": 1
+  },
+  {
+   "texto": "OpenAI is suing Apple, accusing it of stealing secrets and pressuring suppliers; it is responding to the lawsuit Apple brought against it in July.",
+   "noticia": 4
+  },
+  {
+   "texto": "The Cygnus XL cargo ship «Jim Lovell» left on Sunday for the International Space Station, with around 5 tonnes of experiments and supplies; it arrives on Tuesday morning.",
+   "noticia": 17
+  }
+ ],
+ "acompanhar": [
+  {
+   "quando": "Tuesday 1 Dec",
+   "texto": "Restoration bank holiday, with a ceremony in Restauradores; Seguro begins four days of Open Presidency. In the morning (around 07:35 Lisbon time), planned capture of the Cygnus XL by the Space Station's robotic arm.",
+   "noticia": 15
+  },
+  {
+   "quando": "Wednesday 2 Dec",
+   "texto": "24-hour civil service strike, called by Fesinap, with minimum services in health and the courts.",
+   "noticia": 13
+  },
+  {
+   "quando": "Thursday 3 Dec, 15:00",
+   "texto": "Urgent debate in Parliament on the Budget, requested by Chega; on the same day, Seguro meets mayors from the Alentejo in Arraiolos.",
+   "noticia": 15
+  },
+  {
+   "quando": "Wednesday 23 Dec",
+   "texto": "The new Spanish Cortes (parliament) meet for the first time, according to the election decree; only then is there a vote on who governs.",
+   "noticia": 9
+  }
+ ],
+ "linkedin_abertura": "Spain turns right: Feijóo's PP wins the election without a majority and, with Vox rising to 52 seats, has 184 seats. Sánchez has already conceded defeat."
+}
