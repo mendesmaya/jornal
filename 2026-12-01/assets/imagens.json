@@ -1,0 +1,65 @@
+[
+ {
+  "id": 1,
+  "ficheiro": "img/01-prime-minister-petteri-orpo-and-spanish-prime-minister-pedro.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prime_Minister_Petteri_Orpo_and_Spanish_Prime_Minister_Pedro_S%C3%A1nchez_met_in_Helsinki_12_March_2025_%2854380774442%29_%28cropped%29.jpg?width=1000",
+  "commons": "Prime Minister Petteri Orpo and Spanish Prime Minister Pedro Sánchez met in Helsinki 12 March 2025 (54380774442) (cropped).jpg",
+  "reserva": "assets/reserva-mundo.svg"
+ },
+ {
+  "id": 2,
+  "ficheiro": "img/02-19-inch-rackmount-ethernet-switches-and-patch-panels.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/19-inch_rackmount_Ethernet_switches_and_patch_panels.jpg?width=1000",
+  "commons": "19-inch rackmount Ethernet switches and patch panels.jpg",
+  "reserva": "assets/reserva-ciberseguranca.svg"
+ },
+ {
+  "id": 3,
+  "ficheiro": "img/03-kim-jong-un-2019-04-25-01.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kim_Jong-un_%282019-04-25%29_01.jpg?width=1000",
+  "commons": "Kim Jong-un (2019-04-25) 01.jpg",
+  "reserva": "assets/reserva-mundo.svg"
+ },
+ {
+  "id": 4,
+  "ficheiro": "img/04-ant-nio-jos-seguro-2026-04-21.png",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ant%C3%B3nio_Jos%C3%A9_Seguro_2026-04-21.png?width=1000",
+  "commons": "António José Seguro 2026-04-21.png",
+  "reserva": "assets/reserva-portugal.svg"
+ },
+ {
+  "id": 5,
+  "ficheiro": "img/05-cygnus-7-captured-by-canadarm2.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cygnus_7_captured_by_Canadarm2.jpg?width=1000",
+  "commons": "Cygnus 7 captured by Canadarm2.jpg",
+  "reserva": "assets/reserva-espaco.svg"
+ },
+ {
+  "id": 6,
+  "ficheiro": "img/06-judith-godr-che-2007.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judith_Godr%C3%A8che_2007.jpg?width=1000",
+  "commons": "Judith Godrèche 2007.jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ },
+ {
+  "id": 7,
+  "ficheiro": "img/07-a-sunday-on-la-grande-jatte-georges-seurat-1884.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg?width=1000",
+  "commons": "A Sunday on La Grande Jatte, Georges Seurat, 1884.jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ },
+ {
+  "id": 8,
+  "ficheiro": "img/08-kennicott-bible-fol-6v.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kennicott_Bible_fol_6v.jpg?width=1000",
+  "commons": "Kennicott Bible fol 6v.jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ },
+ {
+  "id": 9,
+  "ficheiro": "img/09-jos-antonio-abreu.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_Antonio_Abreu.jpg?width=1000",
+  "commons": "José Antonio Abreu.jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ }
+]

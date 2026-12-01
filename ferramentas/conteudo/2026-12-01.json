@@ -1,0 +1,1089 @@
+{
+ "data": "2026-12-01",
+ "numero": "039",
+ "resumo": "Sánchez deixa a liderança do PSOE um dia depois da derrota; Kim Jong-un chega a Pequim na primeira visita de Estado em 44 anos; a Anthropic adia o treino do próximo modelo de IA; e, no feriado da Restauração, Seguro começa a Presidência Aberta.",
+ "tema_palavras": "palavras desta edição",
+ "noticias": [
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Secretas portuguesas avisam: ferramenta de IA que ataca sozinha já foi usada contra alvos em Portugal, e as ameaças devem aumentar nos próximos seis meses",
+   "estado": "Alerta oficial do SIS · uso contra alvos portugueses afirmado pelo SIS, sem casos concretos divulgados · previsão a seis meses",
+   "data": "2026-11-30",
+   "texto": [
+    "O Serviço de Informações de Segurança (SIS), as «secretas» internas portuguesas, publicou na segunda-feira, 30 de novembro, um alerta sobre o ARTEX, uma ferramenta de inteligência artificial (IA) que procura e explora falhas de segurança em sistemas ligados à internet quase sem intervenção humana. Segundo o SIS, vários atacantes já a usaram contra alvos em Portugal, e é «muito provável» um aumento significativo das ameaças ao ciberespaço português e dos aliados nos próximos seis meses.",
+    "O que faz o ARTEX? Depois de ligado, vasculha em grande escala sites e aplicações web, portais de clientes e de funcionários, serviços de autenticação, «nuvens» informáticas e equipamentos da fronteira das redes, como firewalls (as barreiras que filtram o tráfego), routers, acessos VPN, câmaras IP e servidores de cópias de segurança. Não depende de um fabricante nem de uma falha em particular. Segundo a RTP, pode permitir a pessoas com poucos conhecimentos técnicos entrar em sistemas e obter acessos privilegiados em menos de três horas — um número que o FBI já tinha avançado num alerta de 13 de novembro.",
+    "Ou seja: o SIS diz que estas ferramentas não inventam ataques novos, mas põem ao alcance de pequenos grupos de criminosos e «hacktivistas» capacidades que antes eram quase só de Estados. Os ataques tendem a ser mais rápidos, mais numerosos e mais difíceis de detetar. O ARTEX foi publicado como código aberto no GitHub em agosto; o autor retirou-o depois, mas continuam a circular cópias e uma versão comercial, segundo o The Record.",
+    "O conselho do SIS, dirigido a empresas, organismos públicos e cidadãos, é simples: expor menos sistemas à internet, manter tudo atualizado e proteger as contas e identidades. O alerta não diz que entidades portuguesas foram atingidas."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "O alerta, a descrição da ferramenta e a previsão a seis meses coincidem na RTP (lida na republicação do Head Topics, 30 nov.) e no despacho de agência publicado pelo Diario Siglo XXI (1 dez.). O pormenor das «menos de três horas» vem da RTP; a origem do ARTEX no GitHub e o alerta do FBI vêm do The Record (13 nov.). O texto original no site do SIRP, a notícia da RTP e a do Sol não puderam ser abertos. O SIS não identificou os alvos portugueses. A página do Commons da imagem não pôde ser aberta; o nome do ficheiro vem dos resultados de pesquisa do Commons."
+   },
+   "fontes": [
+    {
+     "nome": "RTP (via Head Topics) – «SIS alerta para aumento de ciberataques em Portugal através da ferramenta de IA Artex» (30 nov.)",
+     "url": "https://pt.headtopics.com/news/sis-alerta-para-aumento-de-ciberataques-em-portugal-atraves-90325418"
+    },
+    {
+     "nome": "Diario Siglo XXI (agência) – «Portugal alerta de una IA que ataca automáticamente vulnerabilidades de sistemas en línea» (1 dez.)",
+     "url": "https://www.diariosigloxxi.com/texto-ep/mostrar/20261201010136/portugal-alerta-ia-ataca-automaticamente-vulnerabilidades-sistemas-linea"
+    },
+    {
+     "nome": "The Record – alerta do FBI sobre a ferramenta ARTEX (13 nov.)",
+     "url": "https://therecord.media/artex-ai-tool-fbi-flash-alert"
+    }
+   ],
+   "imagem": {
+    "commons": "19-inch rackmount Ethernet switches and patch panels.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Bastidor com comutadores de rede e painéis de ligação cheios de cabos",
+    "legenda": "Equipamento de rede num bastidor, o tipo de sistema que estas ferramentas procuram (imagem ilustrativa; não mostra nenhum sistema atacado)"
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Empresas que socorrem vítimas de ataques informáticos estão a recusar clientes: casos dispararam em outubro com ferramentas de IA, conclui inquérito da Reuters",
+   "estado": "Inquérito da Reuters a 16 empresas · números são das próprias empresas · ligação à IA é avaliação dos especialistas",
+   "data": "2026-11-30",
+   "texto": [
+    "As empresas a quem se liga quando um ataque informático corre mal estão sobrelotadas — e algumas já recusam vítimas. A conclusão é de um inquérito da agência Reuters, publicado a 30 de novembro, a 16 empresas de resposta a incidentes, tecnologia e seguros nos EUA, em Israel, na Europa e no Japão. A maioria viu as intrusões subirem entre 30% e 100% em outubro, face ao mesmo mês de 2025 ou ao resto deste ano.",
+    "Alguns números. A israelita Sygnia diz que os ataques triplicaram em outubro e que, num só dia, recusou tantas empresas como entre janeiro e junho. A Kroll registou mais 72% de casos, a LevelBlue mais 60%, a Cisco mais do dobro da média do ano e a Wiz, da Google, três vezes mais pedidos de investigação. Nem todos veem o mesmo: na Sophos e na Huntress o número de incidentes ficou igual, e a Rapid7 diz que os incidentes graves não aumentaram.",
+    "Porquê agora? Os especialistas ouvidos apontam para ferramentas de IA «agêntica» (programas que executam tarefas encadeadas sozinhos), de acesso livre, que deixam os atacantes conduzir operações complexas quase sem mãos humanas. No setor já se fala em «outubro negro», o mês do roubo de 6 mil milhões de dólares à plataforma de criptomoedas Binance. A falta de mãos chega aos próprios criminosos: segundo a Sygnia, um grupo de ransomware (programas que bloqueiam dados para pedir resgate) respondeu a uma vítima que queria pagar que estava «demasiado ocupado» e voltaria quando tivesse disponibilidade.",
+    "«O mundo está só agora a acordar para isto», disse à Reuters Terrell Cox, vice-presidente da Microsoft. Os conselhos das empresas do setor vão no mesmo sentido: ter um contrato de resposta a incidentes antes de ser preciso."
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Toda a informação vem do inquérito da Reuters, lido em duas republicações (Business Insurance, 30 nov., e The Business Standard, 1 dez.), que coincidem nos números e nas citações. Os valores são declarados pelas empresas e não foram verificados de forma independente. O conselho de ter um contrato de resposta prévio vem de um porta-voz da CrowdStrike citado pela NBC News (citado pelo Next, 10 nov.). A página original da Reuters não foi consultada. A página do Commons da imagem não pôde ser aberta; o nome do ficheiro vem dos resultados de pesquisa do Commons."
+   },
+   "fontes": [
+    {
+     "nome": "Business Insurance / Reuters – «Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge» (30 nov.)",
+     "url": "https://www.businessinsurance.com/overwhelmed-cyber-firms-turn-away-hack-victims-as-ai-powered-attacks-surge/"
+    },
+    {
+     "nome": "The Business Standard / Reuters – mesma notícia (1 dez.)",
+     "url": "https://www.tbsnews.net/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-1619396"
+    },
+    {
+     "nome": "Next – «IA : submergées par les cyberattaques, les pontes de la cybersécurité refusent des clients» (10 nov.)",
+     "url": "https://next.ink/brief-article/ia-submergees-par-les-cyberattaques-les-pontes-de-la-cybersecurite-refusent-des-clients/"
+    }
+   ],
+   "imagem": {
+    "commons": "Cyber Shield 2015 tests Ohio’s Computer Network Defense Team 150320-Z-XR817-002.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Equipa de defesa informática a trabalhar em computadores durante um exercício",
+    "legenda": "Equipa de defesa de redes num exercício nos EUA, em 2015 (imagem ilustrativa; não mostra nenhuma das empresas do inquérito)"
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Falha grave no WP Rocket, extensão usada em mais de 5 milhões de sites WordPress, já está a ser explorada; atualizar não chega para limpar sites atacados",
+   "estado": "Falha confirmada e corrigida · ataques ativos confirmados por empresas de segurança · só afeta duas opções desligadas por omissão",
+   "data": "2026-12-01",
+   "texto": [
+    "Há ataques em curso contra uma falha crítica no WP Rocket, uma extensão que acelera sites feitos em WordPress e que, segundo a empresa que a desenvolve, a WP Media, está instalada em mais de 5,5 milhões de sites. A falha deixa qualquer pessoa, sem palavra-passe, instalar e correr código no servidor do site. A correção saiu a 19 de novembro, mas os primeiros ataques foram detetados a 25 e tornaram-se automáticos no dia seguinte, segundo a empresa de segurança Patchstack, citada pela BleepingComputer e pelo The Hacker News a 1 de dezembro.",
+    "Quem está em risco? Os sites com uma versão anterior à 3.24.2 que tenham ligada uma de duas opções: o carregamento diferido de imagens de fundo em CSS («LazyLoad for CSS background images») ou o alojamento local de tipos de letra («Host Fonts Locally»). Ambas vêm desligadas por omissão. A falha, registada como CVE-2026-125812, tem a nota máxima de gravidade prática: 9,8 em 10.",
+    "Como funciona o ataque, em palavras simples: o site aceita um «relatório» enviado pelo navegador sem confirmar bem de onde vem, e o atacante usa-o para pôr o servidor a descarregar um ficheiro malicioso e a guardá-lo como código. A Patchstack bloqueou mais de 25 mil tentativas; a Wordfence, outra empresa do setor, travou 135 num só dia.",
+    "O que fazer: atualizar para a versão 3.24.2 ou posterior; quem não puder, deve desligar as duas opções. Atenção: a atualização trava novos ataques, mas não apaga ficheiros que já tenham sido plantados. A Patchstack recomenda procurar ficheiros PHP estranhos (por exemplo, com nomes do tipo «wp-media-*.php») nas pastas do WordPress e rever os registos de acesso."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "A falha, as versões afetadas, as condições e a cronologia dos ataques coincidem no relatório da Patchstack (27 nov.) e no The Hacker News (1 dez.); a notícia da BleepingComputer foi lida numa republicação integral (prsol.cc, 1 dez.), de onde vêm o número de mais de 25 mil tentativas bloqueadas e as indicações da WP Media. O número de 135 ataques da Wordfence vem do The Hacker News. A WP Media fala em 5,5 a 5,6 milhões de sites, consoante a fonte. A página original da BleepingComputer não foi aberta diretamente."
+   },
+   "fontes": [
+    {
+     "nome": "The Hacker News – «Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution» (1 dez.)",
+     "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+    },
+    {
+     "nome": "Patchstack – «Critical WP Rocket RCE (CVE-2026-125812) Under Active Attack» (27 nov.)",
+     "url": "https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/"
+    },
+    {
+     "nome": "BleepingComputer – «Hackers exploit critical WordPress WP Rocket flaw to breach sites» (republicada por prsol.cc, 1 dez.)",
+     "url": "https://www.prsol.cc/2026/12/01/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
+    }
+   ]
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Anthropic adia o treino do próximo modelo de IA pelo menos seis semanas e pede ao Congresso leis para travar a corrida; horas depois, OpenAI propõe limites à «superinteligência»",
+   "estado": "Adiamento anunciado pela Anthropic · propostas de lei são sugestões, não medidas · proposta da OpenAI sem pormenores nem papel do Estado",
+   "data": "2026-11-30",
+   "texto": [
+    "A Anthropic, dona do assistente Claude, vai adiar pelo menos seis semanas, de novembro para janeiro, o pré-treino do seu próximo grande modelo de inteligência artificial (IA). O anúncio foi feito na segunda-feira, 30 de novembro, pelo presidente executivo, Dario Amodei, num ensaio em que também pede ao Congresso dos EUA leis para controlar o ritmo do desenvolvimento da IA mais avançada. Horas depois, os líderes da OpenAI responderam com uma proposta própria, bem mais vaga.",
+    "Porquê o adiamento? Amodei diz que serve para reforçar a proteção dos «pesos» do modelo (os parâmetros que, se roubados, permitem copiá-lo) e o trabalho de alinhamento, ou seja, garantir que o sistema faz o que deve. Garante que não houve nenhum incidente de segurança por trás da decisão. Mais de 100 funcionários passam do treino para equipas de segurança, e cada novo modelo terá de esperar 14 dias antes de ser usado para ajudar a criar o seguinte. «Um atraso de seis semanas é muito substancial numa corrida em que as empresas americanas raramente estão a mais de alguns meses umas das outras», escreveu.",
+    "O que propõe à lei: avaliações de risco obrigatórias também para treinos internos, testes por entidades públicas ou independentes, avaliadores externos dentro das empresas (como na supervisão dos bancos), uma espera de 60 a 90 dias antes de usar um modelo muito mais capaz para construir os seguintes e poder para travar modelos que passem certos limiares sem segurança à altura. «Ninguém deve confiar na autorregulação das grandes tecnológicas como solução completa», defende.",
+    "Do lado da OpenAI, Sam Altman e Greg Brockman defendem «limites evolutivos» para o quão mais inteligente que as pessoas uma futura superinteligência pode ser, a subir à medida que a segurança melhora. Segundo o TechCrunch, a proposta não prevê qualquer papel para o Estado nem forma de a fazer cumprir. A OpenAI revelou ainda que parou em setembro o treino dos seus modelos mais capazes, depois de incidentes de segurança."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "O adiamento, as medidas internas e as propostas legislativas vêm do ensaio de Dario Amodei (fonte primária) e coincidem no Gizmodo (30 nov.) e no Insurance Journal (1 dez.), de onde vem a citação sobre as seis semanas. A proposta da OpenAI e a pausa de setembro vêm do TechCrunch (30 nov.) e do Insurance Journal. O artigo da Axios e o texto original da OpenAI não puderam ser abertos. A página do Commons da imagem não pôde ser aberta; o nome do ficheiro vem dos resultados de pesquisa do Commons."
+   },
+   "fontes": [
+    {
+     "nome": "Dario Amodei – «We Must Pace the Frontier, Part 2» (30 nov.)",
+     "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    },
+    {
+     "nome": "Gizmodo – «Anthropic Delays Next AI Model Training as Sabotage Allegations Swirl» (30 nov.)",
+     "url": "https://gizmodo.com/anthropic-delays-next-ai-model-training-as-sabotage-allegations-swirl-2000846921"
+    },
+    {
+     "nome": "TechCrunch – «OpenAI echoes Anthropic's call to pace AI, minus the details» (30 nov.)",
+     "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+    },
+    {
+     "nome": "Insurance Journal – «Anthropic, OpenAI CEOs Call for Reining in Advanced AI Systems» (1 dez.)",
+     "url": "https://www.insurancejournal.com/news/national/2026/12/01/893999.htm"
+    }
+   ],
+   "imagem": {
+    "commons": "Dario Amodei at TechCrunch Disrupt 2023 01.jpg",
+    "tipo": "arquivo",
+    "alt": "Dario Amodei, presidente executivo da Anthropic, a falar num palco",
+    "legenda": "Dario Amodei, presidente executivo da Anthropic, na conferência TechCrunch Disrupt, em 2023 (imagem de arquivo)"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Europa tem «12 a 18 meses» para não perder de vez a corrida da IA, avisa enviado de Bruxelas; plano quer triplicar a capacidade de computação europeia até 2030",
+   "estado": "Relatório entregue à Comissão · recomendações, não estratégia oficial · consulta pública até 22 de janeiro",
+   "data": "2026-11-30",
+   "texto": [
+    "A Europa está «muito atrás» no desenvolvimento da inteligência artificial (IA) e tem cerca de 12 a 18 meses para reagir. O aviso está num relatório entregue na segunda-feira, 30 de novembro, à Comissão Europeia por Jim Hagemann Snabe, presidente da Siemens e enviado especial da União Europeia para a IA industrial. A presidente da Comissão, Ursula von der Leyen, apresentou o documento em Bruxelas.",
+    "Os números do atraso: segundo o relatório, citado pela Euronews, os EUA têm 59 modelos de IA de ponta, a China 35 e a Europa (com o Reino Unido) apenas 2. A Europa tem hoje menos de 5% da capacidade de computação para IA do mundo; a meta proposta é chegar aos 15% em 2030.",
+    "O que propõe? Em vez de tentar competir já na criação dos modelos mais avançados, a Europa deve apostar em usar a IA onde a sua economia é forte: saúde, transportes, agroalimentar, indústria avançada, robótica, defesa e espaço. O plano tem dez medidas, cada uma com passos concretos para os próximos 12 meses, incluindo um centro europeu de desenho de chips, regras mais simples, partilha de dados industriais e certificação de modelos de IA. Von der Leyen lembrou as restrições dos EUA ao acesso aos seus modelos mais recentes e defendeu mais independência europeia.",
+    "O documento não é uma estratégia oficial: reflete as ideias de Snabe e da sua equipa. A Comissão abriu uma consulta até 22 de janeiro de 2027 e faz o ponto da situação em março. A nomeação de Snabe tem sido criticada por a Siemens ter feito pressão contra regras de IA demasiado apertadas; von der Leyen garante que há salvaguardas contra conflitos de interesses."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "A apresentação, a meta dos 15% e os setores prioritários coincidem na Euronews e no Eunews (ambos de 30 nov.). Os números de modelos por região, o prazo de 12–18 meses, o centro de desenho de chips e o prazo da consulta vêm da Euronews; as declarações de von der Leyen e a polémica sobre Snabe vêm do Eunews. O documento original da Comissão não foi consultado."
+   },
+   "fontes": [
+    {
+     "nome": "Euronews – «Europe has 12-18 months to catch up with US and China in AI race, says EU envoy» (30 nov.)",
+     "url": "https://www.euronews.com/2026/11/30/europe-has-12-18-months-to-catch-up-with-us-and-china-in-ai-race-says-eu-envoy"
+    },
+    {
+     "nome": "Eunews – «The EU Commission's AI plan to account for 15 per cent of global computing capacity by 2030» (30 nov.)",
+     "url": "https://www.eunews.it/en/2026/11/30/the-eu-commissions-ai-plan-to-account-for-15-per-cent-of-global-computing-capacity-by-2030/"
+    }
+   ]
+  },
+  {
+   "seccao": "ia",
+   "titulo": "A partir de quarta-feira, imagens, vídeos, sons e textos feitos por IA já à venda na UE têm de trazer uma marca invisível que os identifique",
+   "estado": "Obrigação legal do AI Act · prazo de transição acaba a 2 de dezembro · multas previstas, fiscalização pelas autoridades nacionais",
+   "data": "2026-12-01",
+   "texto": [
+    "Termina na quarta-feira, 2 de dezembro, o prazo para que as ferramentas de inteligência artificial (IA) generativa já disponíveis na União Europeia antes de agosto passem a marcar tudo o que produzem. Imagens, vídeos, áudio e texto criados ou manipulados por IA têm de trazer uma marca legível por computador que permita detetar que não foram feitos por pessoas. A regra está no artigo 50.º do Regulamento Europeu da IA (AI Act).",
+    "Porquê só agora? As regras de transparência aplicam-se desde 2 de agosto de 2026, e os sistemas lançados a partir daí já tinham de cumprir desde o primeiro dia. Quem já estava no mercado ganhou quatro meses extra, ao abrigo das alterações aprovadas em julho (o chamado «Omnibus» digital), que adiaram outras partes da lei mas não esta.",
+    "Na prática: o código de conduta voluntário publicado pela Comissão em junho sugere duas camadas na maior parte dos conteúdos — metadados assinados e uma marca de água impercetível — e ferramentas gratuitas para terceiros verificarem. Há exceções, por exemplo para edições simples que não alteram de forma substancial o original. Os conteúdos gerados antes de a regra se aplicar não têm de ser marcados.",
+    "Quem não cumprir arrisca multas até 15 milhões de euros ou 3% da faturação mundial (o que for maior; nas pequenas e médias empresas, o que for menor), aplicadas pelas autoridades nacionais de fiscalização do mercado. A obrigação de avisar quando um vídeo ou foto é um «deepfake» (uma imitação realista) cabe a quem o publica e é uma regra à parte."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "O prazo de 2 de dezembro para sistemas já no mercado, a obrigação de marcação e as multas coincidem no Law & Technology (que cita as orientações da Comissão publicadas no Jornal Oficial a 12 nov.) e no OpenCorpo (5 nov.). O pormenor do Omnibus (Regulamento 2026/1744), do código de conduta e das exceções vem do OpenCorpo. Ambas são fontes especializadas secundárias; o texto do regulamento e as orientações oficiais não foram consultados diretamente. Não foi possível saber que entidade portuguesa fiscaliza esta regra."
+   },
+   "fontes": [
+    {
+     "nome": "Law & Technology – «Transparency of AI-generated content: the guidelines on Article 50 of the AI Act and the 2 December 2026 deadline»",
+     "url": "https://lawandtechnology.eu/en/transparency-ai-generated-content-article-50-guidelines-ai-act-en/"
+    },
+    {
+     "nome": "OpenCorpo – «Article 50 marking after the AI Omnibus: what 2 December 2026 means for AI image generators» (5 nov.)",
+     "url": "https://www.opencorpo.com/blog/article-50-marking-2-december-2026"
+    }
+   ]
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "Nvidia cria chefe de conformidade e vai seguir a localização dos seus chips no estrangeiro, na véspera de Jensen Huang ser ouvido no Congresso",
+   "estado": "Medidas anunciadas pela Nvidia · audições à porta fechada hoje e pública na quinta-feira · investigações em curso, sem acusações à empresa",
+   "data": "2026-11-30",
+   "texto": [
+    "A Nvidia, a maior fabricante de chips para inteligência artificial, anunciou na segunda-feira, 30 de novembro, um reforço das regras internas para impedir que os seus processadores acabem em países sob restrições, como a China. O anúncio chega na véspera de o presidente executivo, Jensen Huang, ser ouvido à porta fechada por três comissões da Câmara dos Representantes dos EUA, esta terça-feira, 1 de dezembro.",
+    "O que muda: as empresas de «nuvem» fora dos EUA que alugam capacidade de computação com chips da Nvidia vão ter de usar o Fleet Intelligence, um programa da própria Nvidia que confirma a identidade e o local físico de cada processador, para auditorias do Departamento do Comércio americano. O sistema já cobre mais de 100 mil chips. A empresa vai também verificar os equipamentos no local depois da entrega e cria três cargos: um chefe de conformidade (que responde também ao conselho de administração), um chefe de segurança e um vice-presidente para informações e segurança nacional. Os três respondem diretamente a Huang, o que levanta dúvidas de governação.",
+    "Porque é que isto importa? A Nvidia está debaixo de fogo depois de notícias sobre chips proibidos encontrados num centro de dados em Xangai e de uma investigação federal a uma empresa de Singapura suspeita de desviar chips para a China. Huang deixou o cargo a 12 de novembro, depois de ser revelada a sua ligação pessoal a uma antiga gestora dessa empresa que, segundo a imprensa americana, as autoridades suspeitam ter ligações aos serviços secretos chineses; o conselho de administração reconduziu-o a 23 de novembro. Huang diz não haver provas de desvios.",
+    "A agenda da semana: na quarta-feira é ouvido o diretor jurídico da Nvidia e, na quinta-feira, 3 de dezembro, Huang responde em público na Comissão Bancária do Senado, ao lado do secretário do Comércio, Howard Lutnick."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "As medidas, os novos cargos, o Fleet Intelligence e as datas das audições coincidem no CASRAI (1 dez.) e no BigGo Finance (30 nov.); o resumo diário de IA publicado no DEV Community (1 dez.) confirma-os e cita a Reuters sobre as dúvidas de governação. O contexto da saída e regresso de Huang, a empresa de Singapura e a presença de Lutnick na audição de quinta-feira vêm do CASRAI. O comunicado da Nvidia e as notícias da CNBC, da Quartz e da ANI não puderam ser abertos. A página do Commons da imagem não pôde ser aberta; o nome do ficheiro vem dos resultados de pesquisa do Commons."
+   },
+   "fontes": [
+    {
+     "nome": "CASRAI – «Nvidia Overhauls Chip Export Control Compliance» (1 dez.)",
+     "url": "https://casrai.org/news/nvidia-overhauls-chip-export-control-compliance-fleet-intelligence-congress-2026"
+    },
+    {
+     "nome": "BigGo Finance – «Nvidia Creates Compliance Chief, Rolls Out Chip Tracking as Jensen Huang Builds Firewall Ahead of Congress» (30 nov.)",
+     "url": "https://finance.biggo.com/news/a22786ee-fe52-4a45-8446-3a530a230609"
+    },
+    {
+     "nome": "DEV Community – «AI Daily Digest December 1, 2026» (1 dez.)",
+     "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4"
+    }
+   ],
+   "imagem": {
+    "commons": "Jensen huang stanford 2026-04-30 011.jpg",
+    "tipo": "arquivo",
+    "alt": "Jensen Huang, presidente executivo da Nvidia, a falar na Universidade de Stanford",
+    "legenda": "Jensen Huang, presidente executivo da Nvidia, na Universidade de Stanford, em abril de 2026 (imagem de arquivo)"
+   }
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "Amazon prepara-se para vender os seus chips de IA a outras empresas, em concorrência direta com a Nvidia; primeiras entregas no fim de 2027",
+   "estado": "Plano noticiado pela Bloomberg · confirmado em parte por responsáveis da Amazon · entregas previstas para o fim de 2027",
+   "data": "2026-11-30",
+   "texto": [
+    "A Amazon vai começar a vender os seus chips de inteligência artificial (IA) Trainium para fora de casa. Até agora, só era possível usá-los alugando capacidade nos centros de dados da Amazon Web Services (AWS), a divisão de «nuvem» do grupo. A Bloomberg noticiou o plano no domingo, 29 de novembro, na véspera da abertura da re:Invent, a grande conferência anual da AWS, em Las Vegas. As primeiras entregas a centros de dados de outras empresas estão previstas para o fim de 2027.",
+    "O que se sabe: a ideia é começar por vender sistemas Trainium prontos a instalar. Peter DeSantis, o responsável da Amazon pelos chips próprios, confirmou que o plano já está a ser testado, mas avisou que tudo depende da capacidade de fabrico que a Amazon conseguir garantir na taiwanesa TSMC. O presidente executivo, Andy Jassy, já tinha dito em outubro que havia clientes a pedir para usar os chips fora da AWS.",
+    "Porque é que isto importa? A Nvidia domina o mercado dos chips de IA, e a Amazon junta-se à Google e à AMD na tentativa de lhe tirar clientes. Segundo Jassy, citado pela The Decoder, se a Amazon já vendesse os chips diretamente, este seria um negócio de 50 mil milhões de dólares. Os maiores clientes do Trainium são a Anthropic e a OpenAI.",
+    "Para ajudar à mudança, a Amazon abriu ao público uma ferramenta que permite correr no Trainium programas escritos para o PyTorch, uma das bases de programação de IA mais usadas, sem os reescrever. Mais pormenores podem chegar nesta terça-feira, no discurso principal da re:Invent."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "O plano, o calendário e as declarações de DeSantis coincidem na The Decoder e no Dataconomy (ambos de 30 nov.), que citam a Bloomberg (29 nov.; citado). O valor de 50 mil milhões e os clientes Anthropic e OpenAI vêm da The Decoder; as declarações de Jassy em outubro, a ferramenta para PyTorch e a agenda da re:Invent vêm do Dataconomy. A notícia original da Bloomberg não foi consultada."
+   },
+   "fontes": [
+    {
+     "nome": "The Decoder – «Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027» (30 nov.)",
+     "url": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/"
+    },
+    {
+     "nome": "Dataconomy – «Amazon Plans To Sell Trainium AI Chips Externally By Late 2027» (30 nov.)",
+     "url": "https://dataconomy.com/2026/11/30/amazon-plans-to-sell-trainium-ai-chips-externally-by-late/"
+    }
+   ]
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Sánchez sai da liderança do PSOE um dia depois da derrota e nem vai ocupar o lugar no parlamento; socialistas ficam com uma direção provisória",
+   "estado": "Demissão anunciada (facto) · fica primeiro-ministro em funções até haver novo Governo · acordo PP–Vox ainda por fechar",
+   "data": "2026-11-30",
+   "texto": [
+    "Pedro Sánchez deixou de ser o líder dos socialistas espanhóis. Na segunda-feira, 30 de novembro, um dia depois de perder as eleições legislativas para o PP de Alberto Núñez Feijóo, anunciou à direção do PSOE, reunida na sede de Ferraz, em Madrid, que se demite de secretário-geral. Segundo o El Español, também não vai ocupar o lugar de deputado para que foi eleito e deixa a presidência da Internacional Socialista. Continua a ser primeiro-ministro, mas só em funções, até o novo Governo tomar posse.",
+    "«Faço-o por coerência, por responsabilidade para com o país e, claro, também para com a minha organização», explicou, segundo o El Español e a Al Jazeera. «A partir de hoje sou mais um militante», acrescentou. Não disse se volta a candidatar-se nas futuras eleições internas do partido.",
+    "E agora? O PSOE passa a ser dirigido por uma comissão provisória (a chamada «gestora»), que deve ser escolhida num comité federal já este fim de semana. O congresso extraordinário para eleger o novo líder fica para depois das eleições regionais e municipais de maio e antes do verão, segundo o El Español. Os socialistas ficaram com 116 deputados, menos cinco do que em 2023.",
+    "Do outro lado, PP e Vox somam maioria absoluta, mas ainda não há acordo. Segundo o El Español, o PP quer Feijóo empossado entre o Ano Novo e o Dia de Reis (6 de janeiro), e a primeira negociação com o Vox é sobre quem fica à frente do Congresso. O líder do Vox, Santiago Abascal, avisou o PP para não tentar governar com a abstenção dos socialistas. O parlamento reúne-se pela primeira vez a 23 de dezembro; o debate de investidura deve ficar para janeiro."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Demissão, reunião da direção em Ferraz, citações («por coerência…», «mais um militante»), gestora, comité federal no fim de semana, congresso depois de maio e saída da Internacional Socialista no El Español; demissão, citação e permanência em funções confirmadas pela Al Jazeera e pela Infobae (que atribui a primeira notícia ao El País). O El Español diz que não ocupará o lugar de deputado por Madrid; a Al Jazeera fala no «lugar no Senado» — fica a versão do El Español. Calendário (contagem de 4 a 7 dez., proclamação a 8 dez., Cortes a 23 dez., investidura em janeiro) no elDiario.es e no El Español; planos do PP e aviso de Abascal só no El Español (1 dez.). Não foi possível confirmar no site oficial do PSOE. Imagem: nome encontrado na pesquisa do Commons; a página não pôde ser aberta."
+   },
+   "fontes": [
+    {
+     "nome": "El Español – «Sánchez dimite como líder del PSOE y no recogerá su acta: habrá una gestora…» (30 nov.)",
+     "url": "https://www.elespanol.com/espana/politica/20261130/pedro-sanchez-dimite-secretario-general-psoe-perder-elecciones/1003744477699_0.html"
+    },
+    {
+     "nome": "Al Jazeera – «Spain's Sanchez resigns as Socialist Party leader following election defeat» (30 nov.)",
+     "url": "https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat"
+    },
+    {
+     "nome": "Infobae – «Pedro Sánchez dimite tras la derrota electoral del 29-N…» (30 nov.)",
+     "url": "https://www.infobae.com/espana/2026/11/30/pedro-sanchez-dimite-deja-su-cargo-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29n/"
+    },
+    {
+     "nome": "El Español – «\"Conociendo a Feijóo, entre Año Nuevo y Reyes podemos tener Gobierno\"…» (1 dez.)",
+     "url": "https://www.elespanol.com/espana/politica/20261201/conociendo-feijoo-ano-nuevo-reyes-podemos-tener-gobierno-genova-apuesta-acelerar-comienzo-cambio/1003744478510_0.html"
+    },
+    {
+     "nome": "elDiario.es – «Qué plazos hay para la investidura de Feijóo y las negociaciones: estas son las fechas clave»",
+     "url": "https://www.eldiario.es/politica/plazos-hay-investidura-feijoo-negociaciones-son-fechas-clave_1_13704539.html"
+    }
+   ],
+   "imagem": {
+    "commons": "Prime Minister Petteri Orpo and Spanish Prime Minister Pedro Sánchez met in Helsinki 12 March 2025 (54380774442) (cropped).jpg",
+    "tipo": "arquivo",
+    "alt": "Pedro Sánchez, primeiro-ministro de Espanha, numa visita oficial a Helsínquia",
+    "legenda": "Pedro Sánchez em Helsínquia, em março de 2025 (imagem de arquivo; não mostra o anúncio da demissão)"
+   },
+   "manchete": true
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Kim Jong-un chega a Pequim de comboio para a primeira visita de Estado de um líder norte-coreano à China em 44 anos",
+   "estado": "Visita em curso (facto) · conversas com Xi Jinping previstas · regresso esperado na quinta-feira, segundo Seul",
+   "data": "2026-12-01",
+   "texto": [
+    "O líder da Coreia do Norte, Kim Jong-un, chegou esta terça-feira, 1 de dezembro, a Pequim, no seu comboio blindado, para uma visita de Estado a convite do Presidente chinês, Xi Jinping. É a primeira visita deste nível de um líder norte-coreano à China desde 1982, no tempo do avô, Kim Il-sung, segundo a agência oficial chinesa Xinhua, citada pela Al Jazeera. Jornalistas da AFP viram o comboio entrar na estação central de Pequim.",
+    "Kim saiu de Pyongyang na noite de segunda-feira e atravessou a fronteira em Dandong por volta da meia-noite, segundo a televisão japonesa Fuji, citada pela AFP e pelo JoongAng Daily. Leva a mulher, Ri Sol-ju, a ministra dos Negócios Estrangeiros, Choe Son-hui, e o alto dirigente do partido Jo Yong-won. O programa inclui cerimónia de boas-vindas, conversações e um banquete. Os serviços secretos sul-coreanos esperam que regresse na quinta-feira.",
+    "Porque é que isto importa? A China é quase tudo para a economia norte-coreana: ficou com 98,2% do comércio externo registado do país em 2025, segundo a agência sul-coreana KOTRA, citada pela Al Jazeera. Pyongyang aproximou-se de Moscovo, enviando soldados e munições para a guerra na Ucrânia, e Pequim quer manter a influência. Xi esteve em Pyongyang em junho.",
+    "Há também os Estados Unidos. Donald Trump tentou, sem êxito, encontrar-se com Kim, que não respondeu publicamente. Especialistas ouvidos pela AFP dizem que a China pode servir de ponte; segundo eles, Pyongyang quer ser reconhecida como potência nuclear antes de qualquer conversa."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Chegada a Pequim, comboio visto por jornalistas da AFP, delegação, regresso previsto na quinta-feira (serviços secretos sul-coreanos) e opiniões de especialistas na AFP, publicada pela RTÉ; partida na segunda à noite (agência norte-coreana KCNA), «primeira visita de Estado desde 1982» (Xinhua), programa (porta-voz chinês Guo Jiakun) e dados da KOTRA na Al Jazeera; passagem em Dandong e hora aproximada de chegada (cerca das 14h locais) no Korea JoongAng Daily. As fontes divergem no número de viagens anteriores de Kim à China (6.ª ou 7.ª), por isso não é indicado. Imagem: nome encontrado na pesquisa do Commons; a página não pôde ser aberta."
+   },
+   "fontes": [
+    {
+     "nome": "RTÉ (AFP) – «Kim Jong-un arrives in Beijing for state visit with Xi» (1 dez.)",
+     "url": "https://www.rte.ie/news/world/2026/1201/1601240-north-korea-china/"
+    },
+    {
+     "nome": "Al Jazeera – «North Korea's Kim Jong Un in China for first state visit» (1 dez.)",
+     "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+    },
+    {
+     "nome": "Korea JoongAng Daily – «Kim Jong-un's train reaches Beijing for his first state visit to China» (1 dez.)",
+     "url": "https://www.koreajoongangdaily.com/korea/kim-jonguns-train-reaches-beijing-for-his-first-state-visit-to-china/13000382"
+    }
+   ],
+   "imagem": {
+    "commons": "Kim Jong-un (2019-04-25) 01.jpg",
+    "tipo": "arquivo",
+    "alt": "Kim Jong-un, líder da Coreia do Norte, numa cimeira em 2019",
+    "legenda": "Kim Jong-un numa cimeira em abril de 2019 (imagem de arquivo; não mostra a visita a Pequim)"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Sarkozy volta a ser condenado a cinco anos de prisão no caso do dinheiro líbio, mas recorre e não vai já para a cadeia",
+   "estado": "Condenação em recurso (facto) · novo recurso para o Supremo francês suspende a pena de prisão · Sarkozy nega",
+   "data": "2026-11-30",
+   "texto": [
+    "O tribunal de recurso de Paris confirmou na segunda-feira, 30 de novembro, a condenação do antigo Presidente francês Nicolas Sarkozy, de 71 anos, a cinco anos de prisão por associação criminosa. Em causa estão as diligências feitas junto do regime de Muammar Kadhafi para obter dinheiro líbio para a campanha presidencial de 2007. Segundo a Euronews, o tribunal concluiu que Sarkozy teve um «papel decisivo» no esquema.",
+    "Sarkozy não volta, para já, à prisão. O advogado, Christophe Ingrain, anunciou recurso para o Tribunal de Cassação, o mais alto tribunal francês, e isso suspende a pena até haver decisão, o que pode demorar um ano ou mais. «A nossa luta continua», disse. Sarkozy, que nega tudo, já tinha passado 20 dias na prisão parisiense de La Santé, em outubro de 2025, antes de ser libertado à espera deste julgamento.",
+    "O que muda já? A pena inclui uma multa de 100 mil euros e cinco anos sem direito de voto, com efeito imediato, o que o impede de votar nas presidenciais da primavera de 2027, segundo a Euronews. Foi absolvido de financiamento ilegal de campanha e de receber fundos líbios desviados; quanto à corrupção, o tribunal disse não o poder condenar por causa da imunidade ligada ao cargo, segundo a Euronews e a ABC australiana.",
+    "Dois antigos colaboradores também foram condenados: Claude Guéant a cinco anos de prisão e Brice Hortefeux a dois. Os três terão de pagar, em conjunto, cerca de 5,1 milhões de euros à Líbia. Sarkozy já tem duas condenações definitivas noutros processos e deve voltar a tribunal em 2027, acusado de pressionar testemunhas neste mesmo caso."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Confirmação da pena de cinco anos, absolvição por corrupção ligada à imunidade, 20 dias em La Santé e anúncio de recurso na ABC australiana e na Al Jazeera; multa, perda do direito de voto, absolvições, penas de Guéant e Hortefeux, indemnização à Líbia, citação de Ingrain, prazo da Cassação e julgamento de 2027 na Euronews. A expressão «imunidade presidencial» usada pelas fontes não é explicada por elas; o texto fala em imunidade «ligada ao cargo». Não foi possível abrir a France 24 nem a decisão do tribunal. Imagem: nome encontrado na pesquisa do Commons; a página não pôde ser aberta."
+   },
+   "fontes": [
+    {
+     "nome": "Euronews – «Former French president Nicolas Sarkozy sentenced to five years in prison» (30 nov.)",
+     "url": "https://www.euronews.com/2026/11/30/france-appeal-court-says-sarkozy-guilty-in-libya-financing-case"
+    },
+    {
+     "nome": "ABC News (Austrália) – «Former French president Sarkozy loses appeal over Libya campaign conspiracy» (1 dez.)",
+     "url": "https://www.abc.net.au/news/2026-12-01/sarkozy-appeal-criminal-appeal-france/107444974"
+    },
+    {
+     "nome": "Al Jazeera – «French appeals court confirms Sarkozy's 5-year sentence in Libya funds case» (30 nov.)",
+     "url": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case"
+    }
+   ],
+   "imagem": {
+    "commons": "Nicolas Sarkozy (2015-10-29) 03 (cropped).jpg",
+    "tipo": "arquivo",
+    "alt": "Retrato do antigo Presidente francês Nicolas Sarkozy",
+    "legenda": "Nicolas Sarkozy em outubro de 2015 (imagem de arquivo; não mostra o julgamento)"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Dia Mundial da Luta contra a Sida: novas infeções no mínimo de sempre e injeção preventiva a chegar a África, mas a ONU teme um retrocesso",
+   "estado": "Dados de 2025 da ONUSIDA (estimativas) · subida das infeções em 2027 é um aviso, não um facto",
+   "data": "2026-12-01",
+   "texto": [
+    "Hoje, 1 de dezembro, é o Dia Mundial da Luta contra a Sida, e os números mais recentes trazem uma boa e uma má notícia. A boa: em 2025 houve cerca de 1,2 milhões de novas infeções pelo VIH, o vírus que causa a sida, o valor mais baixo de sempre e 42% abaixo de 2010, segundo o relatório anual da ONUSIDA, a agência da ONU para o VIH. A má: o dinheiro internacional para combater a doença caiu 18%, a maior quebra em quase duas décadas.",
+    "Os números do relatório, publicado a 24 de novembro: 41 milhões de pessoas vivem com o VIH e 32,1 milhões estão em tratamento. Morreram cerca de 570 mil pessoas de doenças ligadas à sida em 2025, perto de 1600 por dia. A contribuição bilateral dos EUA caiu 26% entre 2024 e 2025.",
+    "Há uma arma nova a chegar a quem mais precisa: o lenacapavir, uma injeção dada duas vezes por ano que protege contra a infeção. Segundo a ONUSIDA, até novembro 175 mil pessoas em nove países começaram a recebê-la. As versões genéricas devem chegar em 2027, a cerca de 40 dólares por pessoa por ano nos países mais pobres, segundo a ONU News.",
+    "O receio é que os cortes apaguem os ganhos. A diretora da ONUSIDA, Winnie Byanyima, diz ver «todos os sinais de retrocesso» e prevê que os dados de 2027 mostrem infeções a subir, segundo o Bizcommunity. «A questão já não é se podemos acabar com a sida. É se vamos fazer as escolhas necessárias», disse, na sua última mensagem do dia como líder da agência, citada pela ONU News."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Números de 2025 (1,2 milhões de infeções, -42% face a 2010, 570 mil mortes, 41 milhões a viver com VIH, 32,1 milhões em tratamento, -18% no financiamento, -26% dos EUA) e 175 mil pessoas com lenacapavir até novembro no sumário executivo do relatório da ONUSIDA; confirmados pela ONU News (30 nov.) e pela Tech Times (30 nov.). Preço dos genéricos e citação de Byanyima na ONU News; «sinais de retrocesso» e mínimo histórico no Bizcommunity. A ONU News indicava mais de 50 mil pessoas com lenacapavir em junho; o Fundo Global, citado pela Tech Times, fala em mais de 189 mil primeiras doses em 10 países — os números vêm de datas e fontes diferentes. As estimativas da ONUSIDA têm margens de incerteza (ex.: 950 mil a 1,7 milhões de infeções). Imagem: nome encontrado na pesquisa do Commons; a página não pôde ser aberta."
+   },
+   "fontes": [
+    {
+     "nome": "ONUSIDA – «Ending AIDS starts with access: UNAIDS global AIDS update 2026» (sumário executivo, PDF)",
+     "url": "https://embargo.unaids.org/static/files/uploaded_files/261119_WAD26_report_exec_sum.pdf"
+    },
+    {
+     "nome": "ONU News – «Access is key to ending AIDS, UN warns, in call to action» (30 nov.)",
+     "url": "https://news.un.org/en/story/2026/11/1168904"
+    },
+    {
+     "nome": "Tech Times – «HIV Prevention Shot Requires Test Before Every US Dose as UNAIDS Reports Fewer HIV Tests» (30 nov.)",
+     "url": "https://www.techtimes.com/articles/331827/20261130/hiv-prevention-shot-requires-test-before-every-us-dose-unaids-reports-fewer-hiv-tests.htm"
+    },
+    {
+     "nome": "Bizcommunity – «Discovery Health makes gains as UN warns of rising infections»",
+     "url": "https://www.bizcommunity.com/article/discovery-health-makes-gains-as-un-warns-of-rising-infections-740802a"
+    }
+   ],
+   "imagem": {
+    "commons": "A Red Ribbon Hangs in Front of the White House in Honor of World AIDS Day.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Grande laço vermelho, símbolo da luta contra a sida, pendurado na fachada da Casa Branca",
+    "legenda": "Laço vermelho na Casa Branca num Dia Mundial da Luta contra a Sida de anos anteriores (imagem ilustrativa)"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Seguro discursa hoje nos Restauradores e passa o feriado no Seixal, na Amadora e em Oeiras; amanhã reúne-se com Montenegro no Montijo",
+   "estado": "Programa divulgado pela Presidência · discurso e visitas previstos para hoje · reunião com o primeiro-ministro a 2 dez., 10h",
+   "data": "2026-12-01",
+   "texto": [
+    "É feriado: o Dia da Restauração da Independência. O Presidente da República, António José Seguro, discursa esta terça-feira, 1 de dezembro, na cerimónia tradicional da Praça dos Restauradores, em Lisboa, e segue para a sua segunda Presidência Aberta, dedicada à coesão social. Até sexta-feira passa por 17 concelhos de sete distritos, de Lisboa ao Alentejo. A novidade do programa, divulgado na segunda-feira: na quarta-feira, às 10h, a reunião semanal com o primeiro-ministro, Luís Montenegro, sai de Belém e faz-se na Câmara do Montijo.",
+    "O primeiro dia é sobre pobreza. Começa na Arrentela, no Seixal, com uma conversa numa coletividade que conta com a presidente da Rede Europeia Anti-Pobreza Portugal, Maria Joaquina Madeira. Segue-se uma casa de emergência em construção pela associação Criar-T e uma visita a uma família realojada do antigo Bairro da Jamaica. À tarde, Amadora (Associação Unidos de Cabo Verde e o bairro municipal do Casal da Mira) e Oeiras, com um lar de idosos e uma escola de boxe da Outurela que junta desporto e apoio ao estudo.",
+    "E nos outros dias? Quarta-feira é dedicada aos jovens: Sintra, Montijo, um almoço com jovens agricultores na Companhia das Lezírias (Benavente), Abrantes e Vila Velha de Ródão. Quinta-feira é sobre economia e fixação de gente no Alentejo, com uma reunião com autarcas em Arraiolos e passagens por Beja, Odemira e Santiago do Cacém. Sexta-feira é para os mais velhos, com conversas com idosos em aldeias de Alandroal e Moura e uma aula na Universidade Sénior do Politécnico de Beja.",
+    "A visita cai numa semana tensa: o Parlamento faz na quinta-feira o debate de urgência sobre o Orçamento do Estado para 2027, e Governo e oposição discordam sobre medidas como o IVA zero num cabaz de alimentos. Seguro tem dito que Governo e Parlamento devem resolver primeiro as divergências de interpretação; caso contrário, «encontrará uma solução» quando o decreto chegar a Belém. A Presidência diz que a viagem é para falar de coesão, e não do Orçamento."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Programa do 1.º dia, temas de cada dia e reunião no Montijo coincidem na RTP e no Notícias ao Minuto (Lusa), ambos de 30 nov./1 dez.; a hora (10h) vem da RTP. O discurso de Seguro nos Restauradores e a presença de Isaltino Morais em Oeiras vêm do Observador (30 nov.); a hora da cerimónia não foi encontrada. Alguns pormenores dos dias 3 e 4 diferem entre o Observador e a RTP (o Observador fala numa visita à base militar de Beja); seguiu-se a RTP. A imagem é um retrato de arquivo: a página do Commons apareceu na pesquisa, mas não foi possível abri-la para confirmar."
+   },
+   "fontes": [
+    {
+     "nome": "RTP – «Presidência Aberta. Seguro vai passar por sete distritos e encontrar-se com Montenegro no Montijo» (30 nov.)",
+     "url": "https://www.rtp.pt/noticias/politica/presidencia-aberta-seguro-vai-passar-por-sete-distritos-e-encontrar-se-com-montenegro-no-montijo_n1782581"
+    },
+    {
+     "nome": "Notícias ao Minuto (Lusa) – «Seguro começa hoje no Seixal Presidência Aberta sobre coesão social» (1 dez.)",
+     "url": "https://www.noticiasaominuto.com/pais/3092775/seguro-comeca-hoje-no-seixal-presidencia-aberta-sobre-coesao-social"
+    },
+    {
+     "nome": "Observador – «Isaltino, o bairro que irritou Ventura, PM no Montijo e a freguesia do tanque. Seguro em sete distritos para falar de coesão (e não do OE)» (30 nov.)",
+     "url": "https://observador.pt/2026/11/30/isaltino-o-bairro-que-irritou-ventura-pm-no-montijo-e-a-freguesia-do-tanque-seguro-em-sete-distritos-para-falar-de-coesao-e-nao-oe/"
+    },
+    {
+     "nome": "Lusa – secção Nacional (títulos de 30 nov. e 1 dez.)",
+     "url": "https://www.lusa.pt/national"
+    }
+   ],
+   "imagem": {
+    "commons": "António José Seguro 2026-04-21.png",
+    "tipo": "arquivo",
+    "alt": "Retrato de António José Seguro, Presidente da República",
+    "legenda": "António José Seguro em abril de 2026 (imagem de arquivo; não mostra a Presidência Aberta)"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Inflação trava pela primeira vez desde o verão: preços sobem 3,4% em novembro, com combustíveis e hotéis mais baratos",
+   "estado": "Estimativa rápida do INE · dados definitivos a 14 dez.",
+   "data": "2026-11-30",
+   "texto": [
+    "A inflação abrandou em novembro. Os preços no consumidor subiram 3,4% face a novembro do ano passado, menos 0,4 pontos do que em outubro (3,8%), segundo a estimativa rápida divulgada na segunda-feira, 30 de novembro, pelo Instituto Nacional de Estatística (INE). É a primeira descida depois de três meses seguidos a subir, desde agosto. De outubro para novembro, os preços até caíram 0,7%.",
+    "Porquê? Sobretudo por causa dos combustíveis e dos hotéis, explica o INE. A energia continua muito mais cara do que há um ano (14,3%), mas menos do que no mês anterior (17,4%). Segundo dados da Direção-Geral de Energia e Geologia citados pelo BPI, a gasolina simples 95 baixou 8% no mês, para 1,91 euros por litro, e o gasóleo 2,5%, para 2,11 euros.",
+    "Nem tudo desceu. Os alimentos não transformados, como a fruta, os legumes, a carne e o peixe frescos, aceleraram de 3,7% para 4,4%. A inflação subjacente, que deixa de fora a energia e estes alimentos para mostrar a tendência de fundo, caiu para 2,4%. A média dos últimos 12 meses subiu ligeiramente, para 3%.",
+    "O indicador usado para comparar com os outros países europeus (o índice harmonizado) também ficou nos 3,4%, abaixo dos 3,9% de outubro. Os números finais saem a 14 de dezembro."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Os números do IPC coincidem no ECO e na RTP (ambos com base no comunicado do INE). O índice harmonizado (3,4% vs 3,9%), o fim de três meses de subidas e os preços da gasolina e do gasóleo (DGEG via BPI) vêm só do Jornal de Negócios. A data dos dados definitivos (14 dez.) vem da RTP. O comunicado do INE não foi aberto. Imagem de arquivo já usada e confirmada na edição de 8 nov."
+   },
+   "fontes": [
+    {
+     "nome": "ECO – «Inflação abranda para 3,4% em novembro com descida de combustíveis e hotéis» (30 nov.)",
+     "url": "https://eco.sapo.pt/2026/11/30/inflacao-abranda-para-34-em-novembro-com-descida-de-combustiveis-e-hoteis/"
+    },
+    {
+     "nome": "RTP – «Taxa de inflação diminuiu para 3,4% com descida dos combustíveis e hotéis» (30 nov.)",
+     "url": "https://www.rtp.pt/noticias/economia/taxa-de-inflacao-diminuiu-para-3-4-com-descida-dos-combustiveis-e-hoteis_n1782506"
+    },
+    {
+     "nome": "Jornal de Negócios – «Inflação abrandou para 3,4% em novembro, quebra ciclo de subidas de três meses» (30 nov.)",
+     "url": "https://www.jornaldenegocios.pt/economia/detalhe/inflacao-abrandou-para-3-4-em-novembro-quebra-ciclo-de-subidas-de-tres-meses"
+    }
+   ],
+   "imagem": {
+    "commons": "Bombas de gasolina, Paranhos, Porto.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Bombas de combustível num posto de abastecimento em Paranhos, no Porto",
+    "legenda": "Posto de combustível em Paranhos, no Porto (imagem ilustrativa)"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Lamas de ETAR: ministra do Ambiente admite terrenos contaminados do Norte ao Alentejo e manda fazer uma «auditoria muito profunda» ao sistema",
+   "estado": "Auditoria pedida (45 dias; relatório em 120) · diploma previsto em Conselho de Ministros na quinta-feira · investigação judicial em curso",
+   "data": "2026-11-30",
+   "texto": [
+    "O sistema que trata as lamas das estações de tratamento de águas residuais (ETAR) vai ser passado a pente fino. A ministra do Ambiente e Energia, Maria da Graça Carvalho, anunciou na segunda-feira, 30 de novembro, em Bruxelas, uma «auditoria muito profunda»: 45 dias para a auditoria e 120 para o relatório final, para decidir se o sistema tem de ser reformado. Disse que há «muitos» terrenos contaminados, não só no Alentejo, mas também no Norte e no Ribatejo.",
+    "Como se chegou aqui? Em novembro, uma operação da GNR, a «Cloaca Máxima», levou à detenção de 16 suspeitos de despejarem lamas de ETAR em terrenos agrícolas e florestais de forma irregular. Segundo a investigação, conduzida pelo Ministério Público há cerca de dois anos, as lamas eram apresentadas nos papéis como composto orgânico. Estão em causa suspeitas de poluição, falsificação, branqueamento e associação criminosa. Os suspeitos não foram julgados e presumem-se inocentes. Semanas antes, no Alentejo, já tinha havido queixas de mau cheiro e moscas por causa de lamas, sem ligação confirmada a esta operação.",
+    "A ministra descreveu o sistema como «complicadíssimo», caro e a «não estar a funcionar». A Agência Portuguesa do Ambiente (APA) está a analisar solos e águas para perceber se há riscos para a saúde. Como a maioria das empresas do setor está impedida pela Justiça de trabalhar, há um problema imediato: onde pôr as lamas? Um grupo de trabalho (APA, comissões regionais e o regulador das águas e resíduos, ERSAR) vai estudar alternativas, como incineradoras.",
+    "O Governo leva na quinta-feira, 3 de dezembro, ao Conselho de Ministros um diploma para facilitar o transporte e o depósito destes resíduos. Portugal pode ainda pedir a Espanha que trate parte das lamas, o que exige autorizações e aviso à União Europeia; a ministra diz que isso «não é um sistema para ficar». A Águas de Portugal foi autorizada a construir, com urgência, uma instalação própria."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "As declarações da ministra, os prazos (45 e 120 dias), as regiões, o grupo de trabalho, o diploma de quinta-feira, a hipótese de Espanha e a Águas de Portugal coincidem no Observador e na CNN Portugal (ambos com base na Lusa); o DN e a Renascença deram a mesma notícia (títulos lidos, o artigo da Renascença não abriu). O nome da operação, o número de detidos e os crimes em investigação vêm do Observador; a CNN Portugal indica uma operação a 12 nov. (data inferida do endereço). Não foi dito que entidade fará a auditoria. A imagem é ilustrativa e não é de Portugal; a página do Commons não foi aberta."
+   },
+   "fontes": [
+    {
+     "nome": "Observador (Lusa) – «Ministra pede auditoria a sistema de tratamento de lamas de ETAR após descargas ilegais em várias regiões do país» (30 nov.)",
+     "url": "https://observador.pt/2026/11/30/ministra-pede-auditoria-a-sistema-de-tratamento-de-lamas-de-etar-apos-descargas-ilegais-em-varias-regioes-do-pais/"
+    },
+    {
+     "nome": "CNN Portugal – «Terrenos contaminados: ministra pede auditoria a sistema de tratamento de lamas de ETAR» (30 nov.)",
+     "url": "https://cnnportugal.iol.pt/ministra-do-ambiente/maria-da-graca-carvalho/terrenos-contaminados-ministra-pede-auditoria-a-sistema-de-tratamento-de-lamas-de-etar/20261130/6b0dda4f0cf22114c9129815"
+    },
+    {
+     "nome": "Renascença – «Graça Carvalho pede auditoria a sistema de tratamento de lamas de ETAR» (30 nov., citado)",
+     "url": "https://rr.pt/noticia/pais/2026/11/30/graca-carvalho-pede-auditoria-a-sistema-de-tratamento-de-lamas-de-etar/495767/"
+    }
+   ],
+   "imagem": {
+    "commons": "Pile of sludge, Hollingbourne - geograph.org.uk - 778371.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Monte de lamas depositado à beira de um campo agrícola",
+    "legenda": "Lamas depositadas num campo em Inglaterra (imagem ilustrativa; não é em Portugal nem tem ligação ao caso)"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Doentes com «pele de borboleta» vão ter acesso pelo SNS a um gel que ajuda a fechar as feridas",
+   "estado": "Financiamento aprovado pelo Infarmed · portaria para materiais de curativo em vigor no fim de dezembro",
+   "data": "2026-12-01",
+   "texto": [
+    "Boa notícia para quem vive com epidermólise bolhosa, a doença rara conhecida como «pele de borboleta». O Serviço Nacional de Saúde (SNS) vai pagar o Filsuvez, um gel para tratar as feridas causadas pela doença, em adultos e crianças a partir dos seis meses. A decisão foi anunciada esta terça-feira, 1 de dezembro, pelo Infarmed, a autoridade do medicamento, que diz que o objetivo é que as feridas fechem por completo.",
+    "A epidermólise bolhosa é genética. Faz surgir bolhas e feridas na pele e nas mucosas ao mínimo toque, normalmente logo à nascença, e nos casos mais graves encurta a vida. Em Portugal, segundo o Correio da Manhã, poderá haver cerca de 200 doentes. Com esta decisão, Portugal junta-se a França, Inglaterra, Escócia e Irlanda, que já pagam este medicamento.",
+    "Há mais uma ajuda a caminho. No fim de dezembro entra em vigor uma portaria que cria um regime especial para a epidermólise bolhosa e a ictiose, outra doença rara da pele: os produtos usados todos os dias nos curativos passam a ser comparticipados, receitados por dermatologistas do SNS. Segundo o JN, citado pela Lusa, estes materiais podem custar cerca de 700 euros por mês às famílias.",
+    "O que falta? As famílias pediam também outro medicamento, o Vyjuvek, um gel de terapia genética mais caro e, segundo o Correio da Manhã, mais eficaz para um dos tipos da doença. O laboratório só entregou o pedido de financiamento ao Infarmed em outubro, e não há decisão conhecida."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "A decisão sobre o Filsuvez, a indicação, a idade mínima, os outros países e a portaria vêm da Lusa (lida no Notícias ao Minuto e no Correio da Manhã Canadá) e coincidem com o Correio da Manhã (texto próprio, 1 dez.). O número de doentes, o fabricante e o pedido do Vyjuvek a 19 out. vêm só do Correio da Manhã. Os 700 euros por mês são do JN, citado pela Lusa. A data de publicação da portaria difere nas fontes (21 ou 29 set.). Não foi possível consultar o site do Infarmed. Imagem ilustrativa; a página do Commons não foi aberta."
+   },
+   "fontes": [
+    {
+     "nome": "Notícias ao Minuto (Lusa) – «SNS vai financiar medicamento para doentes com epidermólise bolhosa» (1 dez.)",
+     "url": "https://www.noticiasaominuto.com/pais/3092770/sns-vai-financiar-medicamento-para-doentes-com-epidermolise-bolhosa"
+    },
+    {
+     "nome": "Correio da Manhã – «Portugal financia medicamento para doença 'pele de borboleta'» (1 dez.)",
+     "url": "https://www.cmjornal.pt/sociedade/detalhe/portugal-financia-medicamento-para-doenca-pele-de-borboleta"
+    },
+    {
+     "nome": "Correio da Manhã Canadá (Lusa) – «SNS vai financiar medicamento para doentes com epidermólise bolhosa» (1 dez.)",
+     "url": "https://www.correiodamanhacanada.com/sns-vai-financiar-medicamento-para-doentes-com-epidermolise-bolhosa-infarmed/"
+    }
+   ],
+   "imagem": {
+    "commons": "Farmácia Cruz Nunes, Lisboa.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Fachada de uma farmácia em Lisboa",
+    "legenda": "Uma farmácia em Lisboa (imagem ilustrativa; não tem ligação à notícia)"
+   }
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "Já chegou: nave de carga «Jim Lovell» foi agarrada pelo braço robótico da Estação Espacial esta manhã",
+   "estado": "Captura confirmada pela NASA a 1 dez., às 7h54 (Lisboa) · instalação no módulo Unity prevista para hoje",
+   "data": "2026-12-01",
+   "texto": [
+    "Está a bordo. A nave de carga Cygnus XL «Jim Lovell», da Northrop Grumman, foi agarrada pelo braço robótico da Estação Espacial Internacional esta terça-feira, 1 de dezembro, às 7h54 de Lisboa. A astronauta da NASA Jessica Watkins fez a captura com o Canadarm2, com a ajuda do colega Luke Delaney, segundo a agência espacial norte-americana. A nave tinha partido da Florida no domingo.",
+    "O que mudou desde ontem? A chegada estava prevista para as 7h35, e a captura acabou por acontecer cerca de 20 minutos depois, sem problemas relatados pela NASA. O site Space.com confirma a chegada perto da mesma hora. Ou seja: depois de dois dias de viagem, as cerca de 5 toneladas de mantimentos e experiências científicas já estão junto da estação.",
+    "Falta o passo seguinte. Ao contrário de outras naves, que se acoplam sozinhas, a Cygnus é «estacionada» pelo braço robótico. A equipa em terra, em Houston, vai encaixá-la na porta virada para a Terra do módulo Unity, uma operação que a NASA não transmite em direto. Depois começa a descarga.",
+    "A bordo vão estudos sobre a forma como o cancro se espalha, a perda de massa muscular, novos medicamentos, um sensor de radiação e uma pequena estufa para cultivar comida. Segundo o Space.com, esta versão XL da Cygnus leva cerca de 30% mais carga do que a anterior. A nave, que homenageia o astronauta das missões Apollo 8 e Apollo 13, fica na estação até maio de 2027."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Captura às 2h54 EST de 1 dez. (7h54 de Lisboa, conversão nossa) por Jessica Watkins, com Luke Delaney, instalação no porto virado para a Terra do Unity pela equipa de Houston sem transmissão em direto e permanência até maio de 2027 segundo o blogue da NASA de 1 dez. O Space.com (artigo de 30 nov., atualizado a 1 dez.) confirma de forma independente a captura «por volta das 2h55 EST» pelos mesmos astronautas, a carga (cerca de 11 mil libras, 4990 kg), as experiências, os 30% a mais de capacidade da versão XL e a diferença entre acoplagem e captura com braço robótico. A hora prevista (7h35) vem do blogue da NASA de 30 nov. e da edição de ontem. Quando se escreveu esta notícia, a NASA ainda não tinha confirmado a instalação no Unity. A edição de 30 nov. deu o lançamento; a novidade é a chegada. A imagem foi escolhida a partir dos resultados de pesquisa do Commons; a página do ficheiro não pôde ser aberta e a descrição resulta do nome do ficheiro (Cygnus OA-7, 2017)."
+   },
+   "fontes": [
+    {
+     "nome": "NASA – «Cygnus XL Cargo Craft Captured with Robotic Arm» (1 dez.)",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-captured-with-robotic-arm/"
+    },
+    {
+     "nome": "Space.com – «Private Cygnus XL spacecraft delivers 11,000 pounds of cargo to the International Space Station» (Mike Wall, atualizado a 1 dez.)",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/northrop-grumman-cyngus-xl-25-arrive-iss"
+    },
+    {
+     "nome": "NASA – «Crew Awaits Cargo Mission Arrival, Conducts Advanced Health Checks» (30 nov.)",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/11/30/crew-awaits-cargo-mission-arrival-conducts-advanced-health-checks/"
+    }
+   ],
+   "imagem": {
+    "commons": "Cygnus 7 captured by Canadarm2.jpg",
+    "tipo": "arquivo",
+    "alt": "Nave de carga Cygnus presa pela ponta do braço robótico Canadarm2 junto à Estação Espacial Internacional",
+    "legenda": "Uma nave Cygnus agarrada pelo braço robótico Canadarm2 numa missão anterior, em 2017 (imagem de arquivo da NASA; não mostra a captura desta terça-feira)"
+   }
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "Alemã Isar Aerospace quer construir um foguetão reutilizável de 101 metros, capaz de levar 50 toneladas, para voar em 2031",
+   "estado": "Projeto anunciado a 30 nov. · primeiro voo previsto para 2031 · custo e financiamento por confirmar",
+   "data": "2026-11-30",
+   "texto": [
+    "A Europa ganhou um projeto de foguetão gigante. A empresa alemã Isar Aerospace anunciou na segunda-feira, 30 de novembro, que está a desenvolver o Spectrum Super Heavy, um foguetão de 101 metros de altura capaz de pôr até 50 toneladas em órbita baixa. O anúncio foi feito na inauguração da nova sede e fábrica da empresa, em Vaterstetten, perto de Munique. O primeiro voo está previsto para 2031.",
+    "Porque é que isto importa? Hoje, a Isar só tem um foguetão pequeno, o Spectrum, que em setembro se tornou o primeiro foguetão de uma empresa privada europeia a chegar à órbita, a partir da base de Andøya, no norte da Noruega. O novo modelo levaria mais de 40 vezes mais carga. A primeira fase seria reutilizável, como nos foguetões da SpaceX, e os motores queimariam metano e oxigénio líquidos.",
+    "Para já, é um plano no papel. Segundo a agência AFP, a empresa diz que o desenvolvimento vai custar vários milhares de milhões de euros, pagos em parte por investidores privados. O presidente executivo, Daniel Metzler, justificou o salto com a procura: segundo a AFP, a Isar recusa 90% dos pedidos de lançamento que recebe. O site European Spaceflight diz que a agenda de lançamentos está cheia até 2028.",
+    "A nova fábrica, com 40 mil metros quadrados, deve produzir até 40 foguetões Spectrum por ano. A ministra alemã do Espaço, Dorothee Bär, falou num dia de festa para a Alemanha e para a Europa. A Europa tenta recuperar terreno: segundo a AFP, lançou oito foguetões no ano passado, contra 170 só da SpaceX."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Nome, 101 metros, 7 metros de diâmetro, 50 toneladas em órbita baixa, «mais de 40 vezes» a carga do Spectrum, primeira fase reutilizável, motores a metano e oxigénio líquidos, estreia em 2031, anúncio na inauguração da sede a 30 nov., fábrica de 40 mil m² para até 40 Spectrum por ano e agenda cheia até 2028 segundo o European Spaceflight (30 nov.). A AFP (via 24 News HD, 1 dez.) confirma de forma independente o anúncio de segunda-feira, a altura, as 50 toneladas, a reutilização, a fábrica em Vaterstetten, e acrescenta o custo de «vários milhares de milhões de euros», os 90% de pedidos recusados, a primeira órbita em setembro a partir de Andøya, a declaração da ministra Dorothee Bär e a comparação de lançamentos (8 contra 170); a AFP fala em voar «dentro de cinco anos». Não se confirmou a página oficial da Isar Aerospace. O financiamento concreto não foi revelado. A imagem é ilustrativa e foi escolhida a partir dos resultados de pesquisa do Commons (pesquisas sobre Andøya); a página do ficheiro não pôde ser aberta e a descrição resulta do nome do ficheiro e da pesquisa."
+   },
+   "fontes": [
+    {
+     "nome": "European Spaceflight – «Isar Aerospace Unveils Plans for Reusable Super Heavy Rocket» (Andrew Parsonson, 30 nov.)",
+     "url": "https://europeanspaceflight.com/isar-aerospace-unveils-plans-for-reusable-super-heavy-rocket/"
+    },
+    {
+     "nome": "24 News HD (AFP) – «German startup Isar Aerospace to build heavy-lift rockets» (1 dez.)",
+     "url": "https://www.24newshd.tv/01-Dec-2026/german-startup-isar-aerospace-build-heavy-lift-rockets"
+    }
+   ],
+   "imagem": {
+    "commons": "Rocketrangesummer.JPG",
+    "tipo": "ilustrativa",
+    "alt": "Instalações da base de lançamentos de Andøya, no norte da Noruega, no verão",
+    "legenda": "A base de Andøya, no norte da Noruega, de onde o foguetão Spectrum da Isar chegou à órbita em setembro (imagem ilustrativa; não mostra a empresa, o novo foguetão nem a fábrica)"
+   }
+  }
+ ],
+ "cultura": [
+  {
+   "rubrica": "cinema",
+   "titulo": "«Memória de Rapariga»: Judith Godrèche leva ao cinema o verão de 1958 de Annie Ernaux, com uma estreante muito elogiada e um filme que dividiu a crítica",
+   "ficha": {
+    "Título original": "Mémoire de fille (2026; França, com coprodução belga)",
+    "Realização": "Judith Godrèche, que também escreveu o argumento; a segunda longa-metragem dela, a partir do livro autobiográfico de Annie Ernaux",
+    "Elenco": "Tess Barthélémy (Annie em 1958), Valérie Dréville (Annie em 2020), Victor Bonnel, Ariane Labed, Maïwène Barthélemy, Anja Verderosa e Louise Labèque",
+    "Estreia em Portugal": "Quinta-feira, 26 de novembro de 2026; M/12; 117 minutos; em exibição, segundo o Cinecartaz, em salas de Lisboa (Nos Amoreiras, Cinema Ideal, UCI El Corte Inglés, Cinema City Alvalade), Gaia (UCI Arrábida) e Coimbra (Nos Alma Shopping)",
+    "Avaliação": "Crítica dividida: média de 3,2 em 5 em 27 críticas da imprensa francesa, segundo o AlloCiné; estreia mundial na secção Un Certain Regard do Festival de Cannes, em maio"
+   },
+   "texto": [
+    "Um livro de Annie Ernaux chegou às salas portuguesas. «Memória de Rapariga», da realizadora e atriz francesa Judith Godrèche, estreou na quinta-feira, 26 de novembro, e está em exibição em Lisboa, Gaia e Coimbra. Adapta o livro em que a escritora francesa, Prémio Nobel da Literatura em 2022, regressa ao verão de 1958. A crítica francesa elogiou a atriz principal, mas ficou dividida quanto ao resto.",
+    "A história começa no presente. A caminho de Ruão para apresentar um livro, a escritora (Valérie Dréville) é apanhada por uma lembrança. Volta a 1958, quando tinha 18 anos e era monitora numa colónia de férias. Numa festa, conhece um rapaz e vive a primeira experiência sexual, que a marca para sempre e que passará a vida a tentar compreender. A jovem Annie é interpretada por Tess Barthélémy, filha da realizadora.",
+    "Os pontos fortes, segundo as críticas consultadas, estão sobretudo na interpretação de Tess Barthélémy, elogiada por jornais como o 20 Minutes, a Paris Match e a revista Positif. Para a CineChronicle, a câmara colada à personagem e os grandes planos fazem sentir a confusão dela, e o filme conta uma iniciação traumática sem a tornar erótica. Vários críticos, do Le Parisien ao L'Obs, falam de uma adaptação fiel e delicada, e o Télérama destaca o retrato da vergonha e da brutalidade masculina.",
+    "Os pontos fracos dividem os críticos. O Le Monde achou o filme demasiado cerebral e carregado; o Journal du Dimanche, longo e pouco ousado; a Ouest-France diz que se dispersa ao querer contar demasiado. A CineChronicle considera pouco inspiradas as cenas com a Annie Ernaux do presente e o conjunto «quase demasiado polido», e os Cahiers du Cinéma lembram como é difícil filmar a escrita de Ernaux. Em resumo, segundo a apreciação que resulta das críticas consultadas: um filme sério e bem interpretado, sobre um tema delicado, que nem todos acharam à altura do livro."
+   ],
+   "fontes": [
+    {
+     "nome": "Cinecartaz (Público) – Memória de Rapariga: ficha, sinopse e salas",
+     "url": "https://cinecartaz.publico.pt/filme/memoria-rapariga-415935"
+    },
+    {
+     "nome": "filmSPOT – Estreias de cinema em Portugal em novembro de 2026",
+     "url": "https://filmspot.pt/estreias/202611/"
+    },
+    {
+     "nome": "AlloCiné – Critiques presse du film Mémoire de fille",
+     "url": "https://www.allocine.fr/film/fichefilm-1000026296/critiques/presse/"
+    },
+    {
+     "nome": "CineChronicle – «Mémoire de fille de Judith Godrèche: critique» (Justine Autissier)",
+     "url": "https://www.cinechronicle.com/2026/05/memoire-de-fille-de-judith-godreche-critique-139067/"
+    },
+    {
+     "nome": "Wikipedia – A Girl's Story (film)",
+     "url": "https://en.wikipedia.org/wiki/A_Girl%27s_Story_(film)"
+    }
+   ],
+   "nota": "Estreia a 26 nov. confirmada na lista de estreias de novembro do filmSPOT e no Cinecartaz, que dá também a classificação M/12, os 117 minutos, a sinopse e as salas (os horários mudam de dia para dia e não foram confirmados). Média de 3,2/5 em 27 críticas e resumos das críticas (20 Minutes, Paris Match, Positif, Le Parisien, L'Obs, Télérama, Le Monde, Journal du Dimanche, Ouest-France, Cahiers du Cinéma) segundo a página de críticas de imprensa do AlloCiné, lidos através desse agregador e não nas páginas originais. Câmara, grandes planos, ausência de erotização, cenas do presente «pouco inspiradas» e «quase demasiado polido» segundo a CineChronicle. Papéis, segunda longa de Godrèche, coprodução belga, estreia em Cannes a 16 de maio e relação de parentesco com Tess Barthélémy segundo a Wikipedia. O Nobel de Ernaux (2022) é conhecimento geral. O Cinecartaz refere uma crítica de Jorge Mourinha no Ípsilon, e o Público publicou dois artigos sobre o filme (25 nov.), mas as páginas não puderam ser abertas; a página do filmSPOT com as estreias da semana e a da Magazine.HD também não. A apreciação resulta das críticas consultadas, não de visionamento próprio. A imagem é ilustrativa, de 2007, escolhida a partir dos resultados de pesquisa do Commons; a página do ficheiro não pôde ser aberta e a descrição resulta do nome do ficheiro.",
+   "imagem": {
+    "commons": "Judith Godrèche 2007.jpg",
+    "tipo": "ilustrativa",
+    "alt": "A atriz e realizadora francesa Judith Godrèche",
+    "legenda": "Judith Godrèche, realizadora de «Memória de Rapariga», numa fotografia de 2007 (imagem ilustrativa; não mostra o filme)"
+   }
+  },
+  {
+   "rubrica": "artista",
+   "titulo": "Georges Seurat nasceu há 167 anos: o pintor que trocou as pinceladas por pontinhos de cor e morreu aos 31 anos",
+   "ficha": {
+    "Nascimento e morte": "2 de dezembro de 1859, em Paris; 29 de março de 1891, em Paris, aos 31 anos",
+    "Área": "Pintura e desenho; criador do neoimpressionismo",
+    "Obra essencial": "«Banhistas em Asnières» (1884), «Um Domingo à Tarde na Ilha da Grande Jatte» (1884–86), «As Modelos» (1887–88), «Parada de Circo» (1888), «Le Chahut» (1890) e «O Circo» (1890–91, inacabado)",
+    "Marca": "O pontilhismo: pequenos toques de cor pura lado a lado, que se misturam no olho de quem vê e não na paleta",
+    "Atualidade": "167 anos do nascimento a 2 de dezembro; em 2026, a Courtauld Gallery, em Londres, dedicou-lhe «Seurat and the Sea», a primeira exposição sobre as suas marinhas (13 de fevereiro a 17 de maio)"
+   },
+   "texto": [
+    "Faz amanhã 167 anos que nasceu Georges Seurat. O pintor francês nasceu em Paris a 2 de dezembro de 1859 e morreu na mesma cidade em 1891, com apenas 31 anos. Em pouco mais de uma década de trabalho inventou uma maneira nova de pintar, feita de milhares de pontinhos de cor, e deixou um dos quadros mais famosos do mundo: «Um Domingo à Tarde na Ilha da Grande Jatte».",
+    "Seurat estudou na Escola de Belas-Artes de Paris, mas aprendeu muito sozinho, em museus e bibliotecas. Leu cientistas que estudavam a cor, como o químico Michel-Eugène Chevreul, e concluiu que duas cores puras postas lado a lado podiam misturar-se no olho de quem vê, com mais luz do que se fossem misturadas na paleta. Chamava ao método «cromoluminarismo». Ficou conhecido como pontilhismo, ou divisionismo.",
+    "A primeira grande tela, «Banhistas em Asnières», foi recusada pelo Salão oficial e acabou exposta com os artistas independentes, em 1884. Seguiu-se a «Grande Jatte»: dois anos de trabalho e mais de trinta esboços para um domingo de passeio nas margens do Sena. Mostrada em 1886, na última exposição dos impressionistas, causou sensação. Foi a propósito dela que o crítico Félix Fénéon falou em «neoimpressionismo». Hoje está no Art Institute de Chicago.",
+    "A vida dele teve um segredo. Seurat vivia com a modelo Madeleine Knobloch e tinha com ela um filho, nascido em 1890, sem que a família soubesse. Em março de 1891, adoeceu de repente, pouco depois de montar uma exposição, e morreu em poucos dias; o filho morreu duas semanas depois. Deixou sete grandes quadros, cerca de 40 pinturas mais pequenas e centenas de desenhos. O amigo Paul Signac continuou o caminho, e a influência chegou a Van Gogh, aos futuristas italianos e à arte ótica de Bridget Riley."
+   ],
+   "fontes": [
+    {
+     "nome": "Encyclopaedia Britannica – Georges Seurat",
+     "url": "https://www.britannica.com/biography/Georges-Seurat"
+    },
+    {
+     "nome": "The Art Story – Georges Seurat",
+     "url": "https://theartstory.org/amp/artist/seurat-georges/"
+    },
+    {
+     "nome": "The Courtauld – «First ever exhibition devoted to the seascapes of Georges Seurat opens at the Courtauld Gallery» (2026)",
+     "url": "https://courtauld.ac.uk/news-blogs/2026/first-ever-exhibition-devoted-to-the-seascapes-of-georges-seurat-opens-at-the-courtauld-gallery/"
+    }
+   ],
+   "nota": "Datas e locais de nascimento e morte, curso na Escola de Belas-Artes (1878, classe de Henri Lehmann), Chevreul, recusa dos «Banhistas» pelo júri do Salão e exposição com os independentes em 1884, «Grande Jatte» exposta em 1886, obras principais, Signac, Madeleine Knobloch e o filho (nascido a 16 fev. 1890, morto a 13 abr. 1891) e o número de obras (sete grandes quadros, cerca de 40 pequenos, cerca de 500 desenhos) segundo a Britannica, que atribui a morte a uma «angina infecciosa» depois de um resfriamento ao montar o Salão dos Independentes. Estudo autodidata em museus e bibliotecas, termo «cromoluminarismo», dois anos e mais de trinta esboços para a «Grande Jatte», oitava exposição impressionista, Fénéon e o «neoimpressionismo», Art Institute de Chicago, vida secreta com Knobloch e influência em Van Gogh, nos futuristas e em Bridget Riley segundo The Art Story. As duas fontes divergem no ano da recusa dos «Banhistas» (1884 na Britannica, 1883 na Art Story), por isso não se data a recusa. Exposição da Courtauld (13 fev.–17 mai. 2026, 26 obras) segundo a Courtauld; não se encontrou exposição de Seurat a decorrer agora. A obra está no domínio público; a imagem foi escolhida a partir dos resultados de pesquisa do Commons e a página do ficheiro não pôde ser aberta.",
+   "imagem": {
+    "commons": "A Sunday on La Grande Jatte, Georges Seurat, 1884.jpg",
+    "tipo": "obra",
+    "alt": "Pintura pontilhista de pessoas a passear e a descansar à sombra numa margem relvada do rio Sena, com barcos na água",
+    "legenda": "«Um Domingo à Tarde na Ilha da Grande Jatte» (1884–86), de Georges Seurat, no Art Institute de Chicago (obra no domínio público)"
+   }
+  },
+  {
+   "rubrica": "sabias",
+   "titulo": "Sabias que o primeiro livro impresso em Portugal foi feito em Faro, em hebraico, e que o único exemplar está em Londres?",
+   "texto": [
+    "Não foi em Lisboa nem em Coimbra. O livro impresso mais antigo de que há notícia em Portugal saiu de uma tipografia de Faro, a 30 de junho de 1487. É um Pentateuco, os cinco primeiros livros da Bíblia, que os judeus chamam Torá, e está todo em hebraico. Foi impresso para Samuel Gacon, um judeu do Algarve, pouco mais de três décadas depois de Gutenberg ter imprimido a sua famosa Bíblia na Alemanha.",
+    "É um livro de luxo. Tem 110 folhas, com 30 a 32 linhas por página, e o exemplar que sobreviveu foi impresso em pergaminho, pele de animal preparada para a escrita. Faro foi, assim, o berço da impressão hebraica em Portugal. Os primeiros livros em português só vieram depois: o «Tratado de Confissom», impresso em Chaves em 1489, é apontado como o primeiro livro cristão impresso no país.",
+    "Da edição inteira, só se conhece um exemplar, guardado hoje na British Library, em Londres. Durante muito tempo contou-se que teria sido levado no saque de Faro por piratas ingleses, no fim do século XVI. Mas um estudo publicado na revista Sephardic Horizons seguiu as marcas dos donos e conta outra viagem: o livro passou por Itália, esteve em Mântua nas mãos de judeus até cerca de 1600 e, no século XIX, pertencia a um colecionador de Pádua. O Museu Britânico comprou-o aos herdeiros dele em 1865.",
+    "Faro não esqueceu o seu livro. Em 2017, quando passaram 530 anos, foi publicada uma reprodução fac-similada feita a partir do exemplar de Londres. Se um dia passares pela British Library, já sabes: o primeiro livro impresso em Portugal está lá, à espera, com a cota C.49.c.1."
+   ],
+   "fontes": [
+    {
+     "nome": "ISTC – Incunabula Short Title Catalogue (CERL): Torah, Faro, 1487 (ib00525580)",
+     "url": "https://data.cerl.org/istc/ib00525580"
+    },
+    {
+     "nome": "Sephardic Horizons – «From Faro to Mantua to London» (Shlomo Pereira)",
+     "url": "https://sephardichorizons.org/Volume16/Issue1-2/Pereira.html"
+    },
+    {
+     "nome": "RTP Ensina – O Pentateuco, primeiro livro impresso em Portugal",
+     "url": "https://ensina.rtp.pt/artigo/primeiro-livro-pentateuco/"
+    },
+    {
+     "nome": "De Rerum Natura – «Pentateuco de 1487» (2017)",
+     "url": "https://dererummundi.blogspot.com/2017/07/pentateuco-de-1487.html"
+    },
+    {
+     "nome": "Wikipedia – Faro Pentateuch",
+     "url": "https://en.wikipedia.org/wiki/Faro_Pentateuch"
+    }
+   ],
+   "nota": "Data de 30 de junho de 1487, impressão «para Don Samuel Gacon», formato fólio, pergaminho, único exemplar na British Library (C.49.c.1) segundo o catálogo ISTC; a mesma data e o percurso Itália–Mântua–Almanzi (Pádua)–Museu Britânico (compra em 1865, posse em 1868) segundo o estudo de Shlomo Pereira na Sephardic Horizons, que rejeita a tese do saque de Faro pelo conde de Essex em 1596. A RTP Ensina dá outra data (30 de julho) e atribui o roubo a Francis Drake em 1587, o que não se seguiu; confirma Samuel Gacon, o hebraico, o exemplar em Inglaterra e o «Tratado de Confissom» (Chaves, 1489). 110 fólios, 30–32 linhas por página, Faro como berço da impressão hebraica e fac-símile dos 530 anos (editora Sul, Sol e Sal) segundo o De Rerum Natura. A Wikipedia confirma o essencial. A Bíblia de Gutenberg (cerca de 1455) é conhecimento geral. A imagem é ilustrativa: não se encontrou no Commons imagem do Pentateuco de Faro; usa-se uma página da Bíblia Kennicott, manuscrito hebraico copiado na Corunha em 1476 e guardado na Biblioteca Bodleiana, em Oxford (dados de conhecimento geral), escolhida a partir dos resultados de pesquisa do Commons; a página do ficheiro não pôde ser aberta.",
+   "imagem": {
+    "commons": "Kennicott Bible fol 6v.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Página iluminada de uma Bíblia hebraica medieval, com texto em hebraico e decoração colorida",
+    "legenda": "Página da Bíblia Kennicott, manuscrito hebraico copiado na Corunha em 1476, da mesma época (imagem ilustrativa; não é o Pentateuco de Faro)"
+   }
+  },
+  {
+   "rubrica": "movimento",
+   "titulo": "Orquestra Geração: há quase 20 anos a pôr violinos e violoncelos nas mãos de crianças de bairros pobres, e este outono esteve sem metade dos professores",
+   "ficha": {
+    "Origem": "2007, no Casal da Boba, na Amadora (Escola Miguel Torga), inspirada no «El Sistema» venezuelano de José Antonio Abreu",
+    "Onde": "16 agrupamentos de escolas: 14 na região de Lisboa (onde começou pela Amadora e chegou depois a Lisboa, Sintra e Sesimbra) e 2 em Coimbra",
+    "Área": "Música orquestral e inclusão social, com aulas gratuitas de instrumento e de orquestra nas escolas",
+    "Participantes": "Cerca de 1350 crianças e jovens este ano letivo; coordenação pedagógica da Escola Artística de Música do Conservatório Nacional; gestão da Associação das Orquestras Sinfónicas Juvenis Sistema Portugal; diretora Helena Lima",
+    "Atualidade": "A 14 de novembro, o Ministério da Educação autorizou a contratação dos professores em falta (36 horários), depois da denúncia da diretora; a petição por um financiamento estável continuava aberta"
+   },
+   "texto": [
+    "Começou numa escola da Amadora e hoje junta cerca de 1350 crianças e jovens. A Orquestra Geração ensina música de orquestra, de graça, a alunos de escolas sobretudo em bairros mais pobres, em 16 agrupamentos de escolas da região de Lisboa e de Coimbra. Nasceu em 2007 e está quase a fazer 20 anos — mas este outono passou dois meses de aulas com cerca de metade dos professores.",
+    "A ideia veio da Venezuela. Em 1975, o músico e político venezuelano José Antonio Abreu criou o «El Sistema», uma rede de orquestras juvenis para afastar crianças da pobreza, da delinquência e da droga. O modelo espalhou-se pelo mundo e chegou a Portugal no ano letivo de 2007/2008, no Casal da Boba, na Amadora. Depois veio Lisboa, Sintra, Sesimbra e, em 2011, Coimbra. Os alunos escolhem o instrumento, aprendem muito por imitação e tocam em conjunto desde cedo; quem quiser ir mais longe pode seguir para o conservatório.",
+    "O projeto é coordenado pela Escola Artística de Música do Conservatório Nacional e gerido por uma associação, a Sistema Portugal. Já recebeu vários prémios, entre eles a Medalha de Ouro comemorativa dos 50 anos da Declaração Universal dos Direitos Humanos, atribuída pela Assembleia da República. Mas vive de autorizações anuais do Ministério da Educação para contratar professores, e os instrumentos dependem de donativos, patrocínios e apoio das câmaras.",
+    "Foi isso que falhou este ano. Em novembro, a diretora, Helena Lima, contou à agência Lusa que em algumas escolas havia dois professores para cem alunos. Uma petição lançada nessa semana juntou quase 3 mil assinaturas, e a 14 de novembro o ministério autorizou a contratação para os 36 horários em falta. Os novos professores deviam começar, na melhor das hipóteses, no fim de novembro. A petição continuava, entretanto, a pedir uma solução duradoura, como a Assembleia da República recomendou em 2021."
+   ],
+   "fontes": [
+    {
+     "nome": "Observador (Lusa) – «Atraso do ministério deixa Orquestra Geração sem metade dos docentes e afeta alunos» (14 nov.)",
+     "url": "https://observador.pt/2026/11/14/atraso-do-ministerio-deixa-orquestra-geracao-sem-metade-dos-docentes-e-afeta-alunos/"
+    },
+    {
+     "nome": "Diário de Viseu (Lusa) – «Orquestra Geração já pode contratar os professores» (14 nov.)",
+     "url": "https://www.diarioviseu.pt/2026/11/14/orquestra-geracao-ja-pode-contratar-os-professores/"
+    },
+    {
+     "nome": "Executive Digest – «Orquestra Geração já tem autorização para contratar os professores que faltam» (14 nov.)",
+     "url": "https://executivedigest.sapo.pt/orquestra-geracao-ja-tem-autorizacao-para-contratar-os-professores-que-faltam/"
+    },
+    {
+     "nome": "Coimbra Coolectiva – «Arte pela mudança: a oportunidade vem antes do talento na Orquestra Geração» (2023)",
+     "url": "https://coimbracoolectiva.pt/historias/miudos/arte-pela-mudanca-a-oportunidade-vem-antes-do-talento-na-orquestra-geracao/"
+    },
+    {
+     "nome": "New in Amadora (NiT) – Concerto de Natal da Orquestra Geração na Amadora (dez. 2025)",
+     "url": "https://newinamadora.nit.pt/cultura/concerto-de-natal-da-orquestra-geracao-na-amadora-vai-contar-com-240-jovens-musicos"
+    }
+   ],
+   "nota": "Falta de metade dos professores, cerca de 1350 alunos, «dois professores para cem alunos», 16 agrupamentos (14 na região de Lisboa, 2 em Coimbra), coordenação e gestão, recomendação parlamentar de 2021, prémios e declarações de Helena Lima segundo a Lusa (Observador, 14 nov.). Autorização a 14 nov., 36 horários, início previsto dos professores no fim de novembro e petição com cerca de 2900 assinaturas segundo a Lusa (Diário de Viseu, Executive Digest). Origem venezuelana (José Antonio Abreu, 1975), chegada em 2007, Sintra, Sesimbra, Coimbra em 2011, funcionamento das aulas e dependência de donativos segundo a Coimbra Coolectiva (2023). Início em 2007/2008 no Casal da Boba segundo a NiT (2025), que falava então em mais de 1700 participantes; usa-se o número deste ano letivo dado pela Lusa. Não se confirmou se os novos professores já começaram nem a data do concerto de Natal deste ano. O fundador do projeto em Portugal, António Wagner Diniz, é citado pela Coimbra Coolectiva. A imagem é ilustrativa: não se encontrou no Commons fotografia da Orquestra Geração; usa-se o retrato do fundador do «El Sistema», escolhido a partir dos resultados de pesquisa do Commons; a página do ficheiro não pôde ser aberta e a descrição resulta do nome do ficheiro.",
+   "imagem": {
+    "commons": "José Antonio Abreu.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Retrato do músico venezuelano José Antonio Abreu",
+    "legenda": "José Antonio Abreu, fundador do «El Sistema» venezuelano, que inspirou a Orquestra Geração (imagem ilustrativa; não mostra a orquestra portuguesa)"
+   }
+  }
+ ],
+ "agenda_aviso": "Deslocações: segundo a Metro do Porto, a greve dos maquinistas convocada pelo SMAQ (Sindicato Nacional dos Maquinistas dos Caminhos de Ferro Portugueses) prolonga-se até sexta, 4 de dezembro, mas com impacto «ligeiro» e serviço próximo do habitual. No feriado de hoje, 1, não há perturbações previstas e vale o horário habitual dos feriados. Na quarta, 2, na quinta, 3, e na sexta, 4, a Linha Amarela (D) passa a cada 5 minutos das 07:00 às 10:00 e a cada 6 das 16:00 às 20:00; a Azul (A) a cada 12 minutos das 07:00 às 10:00 e a cada 15 das 10:00 às 22:00; a Laranja (F) a cada 12 minutos das 07:00 às 10:00 e a cada 15 até às 20:00; a Vermelha (B) e a Verde (C) a cada 15 minutos nas horas de ponta; e a Violeta (E, aeroporto) a cada 30 minutos. Os horários normais regressam depois de dia 4. Na quarta, 2, há uma greve de 24 horas da função pública convocada pela FESINAP (Federação Nacional de Sindicatos Independentes da Administração Pública), que abrange administração central, regional e local, SNS, IPSS e misericórdias: escolas, hospitais e serviços públicos podem ser afetados (segundo o Porto Secreto, que não refere efeitos nos transportes; não foi possível confirmar numa segunda fonte). STCP: não foi encontrada greve; o reforço nos feriados e os desvios de linhas indicados na edição de ontem não puderam ser reconfirmados hoje (a página da STCP encontrada sobre os feriados de 1 e 8 de dezembro refere-se a 2025). CP: a greve dos maquinistas de 23 a 27 de novembro terminou; o sindicato não exclui novas greves, mas não foi encontrado nenhum pré-aviso para estes quatro dias (Porto Secreto). Fontes consultadas hoje: a notícia da Metro do Porto sobre a greve; os artigos do Porto Secreto sobre o metro e sobre as greves desta semana; a agenda da Casa da Música e as páginas de «Boulez e Zappa» e «Vozes da Rádio – 35 anos»; a agenda de Serralves e a página de «Cylene»; a página de «Panda Bear & Sonic Boom» e uma versão espelho da de «L'amour du risque» do Teatro Municipal do Porto; os horários e o preçário do Planetário do Porto; na Agenda Porto, a página inicial, o ciclo «Programação de Natal do Porto» e as páginas dos eventos de Natal citados; e as páginas da Time Out Porto sobre o «Auto da Barca do Inferno» e o Mercado de Natal da Batalha. Não foi possível abrir: a página e a bilheteira do TNSJ (sessões e preços do «Auto da Barca do Inferno» vêm só da Time Out), as páginas da Agenda Porto sobre «Sirât» (Noite do Cinema Europeu, sexta, 4, no Campo Alegre, entrada livre segundo a listagem, sem horário confirmado), «Há Fado no Mercado» e «L'amour du risque», nem o site do Coliseu (o Circo de Natal só começou a 12 de dezembro no ano passado; nada encontrado para estes dias). Não foi encontrado concerto confirmado no Maus Hábitos (a listagem da Agenda Porto indica «Fogo Fogo» a 4, sem hora nem preço). Não há concertos na agenda da Casa da Música a 1 e a 3 de dezembro. O Planetário só abre ao público às 16:00 nos dias úteis. Não foi encontrada informação de esgotado em nenhum dos eventos. Onde se lê «Por confirmar» ou falta um dado, ele não estava na fonte.",
+ "agenda": [
+  {
+   "dia": "2026-12-01",
+   "eventos": [
+    {
+     "nome": "Planetário no feriado: «Somos os Guardiões» e «3clipse»",
+     "descricao": "No feriado, o Planetário do Porto tem duas sessões para o público geral, uma às 15:00 e outra às 16:00.",
+     "horario": "15:00 («Somos os Guardiões») e 16:00 («3clipse»)",
+     "tipo": "Família / Ciência",
+     "local": "Planetário do Porto – Centro Ciência Viva, Rua das Estrelas, s/n, 4150-762 Porto",
+     "preco": "6,60 € (adulto); 4,40 € (3–17 anos e maiores de 65); 15,40 € (família); grátis até aos 2 anos",
+     "url": "https://www.planetario.up.pt/pt/planear/horarios",
+     "ligacao": "Planetário do Porto",
+     "nota": "Sessões e títulos de 1 de dezembro reconfirmados hoje no calendário da página de horários; preços confirmados hoje no preçário. A página não descreve as sessões nem indica faixa etária ou duração. Bilheteira: 226 089 800. Evento repetido das edições anteriores."
+    },
+    {
+     "nome": "Coro Mille Voci – concerto de Natal",
+     "descricao": "O coro portuense, fundado em 1992 e ainda dirigido pelo maestro António Diogo, canta um repertório que vai da polifonia do século XVII à música contemporânea.",
+     "horario": "16:00",
+     "tipo": "Natal / Música (gratuito)",
+     "local": "Igreja Paroquial de Santo António das Antas, Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.agenda-porto.pt/evento/0112-coro-mille-voci/",
+     "ligacao": "Agenda Porto",
+     "nota": "Data, hora, local e entrada livre reconfirmados hoje na Agenda Porto (Programação de Natal do Porto, indicado para famílias). A página não dá a morada exata da igreja nem a duração. Evento repetido da edição de ontem."
+    },
+    {
+     "nome": "«Natal em Movimento» – parada de Natal",
+     "descricao": "Uma parada com música, cor e luz: percussionistas e sopros tocam temas de Natal ao vivo, com personagens mascaradas, andas e malabaristas, e centenas de luzes nos instrumentos, do Largo do Amor de Perdição até à Árvore de Natal.",
+     "horario": "17:00",
+     "tipo": "Natal / Família (gratuito)",
+     "local": "Partida do Largo do Amor de Perdição (Campo dos Mártires da Pátria), pelas ruas da Baixa até à Árvore de Natal",
+     "preco": "Entrada gratuita",
+     "url": "https://www.agenda-porto.pt/evento/0112-natal-em-movimento/",
+     "ligacao": "Agenda Porto",
+     "nota": "Data, hora, percurso e entrada livre confirmados hoje na página do evento na Agenda Porto (Programação de Natal do Porto). Duração não indicada. Ao ar livre: pode depender do tempo."
+    },
+    {
+     "nome": "Mário Daniel + Nook: «Christmas Wonder»",
+     "descricao": "O mágico Mário Daniel e o grupo Nook juntam ilusionismo e jazz para dar nova vida a canções clássicas de Natal, com humor e muita participação do público, para toda a família.",
+     "horario": "18:00",
+     "tipo": "Natal / Música e magia (gratuito)",
+     "local": "Avenida dos Aliados, Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.agenda-porto.pt/evento/112-mario-daniel-nook-christmas-wonder/",
+     "ligacao": "Agenda Porto",
+     "nota": "Data, hora, local e entrada livre reconfirmados hoje na página do evento na Agenda Porto, com interpretação em Língua Gestual Portuguesa e rampas de acesso. Duração não indicada. Ao ar livre: pode depender do tempo. Evento repetido das edições anteriores."
+    },
+    {
+     "nome": "François J. Bonnet & Stephen O'Malley: Cylene",
+     "descricao": "O duo do diretor do INA GRM e do guitarrista dos SUNN O))), nascido em 2018 de uma encomenda do festival Atonal, faz uma música ao mesmo tempo serena e inquieta, como a calma antes ou depois da tempestade.",
+     "horario": "18:30",
+     "tipo": "Música (Foco Stephen O'Malley)",
+     "local": "Auditório do Museu de Serralves, Rua D. João de Castro, 210, Porto",
+     "preco": "13 €; 9 € (Amigos de Serralves, estudantes, 12–18 anos e maiores de 65)",
+     "url": "https://www.serralves.pt/en/atividades-serralves/0112-francois-j-bonnet-andamp-stephen-oand39malley-cylene/",
+     "ligacao": "Serralves",
+     "nota": "Data, hora, sala e preços reconfirmados hoje na página do concerto e na agenda de Serralves (única atividade da agenda entre 1 e 4 de dezembro), com ligação para compra de bilhetes e sem indicação de esgotado. Duração não indicada. A morada vem das edições anteriores. Evento repetido das edições anteriores."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-02",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal da Praça da Batalha",
+     "descricao": "O mercado organizado desde 2018 pelo Mercado da Alegria volta à Batalha com bancas de artesanato, roupa, bijutaria, brinquedos, comida e bebida.",
+     "horario": "A partir das 10:00 (hora de fecho por confirmar)",
+     "tipo": "Natal / Mercado (gratuito)",
+     "local": "Praça da Batalha, Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Abertura às 10:00, funcionamento até 27 de dezembro e entrada gratuita confirmados hoje na página da Time Out Porto; a Agenda Porto lista também o «Mercado da Alegria (Batalha)» até 26 de dezembro, sem horário (as datas de fim diferem entre as duas fontes). Hora de fecho não indicada: por confirmar."
+    },
+    {
+     "nome": "Sessão de planetário à escolha do público",
+     "descricao": "Ao fim da tarde dos dias úteis, o Planetário do Porto abre a cúpula ao público geral numa sessão cujo filme é escolhido pelos primeiros visitantes a chegar.",
+     "horario": "16:00",
+     "tipo": "Família / Ciência",
+     "local": "Planetário do Porto – Centro Ciência Viva, Rua das Estrelas, s/n, 4150-762 Porto",
+     "preco": "6,60 € (adulto); 4,40 € (3–17 anos e maiores de 65); 15,40 € (família); grátis até aos 2 anos",
+     "url": "https://www.planetario.up.pt/pt/planear/horarios",
+     "ligacao": "Planetário do Porto",
+     "nota": "Sessão das 16:00 de quarta, 2 confirmada hoje no calendário da página de horários (das 10:00 às 16:00 há sessões para escolas); preços confirmados hoje no preçário (30% de desconto com cartão U. Porto ou Porto. card e 10% com bilhete de comboio da CP, não acumuláveis nem válidos no bilhete de família). Bilheteira: 226 089 800. Duração não indicada."
+    },
+    {
+     "nome": "Rock School Porto – concerto de Natal",
+     "descricao": "Espetáculo em duas partes: primeiro, bandas de alunos tocam pop e rock ao vivo; depois, um coro apresenta um momento dedicado ao Natal.",
+     "horario": "18:30",
+     "tipo": "Natal / Música (gratuito)",
+     "local": "Largo do Amor de Perdição (Campo dos Mártires da Pátria), Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.agenda-porto.pt/evento/0212-rock-school-porto/",
+     "ligacao": "Agenda Porto",
+     "nota": "Data, hora, local, entrada livre e duração (cerca de 60 minutos) reconfirmados hoje na página do evento na Agenda Porto, que refere também uma sala de regulação sensorial e um espaço de brincadeira para crianças, ambos gratuitos. À mesma hora e no mesmo largo está anunciado o Rancho Folclórico do Porto («Ranchos pela Cidade»). Ao ar livre: pode depender do tempo. Evento repetido da edição de ontem."
+    },
+    {
+     "nome": "«Auto da Barca do Inferno», de Gil Vicente, encenação de Marta Pazos",
+     "descricao": "Mortas, as personagens chegam a um cais onde um Anjo e um Diabo decidem quem segue para o Paraíso e quem vai para o Inferno; a peça de Gil Vicente volta ao palco numa versão colorida, entre teatro, dança e artes visuais, em coprodução com o Centro Dramático Galego.",
+     "horario": "19:00",
+     "tipo": "Teatro",
+     "local": "Teatro Nacional São João, Praça da Batalha, 4000-101 Porto",
+     "preco": "7 € a 16,80 € (segundo a Time Out Porto)",
+     "url": "https://www.tnsj.pt/pt/espetaculos/7266/auto-da-barca-do-inferno/",
+     "ligacao": "TNSJ",
+     "nota": "Sessão de quarta, 2 às 19:00 e preços confirmados hoje só na página da Time Out Porto, que lista sessões de 2 a 13 de dezembro. Não foi possível abrir hoje a página do TNSJ nem a bilheteira (a ligação é a das edições anteriores): classificação etária, duração e lotação por confirmar."
+    },
+    {
+     "nome": "«Boulez e Zappa» – Remix Ensemble Casa da Música",
+     "descricao": "O Remix Ensemble, dirigido por Susanne Blumenthal e com a soprano Christina Bock, junta «Le marteau sans maître», de Pierre Boulez, e «The Perfect Stranger», de Frank Zappa.",
+     "horario": "19:30",
+     "tipo": "Música",
+     "local": "Casa da Música (Sala Suggia), Av. da Boavista, 604-610, 4149-071 Porto",
+     "preco": "22 € a 26 €",
+     "url": "https://casadamusica.com/en/event/boulez-and-zappa/?selected_session=47278",
+     "ligacao": "Casa da Música",
+     "nota": "M/6. Data, hora, sala, intérpretes, programa e preços (26 € nas filas A–K, 24 € nas L–U, 22 € nas UU–YY; descontos para Amigos, jovens, estudantes universitários, professores e estudantes de música, maiores de 65 e cartão BPI) reconfirmados hoje na página do concerto e na agenda, sem indicação de esgotado. Duração não indicada. Evento repetido das edições anteriores."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-03",
+   "eventos": [
+    {
+     "nome": "Compagnie Bakélite: «L'amour du risque»",
+     "descricao": "Um bailado de robôs aspiradores: um homem espera um jantar romântico à luz das velas, mas o serviço automático, gerido por inteligência artificial, descamba e as máquinas parecem ganhar intenções humanas.",
+     "horario": "10:30 e 14:30",
+     "tipo": "Teatro / Família",
+     "local": "Teatro Rivoli, Praça D. João I, 4000-295 Porto (Pequeno Auditório)",
+     "preco": "2,50 €",
+     "url": "https://www.teatromunicipaldoporto.pt/en/programa/compagnie-bak-lite-l-amour-du-risque-amor-ao-risco/",
+     "ligacao": "Teatro Municipal do Porto",
+     "nota": "M/6, 30 minutos, sem texto, acessível a cadeiras de rodas. Sessões (3 às 10:30 e 14:30; 4 às 10:30; 5 às 16:00), sala e preço reconfirmados hoje numa versão espelho da página do Teatro Municipal do Porto (bilhetes na BOL), sem indicação de esgotado. As sessões em dia de semana de manhã podem ter muitas escolas: no sábado, 5, há sessão às 16:00. Evento repetido da edição de ontem."
+    },
+    {
+     "nome": "Sessão de planetário à escolha do público",
+     "descricao": "Ao fim da tarde dos dias úteis, o Planetário do Porto abre a cúpula ao público geral numa sessão cujo filme é escolhido pelos primeiros visitantes a chegar.",
+     "horario": "16:00",
+     "tipo": "Família / Ciência",
+     "local": "Planetário do Porto – Centro Ciência Viva, Rua das Estrelas, s/n, 4150-762 Porto",
+     "preco": "6,60 € (adulto); 4,40 € (3–17 anos e maiores de 65); 15,40 € (família); grátis até aos 2 anos",
+     "url": "https://www.planetario.up.pt/pt/planear/horarios",
+     "ligacao": "Planetário do Porto",
+     "nota": "Sessão das 16:00 de quinta, 3 confirmada hoje no calendário da página de horários (das 10:00 às 16:00 há sessões para escolas); preços confirmados hoje no preçário (30% de desconto com cartão U. Porto ou Porto. card e 10% com bilhete de comboio da CP, não acumuláveis nem válidos no bilhete de família). Bilheteira: 226 089 800. Duração não indicada."
+    },
+    {
+     "nome": "«Beat Raíz», pelo Balleteatro",
+     "descricao": "Dança urbana contemporânea a partir das raízes culturais portuguesas, a ligar tradição e presente, o coletivo e o individual.",
+     "horario": "18:30",
+     "tipo": "Natal / Dança (gratuito)",
+     "local": "Largo do Amor de Perdição (Campo dos Mártires da Pátria), Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.agenda-porto.pt/evento/0312-beat-raiz/",
+     "ligacao": "Agenda Porto",
+     "nota": "Data, hora, local e acesso livre reconfirmados hoje na página do evento e no ciclo «Programação de Natal do Porto» da Agenda Porto, com sala de regulação sensorial e espaço de brincadeira para crianças (a listagem geral da página inicial aponta outro local, o Batalha Centro de Cinema; seguiu-se a página do evento). Repete na sexta, 4, à mesma hora e no mesmo largo. Duração não indicada. Ao ar livre: pode depender do tempo. Evento repetido da edição de ontem."
+    },
+    {
+     "nome": "«Auto da Barca do Inferno», de Gil Vicente, encenação de Marta Pazos",
+     "descricao": "Mortas, as personagens chegam a um cais onde um Anjo e um Diabo decidem quem segue para o Paraíso e quem vai para o Inferno; a peça de Gil Vicente volta ao palco numa versão colorida, entre teatro, dança e artes visuais, em coprodução com o Centro Dramático Galego.",
+     "horario": "19:00",
+     "tipo": "Teatro",
+     "local": "Teatro Nacional São João, Praça da Batalha, 4000-101 Porto",
+     "preco": "7 € a 16,80 € (segundo a Time Out Porto)",
+     "url": "https://www.tnsj.pt/pt/espetaculos/7266/auto-da-barca-do-inferno/",
+     "ligacao": "TNSJ",
+     "nota": "Sessão de quinta, 3 às 19:00 e preços confirmados hoje só na página da Time Out Porto, que lista sessões de 2 a 13 de dezembro. Não foi possível abrir hoje a página do TNSJ nem a bilheteira (a ligação é a das edições anteriores): classificação etária, duração e lotação por confirmar."
+    },
+    {
+     "nome": "Panda Bear & Sonic Boom: «A ? of WHEN»",
+     "descricao": "O duo apresenta o segundo álbum a meias: dez canções com loops de harpa, steel drums, pedal steel e ecos de mariachi, sobre o cansaço digital, a confusão política e a ansiedade ecológica, mas com espírito otimista.",
+     "horario": "21:30",
+     "tipo": "Música",
+     "local": "Teatro Rivoli, Praça D. João I, 4000-295 Porto (Grande Auditório)",
+     "preco": "12 €",
+     "url": "https://teatromunicipaldoporto.pt/en/programa/panda-bear-sonic-boom-a-of-when/",
+     "ligacao": "Teatro Municipal do Porto",
+     "nota": "M/6, 1 hora. Data, hora, sala e preço reconfirmados hoje na página do Teatro Municipal do Porto (bilhetes na BOL), sem indicação de esgotado. Evento repetido da edição de ontem."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-04",
+   "eventos": [
+    {
+     "nome": "Sessão de planetário à escolha do público",
+     "descricao": "Ao fim da tarde dos dias úteis, o Planetário do Porto abre a cúpula ao público geral numa sessão cujo filme é escolhido pelos primeiros visitantes a chegar.",
+     "horario": "16:00",
+     "tipo": "Família / Ciência",
+     "local": "Planetário do Porto – Centro Ciência Viva, Rua das Estrelas, s/n, 4150-762 Porto",
+     "preco": "6,60 € (adulto); 4,40 € (3–17 anos e maiores de 65); 15,40 € (família); grátis até aos 2 anos",
+     "url": "https://www.planetario.up.pt/pt/planear/horarios",
+     "ligacao": "Planetário do Porto",
+     "nota": "Sessão das 16:00 de sexta, 4 confirmada hoje no calendário da página de horários (das 10:00 às 16:00 há sessões para escolas); preços confirmados hoje no preçário (30% de desconto com cartão U. Porto ou Porto. card e 10% com bilhete de comboio da CP, não acumuláveis nem válidos no bilhete de família). Bilheteira: 226 089 800. Duração não indicada."
+    },
+    {
+     "nome": "ProVocal Ensemble – «Coros pela cidade» no Mercado de Natal",
+     "descricao": "Concerto de Natal que mistura música sacra, obras de compositores contemporâneos e clássicos da época, no meio das bancas do IX Mercado de Natal da Batalha.",
+     "horario": "18:00",
+     "tipo": "Natal / Música (gratuito)",
+     "local": "Praça da Batalha, Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.agenda-porto.pt/evento/0412-coros-pela-cidade/",
+     "ligacao": "Agenda Porto",
+     "nota": "Data, hora, local e entrada livre confirmados hoje na página do evento na Agenda Porto (Programação de Natal do Porto, indicado para famílias). Duração não indicada. Ao ar livre: pode depender do tempo."
+    },
+    {
+     "nome": "«Auto da Barca do Inferno», de Gil Vicente, encenação de Marta Pazos",
+     "descricao": "Mortas, as personagens chegam a um cais onde um Anjo e um Diabo decidem quem segue para o Paraíso e quem vai para o Inferno; a peça de Gil Vicente volta ao palco numa versão colorida, entre teatro, dança e artes visuais, em coprodução com o Centro Dramático Galego.",
+     "horario": "21:00",
+     "tipo": "Teatro",
+     "local": "Teatro Nacional São João, Praça da Batalha, 4000-101 Porto",
+     "preco": "7 € a 16,80 € (segundo a Time Out Porto)",
+     "url": "https://www.tnsj.pt/pt/espetaculos/7266/auto-da-barca-do-inferno/",
+     "ligacao": "TNSJ",
+     "nota": "Sessão de sexta, 4 às 21:00 e preços confirmados hoje só na página da Time Out Porto, que lista sessões de 2 a 13 de dezembro. Não foi possível abrir hoje a página do TNSJ nem a bilheteira (a ligação é a das edições anteriores): classificação etária, duração e lotação por confirmar."
+    },
+    {
+     "nome": "Vozes da Rádio – 35 anos",
+     "descricao": "O grupo vocal portuense festeja 35 anos com um novo disco de originais, «As Vozes da Rádio», num concerto que reflete as muitas colaborações e a mistura de estilos do grupo.",
+     "horario": "21:30",
+     "tipo": "Música",
+     "local": "Casa da Música (Sala Suggia), Av. da Boavista, 604-610, 4149-071 Porto",
+     "preco": "12 € a 15 €",
+     "url": "https://casadamusica.com/en/event/vozes-da-radio-35-years/?selected_session=56326",
+     "ligacao": "Casa da Música",
+     "nota": "M/6. Data, hora, sala e preços (12 € a 15 €, 25% de desconto com cartão Amigo) confirmados hoje na página do concerto e na agenda da Casa da Música, sem indicação de esgotado. A página não detalha os preços por zona nem a duração."
+    }
+   ]
+  }
+ ],
+ "em_2_minutos": [
+  {
+   "texto": "Pedro Sánchez demitiu-se de secretário-geral do PSOE um dia depois de perder as eleições; fica como primeiro-ministro em funções até haver novo Governo.",
+   "noticia": 9
+  },
+  {
+   "texto": "Kim Jong-un chegou a Pequim de comboio, na primeira visita de Estado de um líder norte-coreano à China desde 1982.",
+   "noticia": 10
+  },
+  {
+   "texto": "A Anthropic anunciou que adia pelo menos seis semanas o treino do próximo grande modelo de IA e pediu ao Congresso dos EUA leis para controlar o ritmo da corrida.",
+   "noticia": 4
+  },
+  {
+   "texto": "O SIS avisa que uma ferramenta de IA que procura e explora falhas quase sozinha, o ARTEX, já foi usada contra alvos em Portugal.",
+   "noticia": 1
+  },
+  {
+   "texto": "A inflação abrandou para 3,4% em novembro, segundo a estimativa rápida do INE, com combustíveis e hotéis mais baratos.",
+   "noticia": 14
+  },
+  {
+   "texto": "Dia Mundial da Luta contra a Sida: as novas infeções pelo VIH estão no valor mais baixo de sempre, mas o dinheiro internacional caiu 18%.",
+   "noticia": 12
+  }
+ ],
+ "acompanhar": [
+  {
+   "quando": "Quarta, 2 dez.",
+   "texto": "Acaba o prazo para as ferramentas de IA já à venda na UE marcarem o que produzem. Em Portugal, greve de 24 horas na função pública e, às 10h, reunião de Seguro com Montenegro no Montijo.",
+   "noticia": 6
+  },
+  {
+   "quando": "Quinta, 3 dez.",
+   "texto": "Jensen Huang, da Nvidia, ouvido em público no Senado dos EUA; o Governo leva a Conselho de Ministros um diploma sobre as lamas das ETAR. Regresso de Kim Jong-un a Pyongyang esperado, segundo Seul.",
+   "noticia": 7
+  },
+  {
+   "quando": "Sexta, 4, a segunda, 7 dez.",
+   "texto": "Espanha conta o voto dos emigrantes, com proclamação dos resultados prevista para 8 de dezembro; o PSOE escolhe uma direção provisória no fim de semana.",
+   "noticia": 9
+  },
+  {
+   "quando": "Segunda, 14 dez.",
+   "texto": "O INE publica os números definitivos da inflação de novembro.",
+   "noticia": 14
+  }
+ ],
+ "linkedin_abertura": "Um dia depois de perder as eleições, Pedro Sánchez deixa a liderança dos socialistas espanhóis. Fica como primeiro-ministro em funções até haver novo Governo."
+}
