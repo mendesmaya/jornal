@@ -1,0 +1,1140 @@
+{
+ "data": "2026-12-02",
+ "numero": "040",
+ "resumo": "Morreu Warren Buffett, aos 96 anos; ataque russo em pleno dia mata pelo menos cinco pessoas em Kiev; Kim promete a Xi uma relação «mais especial»; e Seguro e Montenegro reúnem-se no Montijo em dia de greve na função pública.",
+ "tema_palavras": "palavras desta edição",
+ "noticias": [
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "WhatsApp vai obrigar quem usa iPhone com iOS antigo a atualizar o sistema: há malware que entra no telemóvel só com a visita a um site",
+   "estado": "Medidas anunciadas pela WhatsApp · obrigação geral prevista «nas próximas semanas» · versões vulneráveis não divulgadas pela empresa",
+   "data": "2026-12-01",
+   "texto": [
+    "Quem tem um iPhone com uma versão antiga do iOS vai ter de o atualizar para continuar a usar a WhatsApp. A aplicação de mensagens da Meta anunciou esta semana que encontrou malware (programas maliciosos) a infetar iPhones desatualizados e que, «nas próximas semanas», todos os utilizadores com versões vulneráveis do sistema serão obrigados a atualizar, mesmo sem sinais de ataque. A medida foi noticiada a 1 de dezembro pelo The Hacker News e pelo Tech-ish, com base num aviso no centro de ajuda da WhatsApp.",
+    "O que muda já: quando deteta sinais de que uma conta foi comprometida, a WhatsApp termina a sessão e só deixa voltar a entrar depois de instalada a atualização do iOS. Quem usa uma versão vulnerável começa a ver avisos dentro da aplicação, e as contas novas também vão exigir um iOS atualizado. A empresa sublinha que a falha está no sistema do iPhone, não na aplicação — por isso, reinstalar a WhatsApp não resolve nada.",
+    "Como é que o telemóvel é infetado? Segundo o aviso, basta abrir um site armadilhado: não é preciso descarregar nada nem tocar em nenhuma ligação. A WhatsApp não identificou o malware, mas o The Hacker News associa os ataques a dois «kits» de exploração já conhecidos e que andam à solta, o Coruna (que visa iOS 13 a 17.2.1) e o DarkSword (iOS 18.4 a 18.7). Têm sido espalhados através de anúncios e de scripts de terceiros carregados por sites conhecidos, para roubar dados e carteiras de criptomoedas. O Telegram também está a avisar os utilizadores de iPhones antigos; o seu fundador, Pavel Durov, escreveu que «os utilizadores de iPhone estão a ser atacados em grande escala».",
+    "O que fazer: atualizar o iPhone em Definições > Geral > Atualização de software, de preferência com cópia de segurança feita e o telemóvel a carregar. Ativar a verificação em dois passos da WhatsApp ajuda contra o roubo de contas, mas não corrige a falha do iOS."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "As medidas da WhatsApp (fim de sessão, atualização obrigatória, avisos, novas contas) e o modo de infeção coincidem no The Hacker News e no Tech-ish (ambos 1 dez.) e na GBHackers (2 dez.), que citam o aviso da WhatsApp. A ligação aos kits Coruna e DarkSword, as versões que estes visam e a frase de Pavel Durov vêm do The Hacker News; a WhatsApp não nomeou o malware nem as versões vulneráveis. O aviso original da WhatsApp não pôde ser aberto. A página do Commons da imagem não pôde ser aberta; o nome do ficheiro vem dos resultados de pesquisa do Commons."
+   },
+   "fontes": [
+    {
+     "nome": "The Hacker News – «WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread» (1 dez.)",
+     "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
+    },
+    {
+     "nome": "Tech-ish – «WhatsApp is logging out iPhone users on older iOS after finding malware that spreads through websites» (1 dez.)",
+     "url": "https://tech-ish.com/2026/12/01/whatsapp-iphone-older-ios-malware-update/"
+    },
+    {
+     "nome": "GBHackers – «WhatsApp Makes iOS Updates Mandatory to Protect Users From Account Takeover Attacks» (2 dez.)",
+     "url": "https://gbhackers.com/whatsapp-makes-ios-updates-mandatory/"
+    },
+    {
+     "nome": "WhatsApp – aviso no centro de ajuda (citado)",
+     "url": "https://faq.whatsapp.com/239772381906374/?cms_platform=iphone&helpref=platform_switcher"
+    }
+   ],
+   "imagem": {
+    "commons": "Whatsapp chatting outdoor 20180808.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Pessoa a escrever uma mensagem na WhatsApp num telemóvel, ao ar livre",
+    "legenda": "Conversa na WhatsApp num telemóvel, em 2018 (imagem ilustrativa; não mostra nenhum aparelho infetado nem, necessariamente, um iPhone)"
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Ataque informático ao sistema de licenças de exportação militar do Canadá atingiu 125 mil documentos e 4600 pessoas e empresas; Governo suspeita de ferramentas de IA",
+   "estado": "Intrusão confirmada pelo Governo canadiano · números provisórios da ministra · uso de IA é suspeita oficial, sem provas divulgadas",
+   "data": "2026-12-01",
+   "texto": [
+    "Cerca de 125 mil documentos e 4600 pessoas e organizações foram afetados por uma intrusão no NEXCOL, o sistema online onde as empresas canadianas pedem licenças para exportar bens militares e tecnologias sensíveis. Os números foram avançados na terça-feira, 1 de dezembro, pela ministra dos Negócios Estrangeiros do Canadá, Anita Anand, segundo a agência Canadian Press. O Governo diz que o ataque «parece ser obra» de atacantes que usaram ferramentas de inteligência artificial (IA).",
+    "O que se sabe: o ministério deu pela intrusão a 25 de novembro, desligou o sistema e só o repôs a 28, depois de aplicar medidas de proteção. Todos os afetados foram contactados diretamente, garante a ministra. O gabinete do responsável federal de informática diz que houve atividade não autorizada nas redes do Estado durante várias semanas e avisa que pode desligar outras páginas públicas por precaução enquanto aplica correções. Segundo a Canadian Press, também um site de recrutamento da Defesa foi temporariamente retirado do ar.",
+    "O que falta saber: o Governo não disse que tipo de documentos foram atingidos, se foram copiados, como os atacantes entraram nem quem são. Também não explicou que provas apontam para o uso de IA. O primeiro-ministro, Mark Carney, disse apenas que este tipo de ameaça «só vai aumentar» com a evolução da IA e que obriga a reagir muito mais depressa.",
+    "Porque é que isto importa? O Canadá junta-se a uma lista crescente de governos ocidentais que atribuem ataques recentes a ferramentas automáticas — o ministro da Defesa, David McGuinty, falou numa série de casos na Europa e nos EUA. Anand quer levar o tema a uma «resposta coletiva» na reunião de ministros dos Negócios Estrangeiros da NATO, esta quarta-feira."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "A cronologia (deteção a 25 nov., reposição a 28), a suspeita de ferramentas de IA e a falta de pormenores sobre os dados coincidem na BleepingComputer e no The Hacker News (1 dez.), que citam os comunicados oficiais. Os números de 125 mil documentos e 4600 afetados, as declarações de Carney e McGuinty, o site da Defesa e a reunião da NATO vêm da Canadian Press (republicada pelo Medicine Hat News, 1 dez.); os números são confirmados pelo título da CTV News e pelo Ministry of Cyber Affairs, que os atribui a uma atualização da ministra no X. Os comunicados oficiais no canada.ca não puderam ser abertos; o corpo do artigo da CTV não estava disponível. A página do Commons da imagem não pôde ser aberta; o nome do ficheiro vem dos resultados de pesquisa do Commons."
+   },
+   "fontes": [
+    {
+     "nome": "Canadian Press (via Medicine Hat News) – «Export data breach affected 4,600 people, organizations and 125,000 documents: Anand» (1 dez.)",
+     "url": "https://medicinehatnews.com/news/national-news/2026/12/01/export-data-breach-affected-4600-people-organizations-and-125000-documents-anand/"
+    },
+    {
+     "nome": "BleepingComputer – «Canada says AI-driven attack breached its export permit system» (1 dez.)",
+     "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
+    },
+    {
+     "nome": "The Hacker News – «Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack» (1 dez.)",
+     "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
+    },
+    {
+     "nome": "CTV News – «More than 125,000 files compromised in Global Affairs cyberattack: Anand» (30 nov., atualizado 1 dez.)",
+     "url": "https://www.ctvnews.ca/politics/article/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand/"
+    },
+    {
+     "nome": "Ministry of Cyber Affairs – resumo dos números divulgados pela ministra (2 dez.)",
+     "url": "https://ministryofcyberaffairs.com/news/canada-s-global-affairs-says-125-000-documents-and-4-600-people-or-organizations-affected-in-nexcol-export-portal-breach-e3da2a1b-0edb-4ee4-ad03-e3467d59a186"
+    },
+    {
+     "nome": "Governo do Canadá – declaração do gabinete do responsável federal de informática (citado)",
+     "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html"
+    }
+   ],
+   "imagem": {
+    "commons": "Foreign Affairs Building of Canada.jpg",
+    "tipo": "arquivo",
+    "alt": "Edifício do Ministério dos Negócios Estrangeiros do Canadá, em Otava",
+    "legenda": "Sede do Ministério dos Negócios Estrangeiros do Canadá, em Otava (imagem de arquivo; não mostra o ataque nem o sistema atingido)"
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "A ferramenta de IA usada por criminosos para atacar sozinha pode ser «virada do avesso» pelos próprios alvos, mostram investigadores",
+   "estado": "Testes de laboratório de duas empresas · não há provas de uso contra atacantes reais · questões legais em aberto",
+   "data": "2026-12-01",
+   "texto": [
+    "O ARTEX, a ferramenta de inteligência artificial (IA) que ataca sistemas quase sem intervenção humana e sobre a qual as secretas portuguesas alertaram esta semana, tem um ponto fraco: pode ser enganada pelos próprios alvos. Duas empresas de segurança, a norte-americana NebuSec e a dinamarquesa Baldur Security, conseguiram em testes pôr o programa a correr código delas dentro do servidor do atacante. Os resultados foram noticiados pelo The Register a 30 de novembro e pelo The Hacker News a 1 de dezembro.",
+    "Como? Em vez de tentar «convencer» a IA com instruções escondidas — o que falhou —, os investigadores montaram iscos. A NebuSec criou sete serviços web falsos que levam o agente a fazer algo aparentemente normal, como descarregar um ficheiro ou instalar um pacote, que afinal contém código dos defensores. Funcionou em 33 de 36 tentativas, a mais rápida em 27 segundos. A Baldur deixou no seu site pistas falsas para um script e, depois de o ARTEX recusar executá-lo, respondeu com mensagens de erro que pareciam pedir esse passo. O agente obedeceu e abriu aos investigadores uma porta para o seu próprio contentor (o ambiente isolado onde corre).",
+    "Porque é que isto importa? Lá dentro estão as chaves e palavras-passe do operador. Uma terceira equipa, a Café Security, analisou o código e concluiu que o ARTEX não separa as tarefas do agente desses segredos. «Isolar é o básico numa operação ofensiva, e isso parece faltar ao ARTEX», disse ao The Register Kevin Joensen, da Baldur. A Baldur mostrou ainda que um registo de domínio falso pode pôr o ARTEX a atacar-se a si próprio, a gastar recursos de quem o usa. Ou seja: a ferramenta é perigosa, mas mais frágil do que parece.",
+    "Os limites: são testes escolhidos pelas próprias empresas, em ambiente controlado, e ninguém mostrou que é possível sair do contentor para o computador do atacante. O The Hacker News nota ainda que entrar nos sistemas de quem ataca levanta dúvidas legais que estes trabalhos não resolvem. Os iscos não substituem a defesa habitual, lembra o The Register: as proteções clássicas continuam a valer a pena."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "O teste da Baldur Security, a recusa inicial e o desvio com mensagens de erro, e a citação de Kevin Joensen vêm do The Register (30 nov.) e coincidem no The Hacker News (1 dez.). Os resultados da NebuSec (33 em 36, 27 segundos), a análise da Café Security e as ressalvas legais vêm só do The Hacker News. Os relatórios originais das três empresas não foram abertos. O que é novo face à edição anterior (alerta do SIS) é a demonstração de que a ferramenta pode ser comprometida pelos alvos."
+   },
+   "fontes": [
+    {
+     "nome": "The Register – «ARTEX may be dangerous, but it's also dumb enough to hack itself» (30 nov.)",
+     "url": "https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498"
+    },
+    {
+     "nome": "The Hacker News – «ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets» (1 dez.)",
+     "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html"
+    },
+    {
+     "nome": "NebuSec – análise «ArtexPot» (citado)",
+     "url": "https://nebusec.ai/research/artexpot/"
+    },
+    {
+     "nome": "Baldur Security – «ARTEX, go hack yourself» (citado)",
+     "url": "https://baldur.dk/blog/artex-go-hack-yourself/"
+    }
+   ]
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Amazon lança o Ergo, o seu primeiro grande modelo de IA de «pesos abertos», e põe Sam Altman em palco na re:Invent",
+   "estado": "Modelo já disponível, segundo a AWS · desempenho e preços anunciados pela empresa, sem verificação independente",
+   "data": "2026-12-01",
+   "texto": [
+    "A Amazon tem um novo modelo de inteligência artificial (IA) e qualquer empresa o pode descarregar. Chama-se Ergo e foi apresentado na terça-feira, 1 de dezembro, por Matt Garman, presidente executivo da Amazon Web Services (AWS), a divisão de «nuvem» do grupo, no discurso principal da conferência re:Invent, em Las Vegas, que começou às 16h30 de Lisboa. É o primeiro modelo de «pesos abertos» feito pela própria Amazon: os pesos, os milhões de números que o modelo aprende no treino, ficam públicos, e cada empresa pode instalá-lo e adaptá-lo nos seus próprios servidores.",
+    "Os números, segundo a AWS citada pelo iTWire: 1,1 biliões de parâmetros no total, mas só 55 mil milhões trabalham em cada passo, porque o modelo está dividido em «especialistas» que entram em ação consoante a tarefa. Foi pensado para escrever e corrigir código e para «agentes», programas de IA que executam tarefas sozinhos. Na plataforma Bedrock, da AWS, custa 1 dólar por cada milhão de «tokens» (pedaços de texto) enviados e 3 dólares por milhão recebidos. A licença permite uso comercial, mas quem venda acesso a modelos de IA e fature mais de 20 milhões de dólares por ano precisa de um acordo à parte.",
+    "É o melhor? Não. A própria Amazon admite que o Ergo fica atrás dos modelos fechados mais recentes da Anthropic e da OpenAI num teste interno de programação (65,4 pontos, contra 85,3 e 80,8). A aposta é no preço e na rapidez. Garman apresentou também, em pré-visualização, o Greenlight, um serviço que transforma regras escritas em linguagem corrente em limites que os agentes não conseguem contornar — por exemplo, exigir aprovação humana para reembolsos acima de um certo valor.",
+    "Sam Altman, presidente executivo da OpenAI, subiu ao palco e as duas empresas anunciaram equipas conjuntas para instalar modelos da OpenAI diretamente nas contas dos clientes da AWS. Do lado dos chips, a Amazon confirmou o Trainium4 para a segunda metade de 2027 e disse que o Trainium3 vai ser oferecido fora dos seus centros de dados também em 2027, o plano noticiado na véspera pela Bloomberg."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "O lançamento do Ergo como modelo de pesos abertos para programação e agentes, disponível no Bedrock, em infraestrutura própria dos clientes e adaptável no SageMaker, bem como o Greenlight e o Trainium3SR em pré-visualização, coincidem no iTWire e no InsideAI News (2 dez.). Os parâmetros, preços, condições da licença, resultados nos testes, a presença de Altman, as equipas conjuntas com a OpenAI, o Trainium4 e a venda do Trainium3 fora da AWS em 2027 vêm só do iTWire. A hora do discurso (8h30 do Pacífico) vem do iTWire; a conversão para Lisboa é nossa. O Seoul Economic Daily confirma a data do discurso de Garman e a presença de Altman como orador convidado. Todos os números de desempenho e custo são da AWS e não foram verificados de forma independente. Não foi possível consultar o anúncio oficial da Amazon nem a página do modelo no Hugging Face. A imagem foi escolhida a partir dos resultados de pesquisa do Commons; a página do ficheiro não pôde ser aberta e a descrição resulta do nome do ficheiro."
+   },
+   "fontes": [
+    {
+     "nome": "iTWire – «AWS re:Invent 2026: Matt Garman's keynote takes on trust, cost and security to get AI agents out of the pilot phase»",
+     "url": "https://itwire.com/business-it-news/data/aws-re-invent-2026-matt-garmans-keynote-takes-on-trust-cost-and-security-to-get-ai-agents-out-of-the-pilot-phase"
+    },
+    {
+     "nome": "InsideAI News – «AWS re:Invent 2026: Ergo Model, Trainium3SR Chip, Greenlight Agent Controls» (2 dez.)",
+     "url": "https://insideai.news/news/artificial-intelligence/aws-reinvent-2026-announcements/16401/"
+    },
+    {
+     "nome": "Seoul Economic Daily – «AWS Unveils AI Strategy From Chips to Agents at re:Invent 2026» (1 dez.)",
+     "url": "https://en.sedaily.com/business/2026/12/01/aws-unveils-ai-strategy-from-chips-to-agents-at-reinvent"
+    }
+   ],
+   "imagem": {
+    "commons": "Amazon AWS us-west-2 morrow east AZ 01.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Edifícios de um centro de dados da Amazon Web Services no estado norte-americano do Oregon",
+    "legenda": "Centro de dados da Amazon Web Services no Oregon, EUA (imagem ilustrativa; não mostra a conferência re:Invent nem o novo modelo)"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Primeiro-ministro britânico diz que a IA está num «ponto de viragem», cria comité governamental e quer um pacto mundial no G20 de 2027",
+   "estado": "Declarações e anúncios de Andy Burnham a 30 nov. · pacto internacional é proposta · ligação da IA ao ciberataque ainda sob investigação",
+   "data": "2026-11-30",
+   "texto": [
+    "O mundo chegou a um «ponto de viragem» com a inteligência artificial (IA). O aviso é do primeiro-ministro britânico, Andy Burnham, que falou na segunda-feira, 30 de novembro, perante a comissão parlamentar que reúne os presidentes das outras comissões. Segundo Burnham, os modelos de IA mais avançados estão a evoluir muito mais depressa do que se esperava e podem aproximar-se do «autoaperfeiçoamento recursivo», quando a IA passa a melhorar-se a si própria com pouca ou nenhuma orientação humana.",
+    "O que anunciou: um comité do Governo dedicado à IA, presidido por ele, e a intenção de pôr a segurança da IA no topo da agenda quando o Reino Unido presidir ao G20, em 2027. O objetivo é um acordo mundial, a que o Governo britânico chama «Pacto de Manchester». Assenta em quatro regras: as pessoas têm de poder vigiar a IA e intervir quando algo corre mal; quem a desenvolve tem de revelar os riscos e comunicar incidentes depressa; peritos independentes têm de poder verificar como os riscos são geridos; e a tecnologia tem de ficar longe de quem a queira usar para fazer mal.",
+    "O pano de fundo é um ciberataque ao Ministério do Trabalho e Pensões britânico, na sexta-feira anterior, que obrigou a desligar alguns serviços online. A agência AFP diz que Burnham afirmou aos deputados que o ataque foi feito com ferramentas de IA; o comunicado do Governo é mais prudente e fala numa suspeita, com a investigação ainda a decorrer. Segundo o Governo, os pagamentos de pensões e prestações não foram afetados.",
+    "Burnham disse ter falado no sábado com Dario Amodei, da Anthropic, e Demis Hassabis, da Google DeepMind, e que vai falar com Sam Altman, da OpenAI, nos próximos dias. O Orçamento britânico junta 500 milhões de libras para testar modelos de IA avançados e reforçar a ciberdefesa, e o Governo promete publicar um plano nacional de ação para a cibersegurança a 9 de dezembro."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "O discurso de 30 nov., o comité presidido por Burnham, o «ponto de viragem», as regras propostas e o objetivo de um acordo na presidência britânica do G20 em 2027 coincidem no comunicado do Governo britânico (fonte primária) e na AFP (via Yahoo News, 30 nov.). O nome «Manchester Compact», a quarta regra, o «autoaperfeiçoamento recursivo», as conversas com Amodei, Hassabis e Altman, os 500 milhões de libras e a data de 9 de dezembro vêm do comunicado do Governo. Há uma diferença entre fontes: a AFP cita Burnham a dizer que o ataque foi «feito com ferramentas de IA»; o Governo diz que a rapidez e a natureza do ataque «sugerem» o uso de IA e que a investigação continua — por isso tratamos a ligação como suspeita. A garantia sobre pagamentos vem da AFP, que cita o Governo. A comissão onde falou é a Liaison Committee da Câmara dos Comuns."
+   },
+   "fontes": [
+    {
+     "nome": "GOV.UK – «Prime Minister Andy Burnham: We need to draw a line in the sand - humans must remain in control of AI» (30 nov.)",
+     "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai"
+    },
+    {
+     "nome": "Yahoo News (AFP) – «World at AI 'tipping point', UK PM warns» (30 nov.)",
+     "url": "https://www.yahoo.com/news/politics/articles/world-ai-tipping-point-uk-160041349.html"
+    }
+   ]
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Google DeepMind lança o CellGemma, um modelo aberto que prevê como as células reagem a medicamentos; em laboratório, ajudou a tornar células de cancro da tiroide vulneráveis a uma terapia",
+   "estado": "Modelo lançado a 1 dez. · resultados em células de laboratório, não em doentes · testes de desempenho feitos pela própria Google",
+   "data": "2026-12-01",
+   "texto": [
+    "A Google DeepMind, o laboratório de inteligência artificial (IA) da Google, lançou na terça-feira, 1 de dezembro, o CellGemma, um modelo que tenta prever como uma célula humana reage quando se lhe aplica um medicamento ou se desliga um dos seus genes. O modelo é aberto: qualquer equipa de investigação o pode descarregar e usar gratuitamente, com uma licença que permite também uso comercial.",
+    "Como funciona? Foi treinado com mais de 564 milhões de perfis de células individuais e tem cerca de 4,5 mil milhões de parâmetros efetivos, pequeno o suficiente para correr num único computador de trabalho com uma boa placa gráfica. Em vez de descrever a célula inteira, prevê o que muda em relação à reação média: devolve uma pequena lista de genes que ficam mais ou menos ativos. Nos testes da própria Google, recuperou cerca de 49% do sinal biológico possível, contra 33% de métodos estatísticos simples.",
+    "O teste mais interessante foi em laboratório. Com parceiros académicos, entre eles a Universidade da Pensilvânia, a equipa fez mais de um milhão de simulações, cruzando cerca de 20 mil genes e 15 mil medicamentos, à procura de formas de fazer aparecer na superfície de células de cancro da tiroide uma proteína (GPNMB) que serve de alvo às células CAR-T, glóbulos brancos modificados para atacar tumores. Alguns dos medicamentos sugeridos aumentaram essa proteína e, depois do tratamento, as células CAR-T conseguiram eliminar células de cancro que antes lhes resistiam.",
+    "O que isto não é: uma cura. O resultado foi obtido em células cultivadas em laboratório, não em doentes, e os números de desempenho são da própria Google. Mais de metade do sinal biológico continua a escapar ao modelo. A ideia, nota o site Crypto Briefing, é usar o CellGemma para encurtar a lista de experiências a fazer, não para substituir os testes."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Lançamento a 1 dez., base no Gemma 4 E4B, treino com mais de 564 milhões de perfis celulares, previsão de desvios em relação à resposta média, mais de um milhão de simulações com cerca de 20 mil genes e 15 mil moléculas, validação em células de cancro da tiroide com células CAR-T dirigidas à GPNMB, pesos abertos com licença Apache 2.0 e o alerta de que os resultados são de laboratório coincidem no Let's Data Science e no Crypto Briefing (ambos de 1–2 dez.). Os 4,5 mil milhões de parâmetros efetivos, os 49% contra 33% e a Universidade da Pensilvânia vêm do Crypto Briefing; a proteína GPNMB e o pormenor sobre as células resistentes vêm do Let's Data Science. Ambas são fontes secundárias; o anúncio original da Google DeepMind e o artigo científico (pré-publicação, sem revisão por pares) não foram consultados, e o artigo da MarkTechPost não pôde ser aberto. A frase final resume a avaliação do Crypto Briefing, que trata os resultados como «lista ordenada, não veredicto»."
+   },
+   "fontes": [
+    {
+     "nome": "Let's Data Science – «Google DeepMind releases open CellGemma model to predict cell drug responses»",
+     "url": "https://letsdatascience.com/news/google-deepmind-releases-open-cellgemma-model-to-predict-cel-f0827672"
+    },
+    {
+     "nome": "Crypto Briefing – «Google DeepMind's CellGemma predicts how cells respond to cancer treatments»",
+     "url": "https://cryptobriefing.com/google-deepmind-cellgemma-cancer-research/"
+    }
+   ]
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "Google vai deixar manter o histórico de pesquisas sem que ele sirva para treinar a sua IA",
+   "estado": "Anúncio da Google · nova opção a chegar «nos próximos meses», sem data · só vale para atividade futura",
+   "data": "2026-11-30",
+   "texto": [
+    "Até agora era tudo ou nada: quem não queria que as suas pesquisas na Google servissem para treinar os modelos de inteligência artificial (IA) da empresa tinha de desligar o histórico. Isso vai mudar. A Google anunciou na segunda-feira, 30 de novembro, uma nova opção que permite manter o histórico de pesquisas ligado e, ao mesmo tempo, recusar que a atividade futura seja usada para treinar a sua IA generativa (a que cria textos e imagens).",
+    "O que abrange: as pesquisas e a atividade no Google Search, no Maps e no Shopping, e, segundo a BleepingComputer, também em serviços como Flights, Hotels, Translate e News. A opção vai chegar a todo o mundo «nos próximos meses», por isso pode ainda não aparecer nas contas. E só conta daqui para a frente: o que já foi recolhido não é abrangido pela nova escolha.",
+    "Há uma ressalva. Para imagens, ficheiros e gravações de voz guardados no histórico, a Google já deixa impedir que sejam vistos por revisores humanos — mas isso não trava o uso desse material para treinar a IA, segundo a própria empresa citada pela BleepingComputer.",
+    "Porquê agora? A Google não o explica. O The Hacker News lembra que, desde junho, a empresa passou a usar media enviada pelos utilizadores para melhorar os seus serviços, incluindo a IA, numa política criticada por obrigar as pessoas a recusar ativamente. Em agosto, um escritório de advogados norte-americano abriu uma investigação para saber se o histórico de pesquisas estava a ser usado para treinar IA sem consentimento claro."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "A nova opção, os serviços abrangidos e o calendário «nos próximos meses» coincidem na BleepingComputer e no The Hacker News (ambos 1 dez.), que citam a publicação da Google. A ressalva sobre media guardada vem da BleepingComputer; o contexto (política de junho e investigação de agosto) vem do The Hacker News. A publicação original da Google e o artigo do TechCrunch não foram abertos. A página do Commons da imagem não pôde ser aberta; o nome do ficheiro vem dos resultados de pesquisa do Commons."
+   },
+   "fontes": [
+    {
+     "nome": "BleepingComputer – «Google lets users opt out of AI training on Search activity without disabling Search history» (1 dez.)",
+     "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/"
+    },
+    {
+     "nome": "The Hacker News – «Google to Let Users Stop AI Training on Their Data Without Losing Search History» (1 dez.)",
+     "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html"
+    },
+    {
+     "nome": "TechCrunch – «Google backtracks on controversial AI training policy» (30 nov.) (citado)",
+     "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+    }
+   ],
+   "imagem": {
+    "commons": "Laptop Google Search.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Computador portátil com a página de pesquisa da Google no ecrã",
+    "legenda": "Pesquisa da Google num portátil (imagem ilustrativa; não mostra a nova opção)"
+   }
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "Denunciar conteúdo ilegal no Facebook e no Instagram vai passar a levar dois cliques, em vez de até 20: Meta cede a Bruxelas e evita multa",
+   "estado": "Compromissos da Meta tornados vinculativos pela Comissão Europeia · quatro meses para aplicar · multa evitada",
+   "data": "2026-11-30",
+   "texto": [
+    "Denunciar uma burla ou um produto ilegal no Facebook ou no Instagram vai ficar muito mais simples na União Europeia. A Comissão Europeia anunciou na segunda-feira, 30 de novembro, que a Meta se comprometeu a mudar a forma como os utilizadores assinalam conteúdo ilegal e contestam decisões de moderação. Com isso, a empresa evita uma possível multa ao abrigo da Lei dos Serviços Digitais (DSA, na sigla inglesa), que pode chegar a 6% da faturação mundial anual.",
+    "O que muda: chegar ao formulário de denúncia passa a levar dois cliques ou toques, em vez de 11 a 20. A denúncia de conteúdo ilegal fica separada da de violações das regras da própria plataforma. Em vez de escrever uma justificação jurídica, basta escolher uma categoria comum, como fraude, burla ou venda de produtos ilegais. Saem também as frases que desencorajavam a denúncia, como sugestões para consultar um advogado. E quem quiser contestar a remoção de uma publicação sua pode explicar o caso por escrito e juntar até três ficheiros.",
+    "«As pessoas já não precisam de clicar até 20 vezes para assinalar conteúdo ilegal ou proteger a sua liberdade de expressão online», disse a vice-presidente executiva da Comissão Henna Virkkunen. Os compromissos são juridicamente vinculativos e a Meta tem quatro meses para os aplicar. A empresa diz que já tinha ferramentas para proteger os utilizadores e que aceitou as mudanças depois de um diálogo «construtivo» com Bruxelas.",
+    "O caso vinha de outubro de 2025, quando a Comissão acusou a Meta de falhar nestes dois pontos. Mas a empresa continua sob escrutínio europeu noutras frentes, segundo a Engadget: a proteção de menores, o bloqueio de chatbots de terceiros na WhatsApp e o design viciante do Instagram e do Facebook."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Os compromissos, os números (dois cliques em vez de 11 a 20, até três ficheiros, multa até 6%) e a posição da Meta coincidem no despacho da Reuters (republicado pelo Express Tribune, 30 nov.) e na Engadget (30 nov.). A citação de Henna Virkkunen sobre os 20 cliques, o prazo de quatro meses, o fim das frases dissuasoras e os outros processos contra a Meta vêm da Engadget. O comunicado original da Comissão Europeia não foi aberto."
+   },
+   "fontes": [
+    {
+     "nome": "Reuters (via The Express Tribune) – «Meta makes it easier to report illegal content, avoids EU tech fine» (30 nov.)",
+     "url": "https://tribune.com.pk/story/2643183/meta-makes-it-easier-to-report-illegal-content-avoids-eu-tech-fine"
+    },
+    {
+     "nome": "Engadget – «Meta avoids a hefty EU fine by making it easier to report illegal content» (30 nov.)",
+     "url": "https://www.engadget.com/2330892/meta-avoids-a-hefty-eu-fine-by-making-it-easier-to-report-illegal-content/"
+    }
+   ]
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Morreu Warren Buffett, o investidor mais famoso do mundo, aos 96 anos",
+   "estado": "Morte confirmada pela Berkshire Hathaway (facto) · causa e local não divulgados",
+   "data": "2026-12-01",
+   "texto": [
+    "Warren Buffett morreu na terça-feira, 1 de dezembro, aos 96 anos. A notícia foi dada pela Berkshire Hathaway, a empresa que ele transformou num dos maiores grupos do mundo: num comunicado, a empresa diz que morreu «em paz». Não foram divulgados a causa nem o local da morte. Conhecido como o «Oráculo de Omaha», a cidade do Nebraska onde nasceu em 1930 e onde morava na mesma casa desde 1958, era há décadas a referência de milhões de investidores.",
+    "«A história vai lembrar Warren como o maior investidor de todos os tempos», escreveu Greg Abel, que lhe sucedeu como presidente executivo da Berkshire a 1 de janeiro de 2026. «Num negócio em que a maioria guarda o que sabe, o Warren dava-o», acrescentou. O filho, Howard Buffett, que preside ao conselho de administração da empresa desde setembro, disse que a família perdeu «um pai, um avô e um bisavô». Não há referência a funeral: a empresa e a família vão homenageá-lo na próxima assembleia anual de acionistas.",
+    "A história começou cedo. Comprou as primeiras ações aos 11 anos, distribuiu jornais na adolescência e estudou com o economista Benjamin Graham, uma referência do investimento a longo prazo. Em 1965 tomou conta de uma fábrica têxtil em dificuldades, a Berkshire Hathaway, e fez dela um conglomerado de mais de um bilião de dólares. No fim de setembro, a Berkshire tinha cerca de 377 mil milhões de dólares em dinheiro e aplicações de curto prazo, segundo a AP, citada pela TheStreet.",
+    "Buffett também ficou conhecido por querer dar quase tudo. Comprometeu-se a doar mais de 99% da fortuna através do Giving Pledge, uma promessa pública de filantropia. Em meados de novembro ainda entregou 5,47 mil milhões de dólares a quatro fundações da família, segundo a TheStreet."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Morte, idade, citações de Greg Abel e de Howard Buffett e homenagem na próxima assembleia anual no comunicado oficial da Berkshire Hathaway (Business Wire, 1 dez.); morte e citação de Abel confirmadas no acompanhamento em direto da Yahoo Finance (1 dez.). Percurso (primeiras ações aos 11 anos, Benjamin Graham, 1965), sucessão de Abel a 1 jan. 2026, presidência de Howard Buffett desde setembro, 377,4 mil milhões em liquidez (AP, citada) e doação de 5,47 mil milhões a 16 nov. na TheStreet, republicada pela Yahoo Finance. Nenhuma fonte consultada indica causa nem local da morte. Não foi possível abrir a CNBC nem a AP diretamente. Nota para a edição: o tema pode também caber em «economia». Imagem: nome encontrado na pesquisa do Commons; a página não pôde ser aberta."
+   },
+   "fontes": [
+    {
+     "nome": "Berkshire Hathaway (Business Wire) – «Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus» (1 dez.)",
+     "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"
+    },
+    {
+     "nome": "Yahoo Finance – acompanhamento dos mercados em direto (1 dez.)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html"
+    },
+    {
+     "nome": "TheStreet (via Yahoo Finance) – «Warren Buffett's remarkable journey comes to an end at 96» (1–2 dez.)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-remarkable-journey-comes-031817186.html"
+    }
+   ],
+   "imagem": {
+    "commons": "President Barack Obama and Warren Buffett in the Oval Office, July 14, 2010.jpg",
+    "tipo": "arquivo",
+    "alt": "Warren Buffett conversa com o Presidente Barack Obama na Sala Oval da Casa Branca",
+    "legenda": "Warren Buffett com Barack Obama na Casa Branca, em julho de 2010 (imagem de arquivo)"
+   },
+   "manchete": true
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Ataque russo em pleno dia mata pelo menos cinco pessoas em Kiev e atinge residência do embaixador britânico",
+   "estado": "Ataque e vítimas confirmados (facto) · números de mortos variam entre fontes · Moscovo nega visar a residência",
+   "data": "2026-12-01",
+   "texto": [
+    "A Rússia atacou Kiev em plena manhã de terça-feira, 1 de dezembro, algo raro numa guerra em que os grandes ataques costumam chegar de noite. Morreram pelo menos cinco pessoas na capital ucraniana, segundo o Presidente Volodymyr Zelensky; o presidente da câmara, Vitali Klitschko, falou mais tarde em seis. Os Serviços de Emergência contavam 63 feridos ao fim do dia, segundo o Kyiv Independent.",
+    "Segundo a Força Aérea ucraniana, a Rússia lançou 36 mísseis de cruzeiro e quatro mísseis balísticos, além de quase cem drones, segundo a agência alemã DPA. Por volta das 11h20 em Kiev (9h20 em Lisboa) ouviram-se três grandes explosões. Foram atingidos um prédio de habitação e um hospital no bairro de Obolon, um jardim de infância e uma universidade, onde morreu uma funcionária de laboratório. Houve cortes de luz, aquecimento e água em várias zonas da cidade. A polícia fechou todas as pontes sobre o rio Dnipro durante o alerta, e o trânsito parou.",
+    "Estilhaços atingiram também a residência do embaixador britânico. Os danos foram ligeiros e todos os funcionários estão bem, segundo o Governo do Reino Unido. O ministro dos Negócios Estrangeiros britânico, Ed Miliband, chamou o representante diplomático russo em Londres, segundo o The Independent. Moscovo nega ter visado a residência e diz que só atacou alvos militares.",
+    "Longe da capital, foi atingida a ponte rodoferroviária sobre o Dnipro em Cherkasy, no centro do país. Zelensky confirmou o ataque, que cortou as ligações durante quase três horas; houve 12 feridos na cidade, segundo as autoridades locais. «Vamos resistir», escreveu o Presidente ucraniano. Em paralelo, o líder da agência nuclear russa, a Rosatom, propôs um cessar-fogo local a partir de 5 de dezembro para reparar uma linha que abastece a central nuclear de Zaporíjia, que funciona com geradores de emergência. É, para já, só uma proposta."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Hora das explosões, alvos atingidos em Kiev, 63 feridos (Serviços de Emergência), funcionária morta na universidade Borys Hrinchenko, cortes de serviços, pontes fechadas, número de mísseis (Força Aérea) e danos na residência britânica no Kyiv Independent (1 dez.); pelo menos cinco mortos (Zelensky), 40 mísseis, quase 100 drones, ponte de Cherkasy e citação de Zelensky na DPA (1 dez.); seis mortos (Klitschko, mais tarde), convocação do encarregado de negócios russo, desmentido de Moscovo, cerca de três horas de corte em Cherkasy e proposta de cessar-fogo da Rosatom no The Independent (republicado pela AOL). O Kyiv Independent indica 12 feridos em Cherkasy. Os números de feridos variam ao longo do dia (35, 50, 63). Imagem: nome encontrado na pesquisa do Commons; a página não pôde ser aberta."
+   },
+   "fontes": [
+    {
+     "nome": "Kyiv Independent – «At least 5 dead, British ambassador's residence damaged in rare daytime Russian attack…» (1 dez.)",
+     "url": "https://kyivindependent.com/fires-reported-at-warehouse-near-critical-infrastructure-in-kyiv-amid-russian-drone-attack/"
+    },
+    {
+     "nome": "DPA (via Yahoo News) – «Massive Russian attack kills five in Kiev, Dnipro bridge targeted» (1 dez.)",
+     "url": "https://www.yahoo.com/news/world/articles/massive-russian-attack-kills-five-120340320.html"
+    },
+    {
+     "nome": "The Independent (via AOL) – «Ukraine live: Five dead across Kyiv as daylight raid hits UK ambassador's residence» (1–2 dez.)",
+     "url": "https://www.aol.com/articles/ukraine-live-uk-summons-diplomat-035521000.html"
+    }
+   ],
+   "imagem": {
+    "commons": "Destructions in Kyiv after Russian attack, 2026-05-24 (02).jpg",
+    "tipo": "arquivo",
+    "alt": "Destruição num bairro de Kiev depois de um ataque russo",
+    "legenda": "Danos em Kiev depois de um ataque russo em maio de 2026 (imagem de arquivo; não mostra o ataque de 1 de dezembro)"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Kim promete a Xi a relação «mais especial» com a China; Pequim garante apoio firme à liderança norte-coreana",
+   "estado": "Conversações realizadas (facto) · declarações dos dois lados · sem acordos concretos anunciados · regresso previsto na quinta-feira",
+   "data": "2026-12-02",
+   "texto": [
+    "Kim Jong-un e Xi Jinping já se sentaram à mesa. No primeiro dia da visita de Estado do líder norte-coreano a Pequim, na terça-feira, 1 de dezembro, os dois conversaram durante cerca de duas horas, segundo a televisão estatal chinesa CCTV, citada pela ABC australiana. Kim disse que as relações com a China são a «principal tarefa estratégica» da política externa do seu país, segundo a agência oficial norte-coreana KCNA, citada pela Al Jazeera esta quarta-feira.",
+    "Kim prometeu fazer desta a relação «mais especial, sincera e duradoura». Xi, por seu lado, garantiu que o «apoio firme» da China à liderança de Kim não vai mudar, segundo o resumo do Ministério dos Negócios Estrangeiros chinês. Defendeu mais visitas de alto nível, mais trocas económicas e avanços em infraestruturas na fronteira, para facilitar a passagem de pessoas e mercadorias.",
+    "O que se sabe — e o que falta saber. Não foi anunciado nenhum acordo concreto. A receção teve guarda de honra, 21 salvas de canhão e crianças a cantar em coreano e chinês. Os serviços secretos sul-coreanos dizem que Kim aproveitou a viagem para coordenar uma mensagem para os Estados Unidos, segundo a ABC, mas não há confirmação de Pequim nem de Pyongyang. Na comitiva vai também a irmã, Kim Yo-jong, figura central da política externa norte-coreana.",
+    "É a primeira visita de Estado de um líder norte-coreano à China desde 1982 e o segundo encontro de Kim com Xi este ano. Seul espera que regresse a casa na quinta-feira, 3 de dezembro. O resto do programa não foi divulgado."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Novidade face à edição anterior: conteúdo das conversações. «Principal tarefa estratégica», relação «mais especial, sincera e duradoura», apoio firme de Xi à liderança de Kim (resumo do MNE chinês), 21 salvas, crianças a cantar (KCNA), presença de Kim Yo-jong e regresso na quinta-feira na Al Jazeera (2 dez., com Reuters); duração de cerca de duas horas, palavras de Xi sobre cooperação prática (CCTV) e mensagem aos EUA (serviços secretos sul-coreanos) na ABC australiana (1–2 dez.). As traduções das frases variam ligeiramente entre fontes (CCTV vs. KCNA). Nenhuma fonte indica acordos assinados. Imagem: nome encontrado na pesquisa do Commons; a página não pôde ser aberta."
+   },
+   "fontes": [
+    {
+     "nome": "Al Jazeera – «N Korea's Kim pledges 'most special' ties with China in talks with Xi» (2 dez.)",
+     "url": "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi"
+    },
+    {
+     "nome": "ABC News (Austrália) – «Xi Jinping and Kim Jong Un meet for talks during first China state visit» (1–2 dez.)",
+     "url": "https://www.abc.net.au/news/2026-12-01/kim-jong-un-visits-china-for-first-state-visit/107449288"
+    }
+   ],
+   "imagem": {
+    "commons": "Xi Jinping on August 18, 2026 (cropped).jpg",
+    "tipo": "arquivo",
+    "alt": "Retrato do Presidente chinês, Xi Jinping",
+    "legenda": "Xi Jinping em agosto de 2026 (imagem de arquivo; não mostra o encontro com Kim Jong-un)"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Primeira vacina feita para o ébola Bundibugyo começa a ser testada no Congo, num surto com mais de 6000 mortos",
+   "estado": "Ensaio clínico em curso (facto) · eficácia ainda por provar · não há vacina aprovada para esta estirpe",
+   "data": "2026-11-30",
+   "texto": [
+    "Começou no leste da República Democrática do Congo (RDC) o teste da primeira vacina desenhada especificamente contra o vírus Bundibugyo, a estirpe do ébola que está por trás do surto que o país vive desde maio. As primeiras pessoas foram vacinadas em Bunia, na província de Ituri, segundo a CEPI, uma coligação internacional que financia vacinas contra epidemias. Até agora não havia nenhuma vacina aprovada para esta variante.",
+    "A vacina chama-se ChAdOx1 BDBV e foi desenvolvida pela Universidade de Oxford com o Serum Institute of India, uma farmacêutica indiana. Usa a mesma tecnologia da vacina Oxford/AstraZeneca contra a covid-19. O ensaio, chamado Tumaini («esperança» em suaíli), vai medir se é segura e se protege. Vacina-se em «anel»: primeiro os contactos de pessoas infetadas. É liderado pelo instituto nacional de investigação biomédica congolês (INRB) e pela Universidade de Antuérpia, com a Organização Mundial da Saúde, os Médicos Sem Fronteiras e o centro africano de controlo de doenças (Africa CDC).",
+    "Porque é que isto importa? Este é o maior surto de sempre causado pelo Bundibugyo e a segunda maior epidemia de ébola registada, depois da da África Ocidental em 2014–2016. Até 29 de novembro havia 12 366 casos confirmados e 6082 mortos, quase metade dos doentes, segundo as autoridades congolesas, citadas pela Xinhua. A violência em Ituri complica a resposta: quase 50 mil pessoas fugiram dos combates desde 19 de novembro, segundo a ONU.",
+    "«Durante anos tivemos uma vacina para o ébola Zaire, mas nada para o Bundibugyo», disse o responsável congolês pela resposta ao surto, Steve Ahuka-Mundeke, citado pela CEPI. Se as vacinas funcionarem, este pode ser «o último surto de Bundibugyo que o mundo enfrenta sem uma vacina aprovada», disse o presidente da CEPI, Richard Hatchett. Já há cerca de 620 mil doses fabricadas, e outra candidata, da Moderna, deve juntar-se ao ensaio em breve."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Vacina, criadores, ensaio Tumaini, vacinação em anel, parceiros, 620 mil doses, Moderna e citações no comunicado da CEPI (30 nov.); vacina, local, data, Moderna e números do surto (12 366 casos e 6082 mortos a 29 nov., relatório das autoridades congolesas) na Xinhua (1 dez.); primeiras doses em Bunia, ausência de vacina aprovada e 50 mil deslocados em Djugu na ONU News (1 dez., com o OCHA). Divergência de data: a CEPI e a Xinhua dizem que as primeiras doses foram dadas a 30 de novembro (segunda-feira); a ONU News fala em terça-feira — fica a data da CEPI, entidade que financia o ensaio. O número de participantes não foi divulgado. Imagem: nome encontrado na pesquisa do Commons; a página não pôde ser aberta."
+   },
+   "fontes": [
+    {
+     "nome": "CEPI – «First vaccine designed for Bundibugyo ebolavirus begins efficacy testing in DRC» (30 nov.)",
+     "url": "https://cepi.net/first-vaccine-designed-bundibugyo-ebolavirus-begins-efficacy-testing-drc"
+    },
+    {
+     "nome": "Xinhua – «First vaccine targeting Bundibugyo Ebola virus enters efficacy trial in DR Congo» (1 dez.)",
+     "url": "https://english.news.cn/africa/20261201/c970233459c6493a94144ac7b78ffaf3/c.html"
+    },
+    {
+     "nome": "ONU News – «World News in Brief: … first Ebola vaccine trial doses given …» (1 dez.)",
+     "url": "https://news.un.org/en/story/2026/12/1168914"
+    }
+   ],
+   "imagem": {
+    "commons": "Bunia centre ville (1).JPG",
+    "tipo": "ilustrativa",
+    "alt": "Rua no centro da cidade de Bunia, no leste da República Democrática do Congo",
+    "legenda": "Centro de Bunia, cidade onde começou o ensaio da vacina (imagem ilustrativa de arquivo; não mostra a vacinação)"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Seguro e Montenegro reúnem-se hoje no Montijo, com o braço de ferro sobre o Orçamento em pano de fundo",
+   "estado": "Reunião prevista para hoje às 10h · discurso e declarações de ontem confirmados · conteúdo da reunião ainda por conhecer",
+   "data": "2026-12-02",
+   "texto": [
+    "Desta vez não é em Belém. O Presidente da República, António José Seguro, e o primeiro-ministro, Luís Montenegro, têm a reunião semanal marcada para esta quarta-feira, 2 de dezembro, às 10h, na Câmara Municipal do Montijo. É o segundo dia da Presidência Aberta de Seguro, dedicada à coesão social. E chega numa semana em que Governo e Parlamento estão em choque sobre algumas medidas que a oposição meteu no Orçamento do Estado para 2027 (OE2027), como o IVA zero num cabaz de alimentos.",
+    "O tema do dia são os jovens. Segundo a Lusa, Seguro começa em Sintra, numa cooperativa de educação para pessoas com deficiência, e passa por uma creche no Montijo. Depois almoça com jovens agricultores na Companhia das Lezírias, em Benavente, visita um projeto municipal de habitação a preços acessíveis em Abrantes e acaba em Vila Velha de Ródão, com uma fábrica de papel tissue da Navigator e uma conversa entre gerações.",
+    "O que mudou desde ontem? Seguro já falou. No discurso do 1.º de Dezembro, nos Restauradores, pediu aos decisores que «pensem no país» e que perguntem «O que ganha Portugal?» antes de decidir. Criticou os «jogos partidários» e garantiu: «Não cedo a nenhum interesse nem me deixo capturar por nenhum partido ou fação.» O Observador leu o discurso como um recado ao Governo. À tarde, no Seixal, o Presidente baixou o tom: disse que a sociedade está «a deslaçar», mas que isso «não tem nada a ver com governos». Em Oeiras, lembrou que «a política em Portugal está sempre muito concentrada na trica e na disputa» e que, nesta viagem, quer sobretudo ouvir.",
+    "E o Orçamento? Montenegro disse na semana passada, numa entrevista à RTP, que o Governo não vai aplicar algumas medidas aprovadas pela oposição, incluindo o IVA zero, por considerar que invadem a área do Governo. Esta quarta-feira, o líder do Chega, André Ventura, culpou o PS por uma norma «mal feita». O tema volta ao Parlamento na quinta-feira, num debate de urgência pedido pelo Chega. Seguro tem dito que esta viagem é para falar de coesão, e não do Orçamento."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Hora e local da reunião e programa do dia coincidem no liveblog do Observador e no Notícias ao Minuto (ambos com base na Lusa, 2 dez.); a RTP confirma o tema dos jovens e a reunião no Montijo. As citações do discurso vêm da RTP (1 dez.); as do Seixal e de Oeiras vêm do Observador (especial de 1 dez.) e do Notícias ao Minuto. As declarações de Ventura e a posição de Montenegro vêm do Notícias ao Minuto (Lusa, 2 dez.). O debate de quinta-feira foi confirmado em edições anteriores. Imagem de arquivo: o ficheiro apareceu na pesquisa no Commons, mas não foi possível abrir a página para confirmar."
+   },
+   "fontes": [
+    {
+     "nome": "Observador – liveblog «Greve na administração pública deverá afetar hoje escolas, unidades de saúde e tribunais. Seguro e Montenegro reúnem-se no Montijo» (2 dez.)",
+     "url": "https://observador.pt/liveblogs/greve-na-administracao-publica-devera-afetar-hoje-escolas-unidades-de-saude-e-tribunais-seguro-e-montenegro-reunem-se-no-montijo/"
+    },
+    {
+     "nome": "Notícias ao Minuto (Lusa) – «Seguro reúne-se com primeiro-ministro no 2.º dia de Presidência Aberta» (2 dez.)",
+     "url": "https://www.noticiasaominuto.com/pais/3093079/seguro-reune-se-hoje-com-primeiro-ministro-no-2-dia-de-presidencia-aberta"
+    },
+    {
+     "nome": "RTP – «Jovens são prioridade na presidência aberta de Seguro» (2 dez.)",
+     "url": "https://www.rtp.pt/noticias/pais/jovens-sao-hoje-prioridade-na-presidencia-aberta-de-seguro_n1782841"
+    },
+    {
+     "nome": "RTP – «Seguro pede a decisores que \"pensem no país\" acima dos ganhos políticos ou individuais» (1 dez.)",
+     "url": "https://www.rtp.pt/noticias/pais/seguro-pede-a-decisores-que-pensem-no-pais-acima-dos-ganhos-politicos-ou-individuais_e1782683"
+    },
+    {
+     "nome": "Observador – «Presidência Aberta. Após o golpe, Seguro guardou as luvas» (1 dez.)",
+     "url": "https://observador.pt/especiais/um-soares-mais-soft-o-passeio-com-o-governo-e-o-boxe-pacifico-depois-dos-golpes-seguro-guardou-as-luvas/"
+    },
+    {
+     "nome": "Notícias ao Minuto (Lusa) – «IVA Zero? Ventura culpa PS por \"norma mal feita\"» (2 dez.)",
+     "url": "https://www.noticiasaominuto.com/politica/3093102/iva-zero-ventura-culpa-ps-por-norma-mal-feita-quis-provocar"
+    }
+   ],
+   "imagem": {
+    "commons": "Câmara Municipal do Montijo 02.jpg",
+    "tipo": "arquivo",
+    "alt": "Edifício da Câmara Municipal do Montijo",
+    "legenda": "Câmara Municipal do Montijo, onde Seguro e Montenegro se reúnem hoje (imagem de arquivo; não mostra a reunião)"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Função pública em greve 24 horas: escolas, centros de saúde, hospitais e tribunais podem ter falhas",
+   "estado": "Greve convocada pela Fesinap a decorrer hoje · serviços mínimos definidos · ainda sem números de adesão",
+   "data": "2026-12-02",
+   "texto": [
+    "Há greve na administração pública esta quarta-feira, 2 de dezembro. A paragem dura 24 horas e foi convocada pela Fesinap, uma federação de sindicatos independentes do setor público. Pode afetar escolas, serviços da Segurança Social, tribunais, hospitais e centros de saúde do Serviço Nacional de Saúde (SNS), e também os serviços de saúde dos Açores e da Madeira. Abrange quem trabalha no Estado central, nas regiões autónomas e nas autarquias, seja qual for o contrato, incluindo pessoal de limpeza e de cantinas.",
+    "O que pedem os trabalhadores? Aumentos salariais e a devolução de pontos da avaliação de desempenho (o SIADAP) que, segundo a federação, foram retirados e não contaram para subir na carreira. Querem também um cartão de refeição de 10,20 euros por dia, negociado num acordo coletivo, o alargamento do suplemento por trabalho penoso e insalubre a mais profissões e um subsídio de risco para técnicos auxiliares de saúde e enfermeiros.",
+    "Há serviços mínimos. Ficam garantidos os tratamentos de quimioterapia, imunoterapia e hemodiálise já em curso, a recolha de sangue e o que for preciso para manter a funcionar, em segurança, equipamentos e instalações que não podem parar.",
+    "Os trabalhadores do Estado voltam assim à greve. À Antena 1, um dirigente sindical previu uma adesão forte, sobretudo na saúde, «porque as pessoas estão descontentes», e queixou-se de que a proposta enviada ao Governo não teve resposta. Até ao fecho desta edição não havia números de adesão."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Convocatória, setores, reivindicações e serviços mínimos coincidem na RTP (com declarações próprias à Antena 1) e no Notícias ao Minuto e no Observador (ambos com base na Lusa), todos de 2 dez. O dirigente citado pela RTP (Diogo Mendes) aparece ligado a uma federação com nome diferente do da Fesinap; por isso não se indicou a organização. Sem dados de adesão às 8h40. Imagem de arquivo de outra greve; a página do Commons não foi aberta."
+   },
+   "fontes": [
+    {
+     "nome": "RTP – «\"As pessoas estão descontentes\". Trabalhadores da Administração Pública voltam à greve» (2 dez.)",
+     "url": "https://www.rtp.pt/noticias/economia/as-pessoas-estao-descontentes-trabalhadores-da-administracao-publica-voltam-a-greve_n1782818"
+    },
+    {
+     "nome": "Notícias ao Minuto (Lusa) – «Trabalhadores da Função Pública fazem greve de 24h. Com que pode contar?» (2 dez.)",
+     "url": "https://www.noticiasaominuto.com/pais/3093081/trabalhadores-da-administracao-publica-fazem-hoje-greve-de-24-horas"
+    },
+    {
+     "nome": "Observador (Lusa) – liveblog de política (2 dez.)",
+     "url": "https://observador.pt/liveblogs/greve-na-administracao-publica-devera-afetar-hoje-escolas-unidades-de-saude-e-tribunais-seguro-e-montenegro-reunem-se-no-montijo/"
+    }
+   ],
+   "imagem": {
+    "commons": "Manif Greve Geral 14N - Lisboa (Esquerda.Net 8185736803).jpg",
+    "tipo": "arquivo",
+    "alt": "Manifestação de rua em Lisboa durante uma greve geral",
+    "legenda": "Manifestação em Lisboa na greve geral de 14 de novembro de 2012 (imagem de arquivo; não mostra a greve de hoje)"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Proteção Civil paga hoje parte do que deve aos bombeiros; associações avisam que salários e subsídios de Natal estão em risco",
+   "estado": "Pagamento parcial anunciado para hoje · montante não divulgado · dívida de cerca de 20 milhões, segundo a RTP",
+   "data": "2026-12-01",
+   "texto": [
+    "Os bombeiros estão à espera de dinheiro do Estado. A Autoridade Nacional de Emergência e Proteção Civil (ANEPC) deve cerca de 20 milhões de euros às associações humanitárias de bombeiros, segundo a RTP, e vai pagar esta quarta-feira, 2 de dezembro, uma parte dessa dívida, de acordo com o noticiário da Antena 1 da noite de terça-feira. Não foi dito quanto será pago agora.",
+    "O alerta partiu na segunda-feira, 30 de novembro, da Liga dos Bombeiros Portugueses, num comunicado conjunto com as associações dos bombeiros profissionais e dos voluntários. Segundo a Lusa, em atraso estão os salários de novembro e os subsídios de Natal das Equipas de Intervenção Permanente (as equipas profissionais pagas em parte pelo Estado), as contribuições para a Segurança Social dessas equipas e as despesas com combustível desde maio, a prestação mensal de novembro do financiamento às associações e verbas do dispositivo de combate aos incêndios rurais deste ano.",
+    "As associações dizem que os atrasos agravam uma situação financeira que já era difícil para muitas delas e pesam nas contas enquanto continuam a responder às emergências. Pedem que tudo seja pago depressa e que se evite que volte a acontecer.",
+    "O Ministério da Administração Interna garante, segundo a RTP, que a dívida será paga «rapidamente». Falta saber quando chega o resto."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "O valor de cerca de 20 milhões e a garantia do ministério vêm de uma peça da RTP (1 dez.); o pagamento parcial a 2 dez. vem do título do noticiário da Antena 1 (1 dez., 21h45), cujo texto não estava disponível. A lista de pagamentos em atraso coincide no Observador e no Notícias ao Minuto (ambos Lusa, 30 nov.); a Lusa não obteve da Liga os montantes. A notícia da Renascença de 1 dez. não abriu. Imagem ilustrativa; a página do Commons não foi aberta."
+   },
+   "fontes": [
+    {
+     "nome": "RTP – «Proteção Civil deve 20 milhões às associações de bombeiros» (1 dez.)",
+     "url": "https://www.rtp.pt/noticias/politica/protecao-civil-deve-20-milhoes-as-associacoes-de-bombeiros_v1782780"
+    },
+    {
+     "nome": "RTP/Antena 1 – «21h ANEPC: paga amanhã parte da dívida aos bombeiros» (1 dez.)",
+     "url": "https://www.rtp.pt/noticias/noticiario-antena1/21h-anepc-paga-amanha-parte-da-divida-aos-bombeiros_a1_1782794"
+    },
+    {
+     "nome": "Observador (Lusa) – «Bombeiros alertam para atrasos da ANEPC nos pagamentos de vencimentos e subsídios de Natal de novembro» (30 nov.)",
+     "url": "https://observador.pt/2026/11/30/bombeiros-alertam-para-atrasos-da-anepc-nos-pagamentos-de-vencimentos-e-subsidios-de-natal-de-novembro/"
+    },
+    {
+     "nome": "Notícias ao Minuto (Lusa) – «Bombeiros alertam sobre atrasos que põem em causa ordenados e subsídios» (30 nov.)",
+     "url": "https://www.noticiasaominuto.com/pais/3092646/bombeiros-alertam-sobre-atrasos-que-poem-em-causa-ordenados-e-subsidios"
+    },
+    {
+     "nome": "Renascença – «Bombeiros esperam para ver os pagamentos em atraso da Proteção Civil» (1 dez., citado)",
+     "url": "https://rr.pt/noticia/pais/2026/12/01/bombeiros-esperam-para-ver-os-pagamentos-em-atraso-da-protecao-civil/495831/"
+    }
+   ],
+   "imagem": {
+    "commons": "Quartel dos Bombeiros Voluntários de Azambuja.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Fachada do quartel dos Bombeiros Voluntários de Azambuja",
+    "legenda": "Quartel dos Bombeiros Voluntários de Azambuja (imagem ilustrativa; não tem ligação direta à notícia)"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Autocarros passam a ser gratuitos em todo o concelho de Bragança, das 39 freguesias à cidade",
+   "estado": "Medida em vigor desde hoje · decidida pela Câmara em novembro · exige cartão de munícipe",
+   "data": "2026-12-02",
+   "texto": [
+    "A partir desta quarta-feira, 2 de dezembro, quem vive em Bragança anda de transporte público sem pagar em todo o concelho. São 12 linhas que chegam às 39 freguesias, segundo a Câmara Municipal, citada pela Lusa.",
+    "Até agora, a gratuitidade só valia para o serviço urbano, que serve a cidade e 20 freguesias, uma medida que vinha da pandemia. A novidade é que passa a incluir 44 localidades de 19 freguesias servidas por duas empresas privadas, a Rodonorte e a Inter2000. A presidente da Câmara, Isabel Ferreira, disse à Lusa em novembro que a decisão corrige «uma injustiça» que existia «há muitos anos».",
+    "Quanto custa? Cerca de 45 mil euros por ano, pagos pela autarquia. Para viajar de graça é preciso o cartão de munícipe, que é gratuito, vale cinco anos e pode ser pedido online ou ao balcão. Os transportes municipais funcionam de segunda a sexta-feira, exceto feriados."
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Toda a informação vem da Lusa, publicada pelo Observador a 2 dez. (com declarações da presidente da Câmara recolhidas em novembro). Não foi encontrada uma segunda fonte independente nem o aviso no site da Câmara. A notícia não indica quantas pessoas vão beneficiar. Imagem ilustrativa; a página do Commons não foi aberta."
+   },
+   "fontes": [
+    {
+     "nome": "Observador (Lusa) – «Transportes públicos gratuitos a partir de hoje em todo o concelho de Bragança» (2 dez.)",
+     "url": "https://observador.pt/2026/12/02/transportes-publicos-gratuitos-a-partir-de-hoje-em-todo-o-concelho-de-braganca"
+    }
+   ],
+   "imagem": {
+    "commons": "Bragança do castelo.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Vista da cidade de Bragança a partir do castelo",
+    "legenda": "Bragança vista do castelo (imagem ilustrativa)"
+   }
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "Fim de uma era na observação da Terra: satélite Terra, da NASA, deixou de recolher dados ao fim de quase 27 anos",
+   "estado": "Fim das observações a 1 dez., anunciado pela NASA · desativação total prevista para janeiro de 2027",
+   "data": "2026-12-01",
+   "texto": [
+    "Foram quase 27 anos a olhar para o planeta. O satélite Terra, da NASA, deixou de recolher novas observações científicas na terça-feira, 1 de dezembro, como a agência espacial norte-americana tinha avisado a 17 de novembro. Foi lançado a 18 de dezembro de 1999, da Califórnia, e estava pensado para durar seis anos. Durou mais de quatro vezes isso.",
+    "Porquê agora? Segundo a NASA, os sistemas estão envelhecidos e a órbita está a desviar-se. A equipa vai usar o último combustível para baixar a altitude do satélite e desligá-lo de vez em janeiro de 2027. Os dados recolhidos até agora continuam gratuitos e disponíveis para todos.",
+    "Porque é que isto importa? O Terra, do tamanho de um pequeno autocarro, levava cinco instrumentos dos EUA, do Japão e do Canadá. O mais conhecido, o MODIS, fotografa o planeta inteiro quase todos os dias e serviu para seguir incêndios, florestas, gelo e nuvens; foi com os seus dados que a NASA montou a famosa imagem da Terra «Blue Marble», de 2002. Outro instrumento, o ASTER, fez um mapa do relevo de 99% da superfície terrestre. Os dados do satélite foram usados em mais de 27 mil artigos científicos, segundo o site NASA Watch.",
+    "E agora? O trabalho não para de todo: o satélite Aqua, de 2002, tem um MODIS igual, e o instrumento VIIRS, que voa em satélites mais recentes dos EUA, foi pensado para continuar essas séries de medições. A NASA pediu aos cientistas que mudem para esses dados. O Terra já tinha começado a ser poupado em abril de 2025, quando foram desligados um instrumento e partes de outros dois para economizar energia."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Fim das observações a 1 dez., cinco instrumentos e manutenção do arquivo confirmados no aviso oficial do NASA Earthdata (fonte primária, 17 nov.). Lançamento a 18 dez. 1999, vida prevista de seis anos, razões (sistemas envelhecidos e órbita a desviar-se), descida da órbita e desativação em janeiro de 2027, tamanho, Blue Marble de 2002, mapa de relevo do ASTER, 27 mil publicações e desligamentos de abril de 2025 segundo o NASA Watch (18 nov., que cita o anúncio da NASA). O Nature World News (1 dez.) confirma de forma independente que a recolha parou a 1 dez., a vida prevista, as razões, o plano para janeiro de 2027 e os sucessores (Aqua e VIIRS). O anúncio original da NASA em science.nasa.gov não foi consultado. A imagem foi escolhida a partir dos resultados de pesquisa do Commons; a página do ficheiro não pôde ser aberta, e a identificação como Blue Marble de 2002 resulta do nome do ficheiro e da pesquisa."
+   },
+   "fontes": [
+    {
+     "nome": "NASA Earthdata – «New Terra Observations to Cease on December 1, 2026» (17 nov.)",
+     "url": "https://www.earthdata.nasa.gov/data/alerts-outages/new-terra-observations-cease-december-1-2026"
+    },
+    {
+     "nome": "NASA Watch – «NASA's Terra Satellite to End Science Operations Dec. 1» (18 nov.)",
+     "url": "https://nasawatch.com/2026/11/18/nasa-terra-satellite-ends-science-operations/"
+    },
+    {
+     "nome": "Nature World News – «NASA's Terra satellite stops collecting science data after nearly 27 years» (1 dez.)",
+     "url": "https://www.natureworldnews.com/articles/74182/20261201/nasas-terra-satellite-stops-collecting-science-data-after-nearly-27-years-watching-earths.htm"
+    }
+   ],
+   "imagem": {
+    "commons": "NASA Earth America 2002.jpg",
+    "tipo": "arquivo",
+    "alt": "A Terra vista do espaço, com o continente americano, oceanos azuis e nuvens brancas",
+    "legenda": "A «Blue Marble» de 2002, imagem da Terra montada pela NASA com dados do instrumento MODIS (imagem de arquivo; não mostra o satélite Terra)"
+   }
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "Nvidia mostra o computador de IA que a SpaceX quer pôr em órbita a partir de 2027: 72 processadores gráficos arrefecidos por radiadores no vácuo",
+   "estado": "Sistema apresentado pela Nvidia a 1 dez. · primeiros lançamentos previstos para 2027 · desempenho sem testes independentes",
+   "data": "2026-12-01",
+   "texto": [
+    "Os centros de dados no espaço já têm um «cérebro» apresentado. A Nvidia, a maior fabricante de chips para inteligência artificial (IA), revelou na terça-feira, 1 de dezembro, o Kyber Galaxy, um sistema de computação desenvolvido com a SpaceX para funcionar em órbita. Foi apresentado na conferência GTC da empresa, em Washington. A SpaceX quer instalá-lo nos satélites da Starmind, a rede de centros de dados em órbita que a reguladora norte-americana das comunicações autorizou na semana passada, com os primeiros lançamentos previstos para 2027.",
+    "O que é? Uma versão compacta, com um terço do tamanho, dos armários de servidores que a Nvidia vende para centros de dados em terra. Junta 72 processadores gráficos (GPU, os chips que fazem o trabalho pesado da IA) da nova geração Rubin e dezenas de processadores centrais. No espaço não há ar para levar o calor, por isso o sistema é arrefecido por líquido e o calor é libertado através de grandes painéis radiadores virados para o vácuo. A energia vem só de painéis solares.",
+    "O espaço também é hostil para os chips: a radiação pode trocar bits nos circuitos. A Nvidia diz que o sistema recupera desses erros e usa materiais que libertam poucos gases no vácuo. «O espaço vai tornar-se o sítio economicamente mais atrativo para pôr capacidade de computação», disse Elon Musk, dono da SpaceX, segundo o ITdaily.",
+    "Nem todos estão convencidos. Ainda não há testes independentes do desempenho prometido, e o arrefecimento em órbita continua a ser um grande obstáculo, nota o site The Next Platform, citado pelo ITdaily. Uma estimativa do Boston Consulting Group, citada na mesma análise, aponta para custos até três vezes maiores do que em terra. A Google também planeia lançar dois satélites de teste em 2027, no projeto Suncatcher."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Apresentação a 1 dez. na GTC, desenvolvimento com a SpaceX, base no Vera Rubin NVL72, 72 GPU Rubin, um terço do tamanho, arrefecimento por líquido com radiadores para o espaço, recuperação de erros causados pela radiação, materiais de baixa libertação de gases e lançamentos a partir de 2027 coincidem no SiliconANGLE e no ITdaily (2 dez.). Há uma diferença no número de processadores centrais: o ITdaily fala em 36 CPU Vera e o SiliconANGLE em 32 CPU personalizadas, por isso escrevemos «dezenas». O local (Washington), a energia solar, a citação de Musk, a ligação à Starmind, as reservas do The Next Platform, a estimativa do BCG e o projeto Suncatcher vêm do ITdaily; o SiliconANGLE indica 144 petaflops em FP32 e cita Ian Buck, da Nvidia («O espaço é a próxima fronteira da computação acelerada»). O comunicado da Nvidia e a notícia da CNBC não puderam ser abertos. A autorização da FCC para a Starmind foi notícia na edição de 26 nov.; a novidade é o hardware. Sem imagem: não se encontrou no Commons uma imagem adequada."
+   },
+   "fontes": [
+    {
+     "nome": "SiliconANGLE – «Nvidia introduces Kyber Galaxy computing system for AI satellites» (1 dez.)",
+     "url": "https://siliconangle.com/2026/12/01/nvidia-introduces-kyber-galaxy-computing-system-for-ai-satellites/"
+    },
+    {
+     "nome": "ITdaily – «Nvidia and SpaceX develop Kyber Galaxy for data centres in space» (2 dez.)",
+     "url": "https://itdaily.com/news/datacenter/nvidia-spacex-kyber-galaxy-space-data-centres/"
+    },
+    {
+     "nome": "CNBC – «Nvidia Kyber Galaxy space AI system to launch with SpaceX» (1 dez.) (citado)",
+     "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"
+    }
+   ]
+  }
+ ],
+ "cultura": [
+  {
+   "rubrica": "cinema",
+   "titulo": "«Neste Quarto – Carminho»: Ana Rocha de Sousa acompanha a fadista numa digressão pelo Japão, num documentário que dividiu a crítica",
+   "ficha": {
+    "Título": "Neste Quarto – Carminho (2026; Portugal), documentário",
+    "Realização": "Ana Rocha de Sousa, realizadora da longa-metragem «Listen»; direção de fotografia de Leandro Ferrão",
+    "Com": "Carminho, com participação do produtor japonês Kaz",
+    "Estreia em Portugal": "Quinta-feira, 19 de novembro de 2026; M/12; 93 minutos; segundo o Cinecartaz, hoje há sessões na UCI El Corte Inglés (Lisboa), na UCI Arrábida (Gaia) e na Casa do Cinema de Coimbra",
+    "Percurso": "Estreia no Doclisboa (secção Heart Beat) e exibição na 50.ª Mostra Internacional de Cinema de São Paulo, em outubro",
+    "Avaliação": "Crítica dividida: 8 em 10 na Magazine.HD; no Ípsilon, o crítico Luís Miguel Oliveira fala numa «desilusão»"
+   },
+   "texto": [
+    "Carminho foi ao Japão cantar fado e levou uma câmara atrás. «Neste Quarto – Carminho», documentário da realizadora portuguesa Ana Rocha de Sousa, estreou a 19 de novembro e ainda pode ser visto em Lisboa, Gaia e Coimbra. O filme segue a digressão que a fadista fez pelo Japão em 2024, com dez concertos em sete cidades. A crítica portuguesa não está de acordo: houve quem o achasse sensível e cuidado, e quem lhe chamasse uma desilusão.",
+    "A viagem serviu para apresentar o álbum «Portuguesa», e passou por cidades como Tóquio, Hiroxima e Osaca. Mais do que os concertos, o filme mostra o que está à volta deles: as viagens, os ensaios, os bastidores e a relação de Carminho com o filho, que a acompanhou. Um dos momentos centrais é o trabalho com o produtor japonês Kaz, que a ajuda a aprender uma canção de Hibari Misora, uma das grandes cantoras japonesas. Parte das imagens foi filmada em Hi8, uma câmara de vídeo caseira, pela própria Carminho, pela realizadora e pelo marido da fadista, João Pimenta Gomes.",
+    "Os pontos fortes, segundo a crítica da Magazine.HD, estão na naturalidade de Carminho, que aparece sem pose, longe do palco; na cumplicidade com Kaz; na discrição com que são filmados os momentos de família; e na elegância da fotografia, sobretudo na forma como capta a arquitetura e a luz do Japão. O crítico José Vieira Mendes nota ainda uma influência assumida de «Lost in Translation», de Sofia Coppola, e elogia o filme por fugir ao tom promocional: fala de pessoas, de música e da vontade de escutar, sem discursos nem bandeiras.",
+    "Os pontos fracos também aparecem na mesma crítica: algumas cenas contemplativas arrastam-se, as imagens em Hi8 têm, por vezes, demasiado grão, a montagem podia ter cortado momentos repetidos, e a proximidade entre a realizadora e a cantora tira distância crítica ao retrato. O Ípsilon foi mais duro e, segundo o resumo do Cinecartaz, considera o documentário uma desilusão, logo no título da crítica: «onde está Carminho?». Em resumo, segundo a apreciação que resulta das críticas consultadas: um retrato íntimo e bonito de ver para quem gosta da fadista, mas que nem todos acharam revelador."
+   ],
+   "fontes": [
+    {
+     "nome": "Cinecartaz (Público) – Neste Quarto – Carminho: ficha, sinopse, crítica e salas",
+     "url": "https://cinecartaz.publico.pt/filme/neste-quarto-carminho-416142"
+    },
+    {
+     "nome": "Magazine.HD – Crítica de «Neste Quarto – Carminho» (José Vieira Mendes, 17 nov.)",
+     "url": "https://www.magazine-hd.com/apps/wp/?p=801657"
+    },
+    {
+     "nome": "Magazine.HD – Neste Quarto – Carminho: ficha do filme",
+     "url": "https://www.magazine-hd.com/filme/neste-quarto-carminho"
+    },
+    {
+     "nome": "Magazine.HD – Estreias de 19 de novembro",
+     "url": "https://www.magazine-hd.com/apps/wp/?p=801869"
+    },
+    {
+     "nome": "Magazine.HD – «Carminho estreia documentário nos cinemas» (15 nov.)",
+     "url": "https://www.magazine-hd.com/apps/wp/carminho-estreia-documentario-cinemas-ana-rocha-sousa-listen/"
+    },
+    {
+     "nome": "Correio (Salvador) – Carminho e Ana Rocha de Sousa apresentam filme sobre digressão no Japão em São Paulo",
+     "url": "https://www.correio24horas.com.br/em-alta/carminho-e-ana-rocha-de-sousa-apresentam-filme-sobre-turne-no-japao-em-sao-paulo-1026"
+    }
+   ],
+   "nota": "Estreia a 19 nov., realizadora, M/12, sinopse e sessões de hoje (UCI El Corte Inglés, UCI Arrábida, Casa do Cinema de Coimbra) segundo o Cinecartaz, que também resume a crítica de Luís Miguel Oliveira no Ípsilon («Neste Quarto: onde está Carminho?») como uma «desilusão»; a crítica do Público (18 nov.) não pôde ser aberta, por isso não se detalham os argumentos. 93 minutos, digressão de outubro de 2024 com dez concertos em sete cidades e álbum «Portuguesa» segundo a Magazine.HD (ficha e artigo de 15 nov.). Osaca, filho, Kaz e Hibari Misora, Hi8 filmado por Carminho, pela realizadora e por João Pimenta Gomes, fotografia de Leandro Ferrão, Doclisboa (Heart Beat), São Paulo, influência de «Lost in Translation», pontos fortes e fracos e nota de 8/10 segundo a crítica de José Vieira Mendes na Magazine.HD. 50.ª Mostra de São Paulo e produtora Alecrim Vagabundo segundo o Correio. A lista de estreias do filmSPOT e a página do filme nos Cinemas NOS não puderam ser abertas. A apreciação resulta das críticas consultadas, não de visionamento próprio. A imagem é ilustrativa: não se encontrou nos resultados de pesquisa do Commons um ficheiro identificável de Carminho; usa-se «O Fado», de José Malhoa (1910, obra no domínio público), escolhida a partir dos resultados de pesquisa do Commons; a página do ficheiro não pôde ser aberta e a descrição resulta do nome do ficheiro e de conhecimento geral sobre a obra.",
+   "imagem": {
+    "commons": "Jose malhoa fado.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Pintura de um homem a tocar guitarra portuguesa, sentado, junto a uma mulher que o ouve, num interior modesto",
+    "legenda": "«O Fado», de José Malhoa (1910), obra no domínio público (imagem ilustrativa; não mostra Carminho nem o documentário)"
+   }
+  },
+  {
+   "rubrica": "artista",
+   "titulo": "Maria Callas nasceu há 103 anos: a soprano que devolveu o bel canto aos palcos e deixou em Lisboa uma «Traviata» que ainda hoje se ouve",
+   "ficha": {
+    "Nascimento e morte": "2 de dezembro de 1923, em Nova Iorque; 16 de setembro de 1977, em Paris, aos 53 anos",
+    "Nome de batismo": "Maria Cecilia Sophia Anna Kalogeropoulos, filha de emigrantes gregos",
+    "Área": "Música: canto lírico (soprano) e ópera",
+    "Papéis essenciais": "Norma (Bellini), Tosca (Puccini), Violetta em «La Traviata» (Verdi), Elvira em «I Puritani» (Bellini) e Medeia, no filme de Pasolini (1969)",
+    "Ligação a Portugal": "Cantou «La Traviata» no Teatro Nacional de São Carlos em março de 1958; a récita de 27 de março foi gravada pela Emissora Nacional e é conhecida como a «Traviata de Lisboa»",
+    "Atualidade": "103 anos do nascimento a 2 de dezembro; em Atenas, há desde 2023 um museu dedicado a ela, e o Museu Benaki mostrou entre maio e setembro de 2026 os figurinos do filme «Maria» (2024)"
+   },
+   "texto": [
+    "Faz hoje 103 anos que nasceu Maria Callas. A soprano nasceu em Nova Iorque a 2 de dezembro de 1923, filha de emigrantes gregos, e morreu em Paris em 1977, com 53 anos. Ficou conhecida como «La Divina». A voz poderosa e dramática e a forma de representar cada papel mudaram a ópera do século XX e trouxeram de volta aos palcos obras que quase ninguém cantava. E há um capítulo português: em 1958, cantou «La Traviata» no São Carlos, em Lisboa.",
+    "O nome de batismo era Maria Kalogeropoulos. Em 1937, a mãe levou-a, com a irmã, para Atenas, onde estudou no conservatório com a soprano espanhola Elvira de Hidalgo e se estreou como profissional, no início dos anos 40, no papel de Tosca. A grande porta abriu-se em Itália: em agosto de 1947, cantou «La Gioconda» na Arena de Verona, sob a direção do maestro Tullio Serafin, que se tornou o seu mentor. Em 1949, cantou na mesma semana duas óperas muito diferentes, «I Puritani», de Bellini, e «A Valquíria», de Wagner. No ano seguinte estreou-se no Scala de Milão, que viria a ser a sua casa nos anos 50.",
+    "O que a tornou única? Callas tinha uma voz capaz de papéis líricos e de passagens de grande agilidade, e tratava cada personagem como uma atriz. Com ela regressaram ao repertório as óperas do bel canto do século XIX, de Bellini e Donizetti, que exigem virtuosismo e emoção ao mesmo tempo. A «Norma», de Bellini, ficou como um dos seus papéis de referência. Em Lisboa, a 27 de março de 1958, foi Violetta, ao lado do tenor Alfredo Kraus, com o maestro Franco Ghione. A récita foi gravada pela Emissora Nacional, hoje Antena 2, e foi editada em disco várias vezes, por editoras como a EMI e a Warner.",
+    "A vida privada foi tão seguida como a carreira. Casou em 1949 com o industrial italiano Giovanni Battista Meneghini, que passou a ser o seu empresário, e deixou-o em 1959 pelo armador grego Aristóteles Onassis; a relação acabou em 1968, quando ele casou com Jacqueline Kennedy. A rivalidade com a soprano Renata Tebaldi encheu jornais. Cantou uma ópera completa pela última vez em 1965, uma «Tosca» em Londres, fez o filme «Medeia», de Pier Paolo Pasolini, deu aulas na Juilliard, em Nova Iorque, e despediu-se do público numa digressão com o tenor Giuseppe di Stefano, que terminou no Japão, em 1974. Morreu de ataque cardíaco em Paris; as cinzas foram espalhadas no mar Egeu. Desde 2023, Atenas tem um museu com mais de 1300 objetos dela."
+   ],
+   "fontes": [
+    {
+     "nome": "Encyclopaedia Britannica – Maria Callas",
+     "url": "https://www.britannica.com/EBchecked/topic/89851/Maria-Callas"
+    },
+    {
+     "nome": "EBSCO Research Starters – Maria Callas",
+     "url": "https://ebsco.com/research-starters/history/maria-callas"
+    },
+    {
+     "nome": "Antena 2 (RTP) – Centenário Maria Callas na Antena 2",
+     "url": "https://antena2.rtp.pt/?p=12478"
+    },
+    {
+     "nome": "Diário de Notícias – «Gravação de Maria Callas em Lisboa há 60 anos tem nova edição» (2018)",
+     "url": "https://www.dn.pt/artes/gravacao-de-maria-callas-em-lisboa-ha-60-anos-tem-nova-edicao-9108957.html"
+    },
+    {
+     "nome": "Asharq Al-Awsat – «Opera Diva Maria Callas Museum Opens in Athens on Centenary» (2023)",
+     "url": "https://english.aawsat.com/culture/4629121-opera-diva-maria-callas-museum-opens-athens-centenary"
+    },
+    {
+     "nome": "Polimoda – Exposição «Maria La Callas» no Museu Benaki (2026)",
+     "url": "https://www.polimoda.com/press-area/maria-la-callas-exhibition/"
+    }
+   ],
+   "nota": "Data e local de nascimento e morte, nome de batismo, ida para Atenas em 1937, Elvira de Hidalgo, estreia como Tosca (1942, segundo a Britannica; a Antena 2 refere relatos divergentes, 1937 ou 1941, por isso escreve-se «no início dos anos 40»), Verona em agosto de 1947, Serafin, Scala em 1950, bel canto (Bellini, Donizetti), casamento com Meneghini (1949), Onassis (1959–1968), «Medeia» (1969) e digressão de 1973–74 segundo a Britannica. A Britannica dá 1964 como ano da última ópera; a Antena 2 precisa a última ópera completa a 5 de julho de 1965, uma «Tosca» em Londres, data que se seguiu. «I Puritani» e «A Valquíria» na mesma semana (1949), rivalidade com Tebaldi, papéis principais, Juilliard (1971–72), último concerto em Sapporo (11 nov. 1974), ataque cardíaco e cinzas no Egeu segundo a Antena 2. Pasolini e Juilliard confirmados pela EBSCO. Récita de Lisboa a 27 de março de 1958, Alfredo Kraus, Franco Ghione, gravação da Emissora Nacional e edições EMI, Myto e Warner segundo o DN. Museu de Atenas (aberto a 26 out. 2023, mais de 1300 objetos) segundo o Asharq Al-Awsat; exposição de 18 figurinos do filme «Maria» no Museu Benaki (27 mai.–13 set. 2026) segundo a Polimoda. O cognome «La Divina» é conhecimento geral. Não se encontrou exposição de Callas a decorrer agora. As páginas da Wikipedia não puderam ser abertas. A imagem foi escolhida a partir dos resultados de pesquisa do Commons; a página do ficheiro não pôde ser aberta e a descrição resulta do nome do ficheiro.",
+   "imagem": {
+    "commons": "Maria Callas 1958.jpg",
+    "tipo": "arquivo",
+    "alt": "Retrato fotográfico da soprano Maria Callas",
+    "legenda": "Maria Callas numa fotografia de 1958, o ano em que cantou «La Traviata» em Lisboa (imagem de arquivo)"
+   }
+  },
+  {
+   "rubrica": "sabias",
+   "titulo": "Sabias que os saltos altos foram inventados para homens, e para andar a cavalo?",
+   "texto": [
+    "Antes de serem moda feminina, os saltos altos eram calçado de cavaleiros. Durante séculos, no Médio Oriente, os homens que montavam a cavalo usavam sapatos com salto, porque o salto prendia o pé no estribo e dava firmeza a quem disparava flechas em cima do animal. A historiadora Elizabeth Semmelhack, curadora do Bata Shoe Museum, um museu do calçado em Toronto, no Canadá, encontra este uso na Pérsia, o atual Irão, pelo menos desde o século X.",
+    "Como chegaram à Europa? Pela diplomacia. No fim do século XVI, o xá Abas I da Pérsia tinha uma das maiores cavalarias do mundo e procurava aliados contra o Império Otomano. Em 1599, enviou a primeira missão diplomática persa à Europa. A moda persa entusiasmou os aristocratas europeus, que adotaram os sapatos de salto para parecerem mais viris. E quando as classes mais baixas começaram a imitá-los, os nobres subiram ainda mais os saltos. Ou seja: o salto alto nasceu como sinal de estatuto, precisamente por não ser prático.",
+    "O cliente mais famoso foi Luís XIV de França. Media cerca de 1,63 metros e ganhava uns 10 centímetros com os saltos, quase sempre vermelhos, uma tinta cara. Nos anos 1670, decretou que só os membros da corte podiam usar saltos vermelhos. No célebre retrato pintado por Hyacinthe Rigaud em 1701, lá estão eles. Em Inglaterra, Carlos II, com mais de 1,85 metros, também posou de saltos vermelhos no retrato da coroação, em 1661.",
+    "As mulheres só entraram nesta história nos anos 1630, quando uma moda de inspiração masculina as levou a cortar o cabelo, a usar dragonas e a calçar saltos. No fim do século XVII, os saltos dos homens começaram a ficar mais baixos e largos, e os das mulheres mais finos. Com o Iluminismo, que valorizava a razão e a utilidade, os homens passaram a vestir-se de forma mais sóbria, e por volta de 1740 tinham abandonado de vez os saltos. Da próxima vez que vires uns stilettos numa montra, já sabes: os primeiros donos eram guerreiros a cavalo."
+   ],
+   "fontes": [
+    {
+     "nome": "Quartz – «It's Enlightenment philosophy's fault that women wear high heels instead of men»",
+     "url": "https://qz.com/quartzy/1317090/its-enlightenment-philosophys-fault-that-women-wear-high-heels-instead-of-men"
+    },
+    {
+     "nome": "MyJoyOnline – «Why did men stop wearing high heels?» (2013)",
+     "url": "https://www.myjoyonline.com/why-did-men-stop-wearing-high-heels/"
+    },
+    {
+     "nome": "Mental Floss – «Where Did High Heels Come From?» (Caisey Robertson, 2013)",
+     "url": "https://www.mentalfloss.com/culture/fashion-beauty/where-did-high-heels-come"
+    }
+   ],
+   "nota": "Origem persa ligada a cavaleiros e arqueiros e ao estribo, Semmelhack e o Bata Shoe Museum (Toronto) segundo as três fontes; «pelo menos desde o século X» e o Iluminismo segundo o Quartz, que cita Semmelhack. Abas I, cavalaria, aliança contra os otomanos, missão diplomática de 1599, aristocratas que procuravam parecer viris, subida dos saltos quando as classes baixas os imitaram, Luís XIV (1,63 m, cerca de 10 cm de salto, saltos vermelhos), decreto dos anos 1670, Carlos II (retrato de 1661, mais de 1,85 m), mulheres nos anos 1630, divergência no fim do século XVII e abandono por volta de 1740 segundo o texto publicado no MyJoyOnline (republicação de 2013, sem autor identificado; parece corresponder a um artigo da BBC, o que não se confirmou). A cor cara do vermelho, o decreto dos anos 1670, o retrato de 1701 e o ano de 1740 confirmados pela Mental Floss. O retrato de Rigaud é uma obra no domínio público; a imagem foi escolhida a partir dos resultados de pesquisa do Commons; a página do ficheiro não pôde ser aberta e a descrição resulta do nome do ficheiro e de conhecimento geral sobre a obra (original no Louvre).",
+   "imagem": {
+    "commons": "Portrait of Louis XIV of France in Coronation Robes (by Hyacinthe Rigaud) - Louvre Museum.jpg",
+    "tipo": "obra",
+    "alt": "Retrato de corpo inteiro do rei Luís XIV com o manto da coroação, de arminho e azul com flores-de-lis, meias brancas e sapatos de salto vermelho",
+    "legenda": "Luís XIV com o manto da coroação, retratado por Hyacinthe Rigaud em 1701: repare-se nos saltos vermelhos (obra em domínio público)"
+   }
+  },
+  {
+   "rubrica": "movimento",
+   "titulo": "Underdogs: a plataforma de arte urbana nascida com Vhils que leva a cultura da rua para um armazém de Marvila, e de lá para a cidade",
+   "ficha": {
+    "Origem": "2010, em Lisboa, como plataforma de arte impulsionada pelo artista Vhils; instalada desde 2013 no Armazém 56 da Rua Fernando Palha, em Braço de Prata (Marvila)",
+    "Onde": "Galeria Underdogs, Rua Fernando Palha, 56, Lisboa; de terça a sábado, das 14h às 19h, entrada livre",
+    "Área": "Arte contemporânea de inspiração urbana: galeria, programa de arte pública, edições de artista a preços acessíveis e projetos por encomenda",
+    "Participantes": "Diretora e curadora: a francesa Pauline Foessel; artistas como Wasted Rita, Aka Corleone, Mário Belém, Tamara Alves, Ana Malta, Add Fuel, PichiAvo, Shepard Fairey, Faile e Paul Insect",
+    "Atualidade": "Exposição «Ser Vivo», de Pantónio, inaugurada a 6 de novembro, até 31 de dezembro; 17 obras do acervo da galeria expostas durante seis meses no Dils Club, em Lisboa, desde outubro"
+   },
+   "texto": [
+    "A arte urbana também tem uma casa com paredes. A Underdogs nasceu em Lisboa em 2010, como uma plataforma de arte impulsionada por Vhils, o artista português conhecido pelos retratos escavados nas paredes. Desde 2013, tem uma galeria num antigo armazém de Marvila, na zona oriental da cidade, onde mostra artistas portugueses e estrangeiros ligados à cultura visual da rua. Até 31 de dezembro, expõe «Ser Vivo», de Pantónio, conhecido pelas criaturas azuis em movimento.",
+    "A ideia é abrir espaço, no meio da arte contemporânea, para quem vem do graffiti, do muralismo e do design gráfico, e pô-los em contacto com o público, a crítica e os colecionadores. A Underdogs trabalha em três frentes: a galeria, um programa de arte pública e a edição de obras originais a preços acessíveis, além de projetos por encomenda. Durante anos, cada artista que expunha na galeria deixava também uma obra na rua. Em 2019, o administrador-geral, Raul Carvalho, dizia à Time Out que não queriam perder o «ADN de impulsionar artistas emergentes».",
+    "Por lá passaram nomes portugueses como Wasted Rita, Aka Corleone, Mário Belém, Tamara Alves e Add Fuel, e estrangeiros como o norte-americano Shepard Fairey, autor do cartaz «Hope» de Barack Obama, os espanhóis PichiAvo, o coletivo Faile e o britânico Paul Insect, que fez ali, em 2025, a primeira exposição individual em Portugal. Em 2023, a galeria organizou com a promotora Everything is New a «Urban [R]Evolution», uma grande exposição sobre a história da arte urbana na Cordoaria Nacional, com curadoria de Pedro Alonzo e da diretora da Underdogs, a francesa Pauline Foessel.",
+    "Porque é que isto importa? Porque a Underdogs ajudou a tirar a arte urbana da margem sem a afastar da rua, e continua a experimentar formatos. Em 2026, abriu o ano com uma exposição do músico Dino D'Santiago, transformou a galeria em atelier aberto ao público com cinco artistas em residência, na primavera, e mostrou até outubro o resultado de dois anos de residência da pintora Ana Malta. Em outubro, levou ainda 17 obras do acervo para os escritórios de um clube empresarial em Lisboa. A entrada na galeria é livre, de terça a sábado à tarde."
+   ],
+   "fontes": [
+    {
+     "nome": "Time Out Lisboa – Galeria Underdogs",
+     "url": "https://www.timeout.pt/lisboa/pt/arte/galeria-underdogs"
+    },
+    {
+     "nome": "ArtRabbit – Opening: Pantónio (Underdogs Gallery, 6 nov. 2026)",
+     "url": "https://www.artrabbit.com/events/opening-artist-pantónio"
+    },
+    {
+     "nome": "arteinformado – Underdogs",
+     "url": "https://www.arteinformado.com/guia/o/underdogs-119317"
+    },
+    {
+     "nome": "Underdogs – About",
+     "url": "https://www.under-dogs.net/pages/about"
+    },
+    {
+     "nome": "Lisboa Secreta – Underdogs",
+     "url": "https://lisboasecreta.co/underdogs/"
+    },
+    {
+     "nome": "Observador – «Urban [R]Evolution: a história da arte urbana mostra-se na Cordoaria Nacional» (2023)",
+     "url": "https://observador.pt/especiais/urban-revolution-a-historia-da-arte-urbana-mostra-se-na-cordoaria-nacional/"
+    },
+    {
+     "nome": "Time Out Lisboa – «Underdogs leva loja do Cais para Marvila e inaugura novo espaço de projectos experimentais» (2019)",
+     "url": "https://www.timeout.pt/lisboa/pt/noticias/underdogs-leva-loja-do-cais-para-marvila-e-inaugura-novo-espaco-de-projectos-experimentais-061919"
+    },
+    {
+     "nome": "Time Out Lisboa – «De galeria a estúdio: Underdogs recebe cinco artistas em residências abertas ao público» (abr. 2026)",
+     "url": "https://www.timeout.pt/lisboa/pt/noticias/de-galeria-a-estudio-underdogs-recebe-cinco-artistas-em-residencias-abertas-ao-publico-041526"
+    },
+    {
+     "nome": "Time Out Lisboa – «Troca o Passo», de Ana Malta, na Underdogs (2026)",
+     "url": "https://www.timeout.pt/lisboa/pt/arte/troca-o-passo"
+    },
+    {
+     "nome": "Time Out Lisboa – «Underdogs inaugura primeira exposição de Paul Insect em Portugal» (2025)",
+     "url": "https://www.timeout.pt/lisboa/pt/noticias/underdogs-inaugura-primeira-exposicao-de-paul-insect-em-portugal-082625"
+    },
+    {
+     "nome": "Trendy – «Dils Club recebe dezassete obras da Underdogs» (out. 2026)",
+     "url": "https://trendy.pt/2026/10/dils-club-recebe-dezassete-obras-da-underdogs/"
+    },
+    {
+     "nome": "Meer – Underdogs (lista de exposições)",
+     "url": "https://www.meer.com/underdogs-lisbon/pt"
+    }
+   ],
+   "nota": "Criação em 2010 e consolidação em 2013 segundo o site da Underdogs e o arteinformado, que dá também a missão, as três áreas, a morada do Armazém 56 e Pauline Foessel como diretora. Papel de Vhils («impulsionou e curou» o projeto) e instalação em Marvila em 2013 segundo a Lisboa Secreta, que nomeia Wasted Rita, Aka Corleone, Mário Belém, Shepard Fairey e Sainer; o Observador chama-lhe «a galeria de Vhils»; não se encontrou fonte que liste formalmente os fundadores. «Ser Vivo», de Pantónio, até 31 dez. segundo a Time Out; inauguração a 6 nov. e as «criaturas azuis» segundo a ArtRabbit. Obra deixada na rua por cada artista e citação de Raul Carvalho segundo a Time Out (2019). Urban [R]Evolution (Cordoaria, 2023, Everything is New, curadoria de Pedro Alonzo e Pauline Foessel) segundo o Observador. Exposições de 2026 (Dino D'Santiago, Faile, Manuela Pimentel) e de 2025 (Tamara Alves, Add Fuel e PichiAvo, Paul Insect) segundo a Meer e a Time Out; residências de abril–maio segundo a Time Out (abr. 2026); «Troca o Passo», de Ana Malta, até 24 out., segundo a Time Out; 17 obras no Dils Club durante seis meses segundo a Trendy (que dá 14 e 15 de outubro como datas de abertura). O cartaz «Hope» de Shepard Fairey e a técnica de Vhils são conhecimento geral. O horário segue a Time Out de 2026 e a ArtRabbit (14h–19h); a página geral da Time Out indica 12h–19h, o que não se confirmou. A imagem é ilustrativa: evitaram-se murais e obras protegidas; usa-se uma fotografia de Marvila escolhida a partir dos resultados de pesquisa do Commons; a página do ficheiro não pôde ser aberta e o conteúdo exato da fotografia não foi verificado.",
+   "imagem": {
+    "commons": "Marvila (34832992532) (cropped).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Vista de Marvila, na zona oriental de Lisboa",
+    "legenda": "Marvila, na zona oriental de Lisboa, onde fica a galeria Underdogs (imagem ilustrativa; não mostra a galeria nem obras expostas)"
+   }
+  }
+ ],
+ "agenda_aviso": "Deslocações: segundo a Metro do Porto (notícia de 27 de novembro, a mais recente encontrada hoje), a greve dos maquinistas convocada pelo SMAQ (Sindicato Nacional dos Maquinistas dos Caminhos de Ferro Portugueses) prolonga-se até sexta, 4 de dezembro, com impacto «ligeiro» e serviço próximo do habitual; segundo o Porto Secreto, a greve incide agora só sobre o trabalho suplementar e os turnos mais longos, e podem ocorrer alterações pontuais, sobretudo nas horas de ponta. Na quarta, 2, na quinta, 3, e na sexta, 4, a Linha Amarela (D) passa a cada 5 minutos das 07:00 às 10:00 e a cada 6 das 16:00 às 20:00; a Azul (A) a cada 12 minutos das 07:00 às 10:00 e a cada 15 das 10:00 às 22:00; a Laranja (F) a cada 12 minutos das 07:00 às 10:00 e a cada 15 até às 20:00; a Vermelha (B) e a Verde (C) a cada 15 minutos nas horas de ponta; e a Violeta (E, aeroporto) a cada 30 minutos. Segundo a Metro, os horários voltam à normalidade depois de dia 4; a notícia não detalha o sábado, 5. Hoje, quarta, 2, há greve nacional de 24 horas da função pública convocada pela FESINAP (Federação Nacional de Sindicatos Independentes da Administração Pública), que abrange a administração central, regional e local, o SNS, limpeza e cantinas: hospitais, centros de saúde, escolas, tribunais e serviços municipais podem ser afetados; há serviços mínimos nas unidades locais de saúde, institutos de oncologia e tribunais (HR Portugal e Simula, que não referem efeitos nos transportes). A FENPROF tem também pré-avisos de greve de professores de 2 a 5 de dezembro, limitados a atividades identificadas, como horas extraordinárias (Simula). STCP: não foi encontrada nenhuma greve anunciada para estes dias. CP: a greve dos maquinistas de 23 a 27 de novembro terminou e não foi encontrado novo pré-aviso; segundo o Transito Agora (que agrega avisos da CP), não há greves nos próximos sete dias, mas nos Urbanos do Porto a Linha do Marco tem transbordo rodoviário de 1 a 5 de dezembro e há mudanças de plataforma nas linhas de Aveiro, Braga e Leixões até 6 de dezembro (não confirmado diretamente em cp.pt). Fontes consultadas hoje: a notícia da Metro do Porto sobre a greve; o artigo do Porto Secreto sobre o metro na primeira semana de dezembro; os artigos da HR Portugal e da Simula sobre as greves de dezembro; a página de avisos da CP do Transito Agora; a agenda da Casa da Música e as páginas de «Boulez e Zappa», «Vozes da Rádio – 35 anos», «Pijamas de Natal» e «A nona de Mahler»; a agenda de Serralves e a página do Mercado de Natal; as páginas de «Panda Bear & Sonic Boom» (Teatro Municipal do Porto) e versões espelho das de «L'amour du risque» e «When I Saw the Sea»; os horários e o preçário do Planetário do Porto; na Agenda Porto, a página inicial em inglês, o ciclo «Programação de Natal do Porto» e as páginas de «Rock School Porto», «Beat Raíz», «Coros pela cidade», «NAPA», «C.O.R.E.T.O.», «Natal em Movimento» e «Pai Natal no Bolhão»; as páginas da Time Out Porto sobre o «Auto da Barca do Inferno», «When I Saw the Sea», o Mercado de Natal da Batalha e o de Serralves; e a CH Magazine sobre o «Auto da Barca do Inferno». Não foi possível abrir: a página e a bilheteira do TNSJ (sessões do «Auto da Barca do Inferno» só confirmadas na Time Out; os preços divergem entre a Time Out e a CH Magazine), as páginas oficiais diretas (não espelho) de «L'amour du risque» e «When I Saw the Sea», as páginas da Agenda Porto em inglês de vários eventos, o site do Coliseu, o do Hard Club e o do Maus Hábitos (a Agenda Porto lista «City of the Sun» no Hard Club a 2, e «Mães Solteiras», «Fogo Fogo» e «Baile do Tuim» no Maus Hábitos a 3 e 4, sem hora nem preço), e a página da JN sobre possíveis novas greves na CP. Também no sábado, 5, a Agenda Porto anuncia, gratuitos, «Pai Natal no Bolhão» (11:00–13:00), «C.O.R.E.T.O.» (11:00, Largo do Amor de Perdição; 16:00, Bolhão) e a parada «Natal em Movimento» (17:00); o Planetário tem sessões às 15:00 («Vitor e Sofia vão à Lua») e às 16:00 («Buracos Negros Supermassivos»); e o «Auto da Barca do Inferno» tem récita às 19:00 e «When I Saw the Sea» às 19:30. Não foi encontrada informação de esgotado em nenhum dos eventos. Onde se lê «Por confirmar» ou falta um dado, ele não estava na fonte.",
+ "agenda": [
+  {
+   "dia": "2026-12-02",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal da Praça da Batalha",
+     "descricao": "O mercado organizado desde 2018 pelo Mercado da Alegria volta à Batalha com bancas de artesanato, roupa, bijutaria, brinquedos, comida e bebida.",
+     "horario": "A partir das 10:00 (hora de fecho por confirmar)",
+     "tipo": "Natal / Mercado (gratuito)",
+     "local": "Praça da Batalha, Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Abertura às 10:00, funcionamento até 27 de dezembro e entrada livre reconfirmados hoje na página da Time Out Porto (o calendário da página salta o dia 5); a Agenda Porto lista o «Mercado da Alegria (Batalha)» de 2 a 26 de dezembro, gratuito e sem horário. Hora de fecho não indicada em nenhuma das fontes. Ligação da Time Out por não ter sido encontrada página do organizador. Evento repetido da edição de ontem."
+    },
+    {
+     "nome": "Sessão de planetário à escolha do público",
+     "descricao": "Ao fim da tarde dos dias úteis, o Planetário do Porto abre a cúpula ao público geral numa sessão cujo filme é escolhido pelos primeiros visitantes a chegar.",
+     "horario": "16:00",
+     "tipo": "Família / Ciência",
+     "local": "Planetário do Porto – Centro Ciência Viva, Rua das Estrelas, s/n, 4150-762 Porto",
+     "preco": "6,60 € (adulto); 4,40 € (3–17 anos e maiores de 65); 15,40 € (família); grátis até aos 2 anos",
+     "url": "https://www.planetario.up.pt/pt/planear/horarios",
+     "ligacao": "Planetário do Porto",
+     "nota": "Sessão das 16:00 de quarta, 2 reconfirmada hoje no calendário da página de horários (das 10:00 às 16:00 há sessões para escolas); preços reconfirmados hoje no preçário (30% de desconto com cartão U. Porto ou Porto. card e 10% com bilhete de comboio da CP, não acumuláveis nem válidos no bilhete de família). Bilheteira: 226 089 800. Duração não indicada. Evento repetido das edições anteriores."
+    },
+    {
+     "nome": "Rock School Porto – concerto de Natal",
+     "descricao": "Espetáculo em duas partes: primeiro, bandas de alunos tocam pop e rock ao vivo; depois, um coro apresenta um momento dedicado ao Natal.",
+     "horario": "18:30",
+     "tipo": "Natal / Música (gratuito)",
+     "local": "Largo do Amor de Perdição (Campo dos Mártires da Pátria), Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.agenda-porto.pt/evento/0212-rock-school-porto/",
+     "ligacao": "Agenda Porto",
+     "nota": "Data, hora, local, entrada livre e duração (cerca de 60 minutos) reconfirmados hoje na página do evento e no ciclo «Programação de Natal do Porto» da Agenda Porto, com sala de regulação sensorial e espaço de brincadeira para crianças, ambos gratuitos. À mesma hora e no mesmo largo está anunciado o Rancho Folclórico do Porto («Ranchos pela Cidade»). Ao ar livre: pode depender do tempo. Evento repetido das edições anteriores."
+    },
+    {
+     "nome": "«Auto da Barca do Inferno», de Gil Vicente, encenação de Marta Pazos",
+     "descricao": "Mortas, as personagens chegam a um cais onde um Anjo e um Diabo decidem quem segue para o Paraíso e quem vai para o Inferno; a peça de Gil Vicente volta ao palco numa versão colorida, entre teatro, dança e artes visuais, em coprodução com o Centro Dramático Galego.",
+     "horario": "19:00",
+     "tipo": "Teatro",
+     "local": "Teatro Nacional São João, Praça da Batalha, 4000-101 Porto",
+     "preco": "Por confirmar (10 € a 24 € e camarotes a 40 €, segundo a CH Magazine; 7 € a 16,80 €, segundo a Time Out Porto)",
+     "url": "https://www.tnsj.pt/pt/espetaculos/7266/auto-da-barca-do-inferno/",
+     "ligacao": "TNSJ",
+     "nota": "Sessão de quarta, 2 às 19:00 reconfirmada hoje só na página da Time Out Porto (sessões de 2 a 13 de dezembro). Os preços divergem entre a Time Out e a CH Magazine, que indica também M/14, cerca de 90 minutos e legendas em inglês; sessões com audiodescrição e Língua Gestual Portuguesa a 10, 12 e 13 de dezembro. Não foi possível confirmar na página nem na bilheteira do TNSJ (a ligação é a das edições anteriores e não foi verificada hoje); lotação por confirmar. Evento repetido das edições anteriores."
+    },
+    {
+     "nome": "«Boulez e Zappa» – Remix Ensemble Casa da Música",
+     "descricao": "O Remix Ensemble, dirigido por Susanne Blumenthal e com a soprano Christina Bock, junta «Le marteau sans maître», de Pierre Boulez, e «The Perfect Stranger», de Frank Zappa.",
+     "horario": "19:30",
+     "tipo": "Música",
+     "local": "Casa da Música (Sala Suggia), Av. da Boavista, 604-610, 4149-071 Porto",
+     "preco": "22 € a 26 €",
+     "url": "https://casadamusica.com/event/boulez-e-zappa/?selected_session=44156",
+     "ligacao": "Casa da Música",
+     "nota": "M/6. Data, hora, sala, intérpretes, programa e preços (26 € nas filas A–K, 24 € nas L–U, 22 € nas UU–YY; 25% de desconto para Amigos e, nas filas L–YY, descontos para jovens até 30 anos, estudantes universitários, professores e estudantes de música, maiores de 65 e cartão BPI) reconfirmados hoje na página do concerto e na agenda da Casa da Música, sem indicação de esgotado. Duração não indicada. Evento repetido das edições anteriores."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-03",
+   "eventos": [
+    {
+     "nome": "Compagnie Bakélite: «L'amour du risque»",
+     "descricao": "Um bailado de robôs aspiradores: um homem espera um jantar romântico à luz das velas, mas o serviço automático, gerido por inteligência artificial, descamba e as máquinas parecem ganhar vontade própria.",
+     "horario": "10:30 e 14:30",
+     "tipo": "Teatro / Família",
+     "local": "Teatro Rivoli, Praça D. João I, 4000-295 Porto (Pequeno Auditório)",
+     "preco": "2,50 €",
+     "url": "https://www.teatromunicipaldoporto.pt/en/programa/compagnie-bak-lite-l-amour-du-risque-amor-ao-risco/",
+     "ligacao": "Teatro Municipal do Porto",
+     "nota": "M/6, 30 minutos, sem texto, acessível a cadeiras de rodas. Sessões (3 às 10:30 e 14:30; 4 às 10:30; 5 às 16:00), sala e preço reconfirmados hoje numa versão espelho da página do Teatro Municipal do Porto (bilhetes na BOL), sem indicação de esgotado; a Agenda Porto lista o espetáculo de 3 a 5. As sessões de dia de semana podem ter muitas escolas: no sábado, 5, há sessão às 16:00. Evento repetido das edições anteriores."
+    },
+    {
+     "nome": "Sessão de planetário à escolha do público",
+     "descricao": "Ao fim da tarde dos dias úteis, o Planetário do Porto abre a cúpula ao público geral numa sessão cujo filme é escolhido pelos primeiros visitantes a chegar.",
+     "horario": "16:00",
+     "tipo": "Família / Ciência",
+     "local": "Planetário do Porto – Centro Ciência Viva, Rua das Estrelas, s/n, 4150-762 Porto",
+     "preco": "6,60 € (adulto); 4,40 € (3–17 anos e maiores de 65); 15,40 € (família); grátis até aos 2 anos",
+     "url": "https://www.planetario.up.pt/pt/planear/horarios",
+     "ligacao": "Planetário do Porto",
+     "nota": "Sessão das 16:00 de quinta, 3 reconfirmada hoje no calendário da página de horários (das 10:00 às 16:00 há sessões para escolas); preços reconfirmados hoje no preçário (30% de desconto com cartão U. Porto ou Porto. card e 10% com bilhete de comboio da CP, não acumuláveis nem válidos no bilhete de família). Bilheteira: 226 089 800. Duração não indicada. Evento repetido das edições anteriores."
+    },
+    {
+     "nome": "«Beat Raíz», pelo Balleteatro",
+     "descricao": "Dança urbana contemporânea a partir das raízes culturais portuguesas, a ligar tradição e presente, o coletivo e o individual.",
+     "horario": "18:30",
+     "tipo": "Natal / Dança (gratuito)",
+     "local": "Largo do Amor de Perdição (Campo dos Mártires da Pátria), Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.agenda-porto.pt/evento/0312-beat-raiz/",
+     "ligacao": "Agenda Porto",
+     "nota": "Data, hora, local e entrada livre reconfirmados hoje na página do evento e no ciclo «Programação de Natal do Porto» da Agenda Porto, com sala de regulação sensorial e espaço de brincadeira para crianças, ambos gratuitos. À mesma hora e no mesmo largo atua o Rancho Folclórico de Paranhos. Repete na sexta, 4, à mesma hora. Duração não indicada. Ao ar livre: pode depender do tempo. Evento repetido das edições anteriores."
+    },
+    {
+     "nome": "«Auto da Barca do Inferno», de Gil Vicente, encenação de Marta Pazos",
+     "descricao": "Mortas, as personagens chegam a um cais onde um Anjo e um Diabo decidem quem segue para o Paraíso e quem vai para o Inferno; a peça de Gil Vicente volta ao palco numa versão colorida, entre teatro, dança e artes visuais, em coprodução com o Centro Dramático Galego.",
+     "horario": "19:00",
+     "tipo": "Teatro",
+     "local": "Teatro Nacional São João, Praça da Batalha, 4000-101 Porto",
+     "preco": "Por confirmar (10 € a 24 € e camarotes a 40 €, segundo a CH Magazine; 7 € a 16,80 €, segundo a Time Out Porto)",
+     "url": "https://www.tnsj.pt/pt/espetaculos/7266/auto-da-barca-do-inferno/",
+     "ligacao": "TNSJ",
+     "nota": "Sessão de quinta, 3 às 19:00 reconfirmada hoje só na página da Time Out Porto (sessões de 2 a 13 de dezembro). Os preços divergem entre a Time Out e a CH Magazine, que indica também M/14, cerca de 90 minutos e legendas em inglês; sessões com audiodescrição e Língua Gestual Portuguesa a 10, 12 e 13 de dezembro. Não foi possível confirmar na página nem na bilheteira do TNSJ (a ligação é a das edições anteriores e não foi verificada hoje); lotação por confirmar. Evento repetido das edições anteriores."
+    },
+    {
+     "nome": "Panda Bear & Sonic Boom: «A ? of WHEN»",
+     "descricao": "O duo apresenta o segundo álbum a meias: dez canções com loops de harpa, steel drums, pedal steel e ecos de mariachi, sobre o cansaço digital, a confusão política e a ansiedade ecológica, mas com espírito otimista.",
+     "horario": "21:30",
+     "tipo": "Música",
+     "local": "Teatro Rivoli, Praça D. João I, 4000-295 Porto (Grande Auditório)",
+     "preco": "12 €",
+     "url": "https://teatromunicipaldoporto.pt/en/programa/panda-bear-sonic-boom-a-of-when/",
+     "ligacao": "Teatro Municipal do Porto",
+     "nota": "M/6, 1 hora. Data, hora, sala e preço reconfirmados hoje na página do Teatro Municipal do Porto (bilhetes na BOL), sem indicação de esgotado. Evento repetido das edições anteriores."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-04",
+   "eventos": [
+    {
+     "nome": "Sessão de planetário à escolha do público",
+     "descricao": "Ao fim da tarde dos dias úteis, o Planetário do Porto abre a cúpula ao público geral numa sessão cujo filme é escolhido pelos primeiros visitantes a chegar.",
+     "horario": "16:00",
+     "tipo": "Família / Ciência",
+     "local": "Planetário do Porto – Centro Ciência Viva, Rua das Estrelas, s/n, 4150-762 Porto",
+     "preco": "6,60 € (adulto); 4,40 € (3–17 anos e maiores de 65); 15,40 € (família); grátis até aos 2 anos",
+     "url": "https://www.planetario.up.pt/pt/planear/horarios",
+     "ligacao": "Planetário do Porto",
+     "nota": "Sessão das 16:00 de sexta, 4 reconfirmada hoje no calendário da página de horários (das 10:00 às 16:00 há sessões para escolas); preços reconfirmados hoje no preçário (30% de desconto com cartão U. Porto ou Porto. card e 10% com bilhete de comboio da CP, não acumuláveis nem válidos no bilhete de família). Bilheteira: 226 089 800. Duração não indicada. Evento repetido das edições anteriores."
+    },
+    {
+     "nome": "ProVocal Ensemble – «Coros pela cidade» no Mercado de Natal",
+     "descricao": "Concerto de Natal que mistura música sacra, obras de compositores contemporâneos e clássicos da época, no meio das bancas do IX Mercado de Natal da Batalha.",
+     "horario": "18:00",
+     "tipo": "Natal / Música (gratuito)",
+     "local": "Praça da Batalha, Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.agenda-porto.pt/evento/0412-coros-pela-cidade/",
+     "ligacao": "Agenda Porto",
+     "nota": "Data, hora, local e entrada livre reconfirmados hoje na página do evento e no ciclo «Programação de Natal do Porto» da Agenda Porto. Duração não indicada. Ao ar livre: pode depender do tempo. Evento repetido da edição de ontem."
+    },
+    {
+     "nome": "Ali Chahrour: «When I Saw the Sea»",
+     "descricao": "Três mulheres dão voz às muitas trabalhadoras domésticas migrantes no Líbano e ao sistema Kafala que as prende, num espetáculo de movimento e música que oscila entre a exploração e a liberdade, o luto e a celebração da vida.",
+     "horario": "19:30",
+     "tipo": "Dança / Teatro",
+     "local": "Teatro Campo Alegre (Auditório), Rua das Estrelas, 4150-762 Porto",
+     "preco": "9 €",
+     "url": "https://www.teatromunicipaldoporto.pt/en/programa/ali-charour-when-i-saw-the-sea-962/",
+     "ligacao": "Teatro Municipal do Porto",
+     "nota": "M/12, 1h10. Falado em árabe, amárico e inglês, com legendas em português e inglês; aviso de sons intensos. Sessões de sexta, 4, e sábado, 5, às 19:30, sala e preço confirmados hoje numa versão espelho da página do Teatro Municipal do Porto (bilhetes na BOL) e na Time Out Porto, sem indicação de esgotado."
+    },
+    {
+     "nome": "«Auto da Barca do Inferno», de Gil Vicente, encenação de Marta Pazos",
+     "descricao": "Mortas, as personagens chegam a um cais onde um Anjo e um Diabo decidem quem segue para o Paraíso e quem vai para o Inferno; a peça de Gil Vicente volta ao palco numa versão colorida, entre teatro, dança e artes visuais, em coprodução com o Centro Dramático Galego.",
+     "horario": "21:00",
+     "tipo": "Teatro",
+     "local": "Teatro Nacional São João, Praça da Batalha, 4000-101 Porto",
+     "preco": "Por confirmar (10 € a 24 € e camarotes a 40 €, segundo a CH Magazine; 7 € a 16,80 €, segundo a Time Out Porto)",
+     "url": "https://www.tnsj.pt/pt/espetaculos/7266/auto-da-barca-do-inferno/",
+     "ligacao": "TNSJ",
+     "nota": "Sessão de sexta, 4 às 21:00 reconfirmada hoje só na página da Time Out Porto (sessões de 2 a 13 de dezembro). Os preços divergem entre a Time Out e a CH Magazine, que indica também M/14, cerca de 90 minutos e legendas em inglês; sessões com audiodescrição e Língua Gestual Portuguesa a 10, 12 e 13 de dezembro. Não foi possível confirmar na página nem na bilheteira do TNSJ (a ligação é a das edições anteriores e não foi verificada hoje); lotação por confirmar. Evento repetido das edições anteriores."
+    },
+    {
+     "nome": "Vozes da Rádio – 35 anos",
+     "descricao": "O grupo vocal portuense festeja 35 anos com um novo disco de originais, «As Vozes da Rádio», num concerto de harmonias vocais com apoio instrumental leve, reflexo das muitas colaborações do grupo.",
+     "horario": "21:30",
+     "tipo": "Música",
+     "local": "Casa da Música (Sala Suggia), Av. da Boavista, 604-610, 4149-071 Porto",
+     "preco": "12 € a 15 €",
+     "url": "https://casadamusica.com/event/vozes-da-radio-35-anos/?selected_session=56325",
+     "ligacao": "Casa da Música",
+     "nota": "M/6. Data, hora, sala e preços (12 € a 15 €, 25% de desconto com cartão Amigo) reconfirmados hoje na página do concerto e na agenda da Casa da Música, sem indicação de esgotado. A página não detalha os preços por zona nem a duração. Evento repetido da edição de ontem."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-05",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal de Serralves",
+     "descricao": "O parque de Serralves recebe 55 expositores de design, decoração de Natal, roupa, brinquedos e produtos gourmet, com oficinas criativas gratuitas, espetáculos, um concerto e comida de rua.",
+     "horario": "10:00–19:00",
+     "tipo": "Natal / Mercado e família (gratuito)",
+     "local": "Parque de Serralves (Octógono da Pá e Alameda dos Liquidâmbares), Rua D. João de Castro, 210, Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.serralves.pt/en/atividades-serralves/0512-mercado-de-natal-de-serralves/",
+     "ligacao": "Serralves",
+     "nota": "Datas (5 a 8 de dezembro), horário, local no parque e entrada livre confirmados hoje na página do evento e na agenda de Serralves; Time Out Porto e Agenda Porto coincidem. A página não indica o programa de cada dia: a performance «E as Flores?», de Joana Gama, e o concerto do quinteto de metais da Banda Sinfónica Portuguesa não têm data nem hora confirmadas. Ao ar livre: pode depender do tempo."
+    },
+    {
+     "nome": "«Pijamas de Natal» – concerto para famílias",
+     "descricao": "Um concerto de música tradicional e contemporânea que recria os ambientes de uma noite de inverno, da calma do recolhimento à alegria da festa.",
+     "horario": "15:00",
+     "tipo": "Família / Música",
+     "local": "Casa da Música (Sala 2), Av. da Boavista, 604-610, 4149-071 Porto",
+     "preco": "9 €",
+     "url": "https://casadamusica.com/event/pijamas-de-natal-4/?selected_session=57369",
+     "ligacao": "Casa da Música",
+     "nota": "Para famílias e público geral, maiores de 6 anos. Data, hora, sala e preço confirmados hoje na página do concerto e na agenda da Casa da Música, sem indicação de esgotado. Intérpretes e duração não indicados."
+    },
+    {
+     "nome": "Compagnie Bakélite: «L'amour du risque»",
+     "descricao": "Um bailado de robôs aspiradores: um homem espera um jantar romântico à luz das velas, mas o serviço automático, gerido por inteligência artificial, descamba e as máquinas parecem ganhar vontade própria.",
+     "horario": "16:00",
+     "tipo": "Teatro / Família",
+     "local": "Teatro Rivoli, Praça D. João I, 4000-295 Porto (Pequeno Auditório)",
+     "preco": "2,50 €",
+     "url": "https://www.teatromunicipaldoporto.pt/en/programa/compagnie-bak-lite-l-amour-du-risque-amor-ao-risco/",
+     "ligacao": "Teatro Municipal do Porto",
+     "nota": "M/6, 30 minutos, sem texto, acessível a cadeiras de rodas. Sessão de sábado, 5, às 16:00 (única do fim de semana), sala e preço reconfirmados hoje numa versão espelho da página do Teatro Municipal do Porto (bilhetes na BOL), sem indicação de esgotado. Evento repetido das edições anteriores."
+    },
+    {
+     "nome": "NAPA apresenta «Semitrópico»",
+     "descricao": "A banda que levou «Deslocado» ao Festival da Canção e à Eurovisão de 2025 toca ao vivo o terceiro álbum de originais, num concerto gratuito do programa de Natal da cidade.",
+     "horario": "18:00",
+     "tipo": "Natal / Música (gratuito)",
+     "local": "Avenida dos Aliados, Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.agenda-porto.pt/evento/512-napa/",
+     "ligacao": "Agenda Porto",
+     "nota": "Data, hora, local e entrada livre confirmados hoje na página do evento e no ciclo «Programação de Natal do Porto» da Agenda Porto, com interpretação em Língua Gestual Portuguesa e rampas de acesso. Duração não indicada. Ao ar livre: pode depender do tempo. Às 17:00 parte do Largo do Amor de Perdição a parada «Natal em Movimento», gratuita, rumo à Árvore de Natal."
+    },
+    {
+     "nome": "«A nona de Mahler» – despedida de Stefan Blunier",
+     "descricao": "A Orquestra Sinfónica do Porto Casa da Música toca a Sinfonia n.º 9 de Gustav Mahler no concerto de despedida de Stefan Blunier como maestro titular.",
+     "horario": "18:00",
+     "tipo": "Música",
+     "local": "Casa da Música (Sala Suggia), Av. da Boavista, 604-610, 4149-071 Porto",
+     "preco": "30 € a 34 €",
+     "url": "https://casadamusica.com/event/a-nona-de-mahler/?selected_session=44160",
+     "ligacao": "Casa da Música",
+     "nota": "M/6. Data, hora, sala, programa e preços (34 € nas filas A–K, 32 € nas L–U, 30 € nas UU–YY; 25% de desconto para Amigos e, nas filas L–YY, descontos para jovens até 30 anos, estudantes, professores e estudantes de música, maiores de 65 e cartão BPI) confirmados hoje na página do concerto e na agenda da Casa da Música, sem indicação de esgotado. Duração não indicada."
+    }
+   ]
+  }
+ ],
+ "em_2_minutos": [
+  {
+   "texto": "Morreu Warren Buffett, o investidor mais famoso do mundo, aos 96 anos; a Berkshire Hathaway confirmou a morte, sem divulgar a causa.",
+   "noticia": 9
+  },
+  {
+   "texto": "Um ataque russo em pleno dia matou pelo menos cinco pessoas em Kiev e atingiu a residência do embaixador britânico; Moscovo nega ter visado o edifício.",
+   "noticia": 10
+  },
+  {
+   "texto": "Kim Jong-un prometeu a Xi Jinping uma relação «mais especial» com a China; não foram anunciados acordos concretos.",
+   "noticia": 11
+  },
+  {
+   "texto": "Seguro e Montenegro reúnem-se hoje no Montijo, com a disputa sobre o Orçamento do Estado em pano de fundo, num dia de greve de 24 horas na função pública.",
+   "noticia": 13
+  },
+  {
+   "texto": "O Canadá confirmou um ataque ao sistema de licenças de exportação militar que atingiu 125 mil documentos; o Governo suspeita do uso de ferramentas de IA, sem provas divulgadas.",
+   "noticia": 2
+  },
+  {
+   "texto": "Começou no Congo o ensaio da primeira vacina feita para o ébola Bundibugyo, num surto com mais de 6000 mortos.",
+   "noticia": 12
+  }
+ ],
+ "acompanhar": [
+  {
+   "quando": "Quinta, 3 dez.",
+   "texto": "Debate de urgência sobre o Orçamento do Estado para 2027 no Parlamento; a Presidência Aberta segue para o Alentejo. Regresso de Kim Jong-un a Pyongyang esperado, segundo Seul.",
+   "noticia": 13
+  },
+  {
+   "quando": "Sexta, 4 dez.",
+   "texto": "Último dia da Presidência Aberta de Seguro e da greve dos maquinistas do Metro do Porto. Previsto o lançamento de um Falcon 9 com satélites de observação da Terra, às 12h55 de Lisboa."
+  },
+  {
+   "quando": "Segunda, 7 dez.",
+   "texto": "A NASA prevê mostrar as primeiras imagens do telescópio espacial Roman, às 20h30 de Lisboa."
+  },
+  {
+   "quando": "Quarta, 9 dez.",
+   "texto": "Está prevista a separação do orbitador europeu da missão BepiColombo, a caminho de Mercúrio."
+  }
+ ],
+ "linkedin_abertura": "Morreu Warren Buffett, aos 96 anos. O homem que transformou uma fábrica têxtil em dificuldades num dos maiores grupos do mundo prometeu doar mais de 99% da fortuna."
+}

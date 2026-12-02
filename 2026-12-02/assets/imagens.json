@@ -1,0 +1,65 @@
+[
+ {
+  "id": 1,
+  "ficheiro": "img/01-president-barack-obama-and-warren-buffett-in-the-oval-office.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/President_Barack_Obama_and_Warren_Buffett_in_the_Oval_Office%2C_July_14%2C_2010.jpg?width=1000",
+  "commons": "President Barack Obama and Warren Buffett in the Oval Office, July 14, 2010.jpg",
+  "reserva": "assets/reserva-mundo.svg"
+ },
+ {
+  "id": 2,
+  "ficheiro": "img/02-whatsapp-chatting-outdoor-20180808.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Whatsapp_chatting_outdoor_20180808.jpg?width=1000",
+  "commons": "Whatsapp chatting outdoor 20180808.jpg",
+  "reserva": "assets/reserva-ciberseguranca.svg"
+ },
+ {
+  "id": 3,
+  "ficheiro": "img/03-destructions-in-kyiv-after-russian-attack-2026-05-24-02.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Destructions_in_Kyiv_after_Russian_attack%2C_2026-05-24_%2802%29.jpg?width=1000",
+  "commons": "Destructions in Kyiv after Russian attack, 2026-05-24 (02).jpg",
+  "reserva": "assets/reserva-mundo.svg"
+ },
+ {
+  "id": 4,
+  "ficheiro": "img/04-c-mara-municipal-do-montijo-02.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/C%C3%A2mara_Municipal_do_Montijo_02.jpg?width=1000",
+  "commons": "Câmara Municipal do Montijo 02.jpg",
+  "reserva": "assets/reserva-portugal.svg"
+ },
+ {
+  "id": 5,
+  "ficheiro": "img/05-nasa-earth-america-2002.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NASA_Earth_America_2002.jpg?width=1000",
+  "commons": "NASA Earth America 2002.jpg",
+  "reserva": "assets/reserva-espaco.svg"
+ },
+ {
+  "id": 6,
+  "ficheiro": "img/06-jose-malhoa-fado.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jose_malhoa_fado.jpg?width=1000",
+  "commons": "Jose malhoa fado.jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ },
+ {
+  "id": 7,
+  "ficheiro": "img/07-maria-callas-1958.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maria_Callas_1958.jpg?width=1000",
+  "commons": "Maria Callas 1958.jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ },
+ {
+  "id": 8,
+  "ficheiro": "img/08-portrait-of-louis-xiv-of-france-in-coronation-robes-by-hyaci.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Louis_XIV_of_France_in_Coronation_Robes_%28by_Hyacinthe_Rigaud%29_-_Louvre_Museum.jpg?width=1000",
+  "commons": "Portrait of Louis XIV of France in Coronation Robes (by Hyacinthe Rigaud) - Louvre Museum.jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ },
+ {
+  "id": 9,
+  "ficheiro": "img/09-marvila-34832992532-cropped.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marvila_%2834832992532%29_%28cropped%29.jpg?width=1000",
+  "commons": "Marvila (34832992532) (cropped).jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ }
+]
