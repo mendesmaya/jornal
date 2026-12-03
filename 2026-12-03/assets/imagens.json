@@ -1,0 +1,65 @@
+[
+ {
+  "id": 1,
+  "ficheiro": "img/01-kiev-opera-house-2019.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kiev_Opera_House_2019.jpg?width=1000",
+  "commons": "Kiev Opera House 2019.jpg",
+  "reserva": "assets/reserva-mundo.svg"
+ },
+ {
+  "id": 2,
+  "ficheiro": "img/02-national-security-agency-headquarters-fort-meade-maryland.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg?width=1000",
+  "commons": "National Security Agency headquarters, Fort Meade, Maryland.jpg",
+  "reserva": "assets/reserva-ciberseguranca.svg"
+ },
+ {
+  "id": 3,
+  "ficheiro": "img/03-prime-minister-petteri-orpo-and-spanish-prime-minister-pedro.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prime_Minister_Petteri_Orpo_and_Spanish_Prime_Minister_Pedro_S%C3%A1nchez_met_in_Helsinki_12_March_2025_%2854380774442%29_%28cropped%29.jpg?width=1000",
+  "commons": "Prime Minister Petteri Orpo and Spanish Prime Minister Pedro Sánchez met in Helsinki 12 March 2025 (54380774442) (cropped).jpg",
+  "reserva": "assets/reserva-mundo.svg"
+ },
+ {
+  "id": 4,
+  "ficheiro": "img/04-lisboa-assembleia-da-rep-blica.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lisboa_-_Assembleia_da_Rep%C3%BAblica.jpg?width=1000",
+  "commons": "Lisboa - Assembleia da República.jpg",
+  "reserva": "assets/reserva-portugal.svg"
+ },
+ {
+  "id": 5,
+  "ficheiro": "img/05-milky-way-map-by-gaia-labelled-esa506075.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Milky_Way_map_by_Gaia_%28labelled%29_ESA506075.jpg?width=1000",
+  "commons": "Milky Way map by Gaia (labelled) ESA506075.jpg",
+  "reserva": "assets/reserva-espaco.svg"
+ },
+ {
+  "id": 6,
+  "ficheiro": "img/06-pedro-pascal-by-gage-skidmore.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pedro_Pascal_by_Gage_Skidmore.jpg?width=1000",
+  "commons": "Pedro Pascal by Gage Skidmore.jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ },
+ {
+  "id": 7,
+  "ficheiro": "img/07-renoir-pierre-auguste-dance-at-le-moulin-de-la-galette-1876.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Renoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg?width=1000",
+  "commons": "Renoir, Pierre-Auguste - Dance at Le Moulin de la Galette, 1876.jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ },
+ {
+  "id": 8,
+  "ficheiro": "img/08-pierre-auguste-renoir-claude-monet-painting-in-his-garden-at.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre-Auguste_Renoir_-_Claude_Monet_painting_in_his_Garden_at_Argenteuil.jpg?width=1000",
+  "commons": "Pierre-Auguste Renoir - Claude Monet painting in his Garden at Argenteuil.jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ },
+ {
+  "id": 9,
+  "ficheiro": "img/09-castelo-de-montemor-o-novo3.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Castelo_de_Montemor-o-Novo3.jpg?width=1000",
+  "commons": "Castelo de Montemor-o-Novo3.jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ }
+]

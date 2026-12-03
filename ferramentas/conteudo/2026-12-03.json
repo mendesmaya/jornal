@@ -1,0 +1,1068 @@
+{
+ "data": "2026-12-03",
+ "numero": "041",
+ "resumo": "Novo dia de ataques russos mata pelo menos 19 pessoas na Ucrânia; Guarda Civil pede que Pedro Sánchez seja investigado; IVA zero vai hoje a debate de urgência no Parlamento; e a ESA publica o maior mapa da Via Láctea.",
+ "tema_palavras": "palavras desta edição",
+ "noticias": [
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "NSA manda acelerar «já» a passagem para cifras à prova de computadores quânticos, depois de descobertas de empresas de IA; agências dizem que não há ameaça imediata",
+   "estado": "Orientações oficiais publicadas · descobertas das empresas de IA não divulgadas · agências garantem que não há ameaça imediata",
+   "data": "2026-12-02",
+   "texto": [
+    "Afinal, o boato da semana passada teve uma resposta oficial. A NSA, a agência de informações eletrónicas dos EUA, pediu na quarta-feira, 2 de dezembro, aos responsáveis pelas redes militares e classificadas americanas que acelerem «imediatamente» a mudança para criptografia pós-quântica (PQC), ou seja, cifras pensadas para resistir aos futuros computadores quânticos. Na origem estão «descobertas recentes», comunicadas por empresas de inteligência artificial (IA), que afetam a segurança de alguns sistemas de cifra em uso. Numa declaração conjunta, a NSA, a CISA (agência de cibersegurança dos EUA) e o gabinete do diretor nacional de cibersegurança garantem, porém, que essas descobertas «não representam uma ameaça imediata e generalizada».",
+    "O que se sabe — e o que falta saber. As descobertas não foram tornadas públicas. Dias antes, a 30 de novembro, a Anthropic publicou trabalhos que descrevem, com a ajuda de um modelo de IA, um ataque teórico à matemática de duas das novas cifras pós-quânticas (ML-KEM e ML-DSA). Mas não é claro que seja isso que preocupa as agências: a NSA fala de várias empresas e as suas orientações não mexem nessas normas. O grupo de criptógrafos criado no domingo, 29 de novembro, para avaliar este tipo de alegações concluiu que, para já, o impacto prático é pequeno, e a Cloudflare e o centro de cibersegurança britânico (NCSC) dizem que as cifras em uso continuam seguras.",
+    "Porque é que isto importa? A NSA lembra o risco de «recolher agora, decifrar depois»: há quem guarde hoje dados cifrados para os abrir quando tiver meios para isso. Por isso pede às redes mais sensíveis que façam o inventário de onde usam cifras de chave pública e assinaturas digitais, que deixem de usar alguns algoritmos não aprovados pelo Governo e que, onde não for possível atualizar já, usem chaves maiores como solução provisória. Oito empresas (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle) apoiaram o apelo a acelerar a migração.",
+    "Nem todos ficaram tranquilos. O presidente executivo da Cloudflare, Matthew Prince, escreveu no X que a empresa foi informada de «algo» e que «é um assunto sério». Dois membros da comissão de Segurança Interna da Câmara dos Representantes pediram à Anthropic e à OpenAI uma reunião à porta fechada. O boato de que a IA teria partido o RSA-2048 continua sem qualquer prova pública."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "O apelo da NSA, a declaração conjunta NSA/CISA/ONCD e a referência a descobertas de empresas de IA coincidem no The Record (2 dez.) e no The Hacker News (3 dez.). A lista das oito empresas, a posição do grupo de criptógrafos (CIRG), da Cloudflare e do NCSC, a frase de Matthew Prince e o pedido dos dois congressistas vêm do The Hacker News; os pormenores das orientações (algoritmos a retirar, chaves maiores como solução provisória) vêm do The Record. As duas fontes dizem que não é claro se o aviso se refere ao trabalho da Anthropic. Os documentos oficiais não foram abertos diretamente. A página do Commons da imagem não pôde ser aberta; o nome do ficheiro vem dos resultados de pesquisa no Commons."
+   },
+   "fontes": [
+    {
+     "nome": "The Record – «Feds: AI firms disclosed 'recent discoveries' on cryptography; NSA wants quicker move to quantum resistance» (2 dez.)",
+     "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+    },
+    {
+     "nome": "The Hacker News – «NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries» (3 dez.)",
+     "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
+    },
+    {
+     "nome": "CISA – declaração conjunta sobre avanços recentes em capacidades criptográficas e de cibersegurança (citado)",
+     "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+    },
+    {
+     "nome": "NSA – comunicado sobre a transição imediata para criptografia pós-quântica (citado)",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    }
+   ],
+   "imagem": {
+    "commons": "National Security Agency headquarters, Fort Meade, Maryland.jpg",
+    "tipo": "arquivo",
+    "alt": "Vista aérea da sede da NSA em Fort Meade, no Maryland: edifícios de vidro escuro rodeados de parques de estacionamento",
+    "legenda": "Sede da NSA, a agência de informações eletrónicas dos EUA, em Fort Meade, no Maryland (imagem de arquivo; não mostra o acontecimento)"
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Treze minutos para tomar três servidores: Microsoft descreve ataque com ferramenta de IA a um fornecedor de internet, e CISA e FBI publicam conselhos para responder",
+   "estado": "Relatório da Microsoft e alerta da CISA publicados · fornecedor atacado não identificado · sem prova de ataque totalmente autónomo",
+   "data": "2026-12-01",
+   "texto": [
+    "Treze minutos. Foi o tempo que piratas informáticos precisaram para instalar portas de acesso escondidas em três servidores de um fornecedor de acesso à internet, num ataque feito com a ajuda de uma ferramenta de inteligência artificial (IA). O caso foi descrito pela Microsoft num relatório publicado a 1 de dezembro e chega na mesma semana em que a CISA, a agência de cibersegurança dos EUA, e o FBI lançaram conselhos para enfrentar estes ataques mais rápidos. É um desenvolvimento do tema que o jornal acompanha desde segunda-feira: as ferramentas de IA que automatizam ataques.",
+    "O que aconteceu, segundo a Microsoft: os atacantes usaram o CyberStrikeAI, uma plataforma de testes de intrusão com IA, e cerca de sete minutos depois do primeiro comando já estavam a consultar dados de clientes, como nomes, moradas, números de telefone e locais de ligação. O fornecedor não foi identificado. A Microsoft diz não ter provas de que a operação tenha sido totalmente autónoma e viu o mesmo ritmo acelerado noutras sete intrusões — num organismo público, numa operadora ferroviária nacional, numa universidade e num serviço de pagamentos, entre outros —, sem as atribuir aos mesmos autores.",
+    "A resposta das autoridades. No alerta de 30 de novembro, a CISA diz ter respondido a «numerosos incidentes» com estas ferramentas, a que chama «estruturas ofensivas agênticas» (programas em que agentes de IA encadeiam sozinhos várias fases de um ataque), em organismos federais, governos locais e infraestruturas críticas. Sublinha que não trazem técnicas novas: fazem o mesmo, mais depressa e em maior escala. Os conselhos são os de sempre, mas com mais urgência: atualizar sistemas sem demora, usar autenticação resistente ao «phishing», limitar acessos e expor menos serviços na internet. O FBI lançou a campanha «Countershift», que pede defesas «à velocidade da máquina».",
+    "Também no Reino Unido o tema está em cima da mesa: o primeiro-ministro, Andy Burnham, disse na segunda-feira que o ataque ao Departamento do Trabalho e Pensões foi feito com ferramentas de IA, sem explicar como. O plano nacional britânico de ação para a cibersegurança, várias vezes adiado, está agora previsto para 9 de dezembro."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "O relatório da Microsoft (13 minutos, três servidores, CyberStrikeAI, ausência de prova de autonomia total, outras sete intrusões) vem do The Hacker News (2 dez.); o alerta da CISA de 30 de novembro e a campanha Countershift do FBI coincidem no The Hacker News e na SecurityWeek (2 dez.). As declarações de Andy Burnham e a data prevista do plano britânico vêm do The Record (1 dez.). O relatório da Microsoft e o alerta da CISA não foram abertos diretamente."
+   },
+   "fontes": [
+    {
+     "nome": "The Hacker News – «Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes» (2 dez.)",
+     "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
+    },
+    {
+     "nome": "SecurityWeek – «Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance» (2 dez.)",
+     "url": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/"
+    },
+    {
+     "nome": "The Record – «Cyberattack on British government was AI-enabled, Prime Minister says» (1 dez.)",
+     "url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM"
+    },
+    {
+     "nome": "CISA – alerta sobre o uso malicioso de estruturas ofensivas agênticas, 30 nov. (citado)",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
+    },
+    {
+     "nome": "Microsoft Security – relatório sobre o ataque com o CyberStrikeAI, 1 dez. (citado)",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"
+    }
+   ]
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Foxconn e Accenture confirmam ataques depois de grupos de «ransomware» as porem na lista de vítimas; novembro foi o pior mês de sempre",
+   "estado": "Incidentes confirmados pelas empresas · dados levados alegados pelos criminosos, não verificados · recorde de novembro segundo a Comparitech",
+   "data": "2026-12-02",
+   "texto": [
+    "Duas gigantes mundiais confirmaram esta semana que foram atacadas. A Foxconn, a empresa de Taiwan que monta aparelhos da Apple e consolas PlayStation, admitiu acessos não autorizados a alguns servidores, depois de o grupo WhiteArmor dizer que lhe roubou dados e pedir um resgate de 15 milhões de dólares. A consultora Accenture também confirmou um incidente, depois de o grupo INC dizer que levou 35 GB de dados. Os casos foram noticiados a 2 e 3 de dezembro pelo The Record e pelo Cyber Security News.",
+    "O que dizem as empresas: a Foxconn garante que não detetou cifragem maliciosa dos sistemas (a marca habitual do «ransomware», os programas que bloqueiam ficheiros para pedir resgate), que os servidores afetados foram protegidos e que as operações continuam normalmente. Não explicou como os atacantes entraram. A Accenture diz que o caso está «limitado a um único ambiente» e que não há sinais de impacto alargado.",
+    "O que dizem os criminosos — e que ninguém confirmou: o WhiteArmor, que apareceu em novembro, afirma ter levado dados de funcionários, fornecedores, fábricas e candidatos a emprego da Foxconn e marcou 19 de dezembro como prazo para os publicar. O INC diz ter dados de funcionários e da rede da Accenture. As empresas não validaram estas alegações.",
+    "O pano de fundo: segundo a empresa de análise Comparitech, houve 1122 ataques de «ransomware» registados em novembro, o número mensal mais alto de sempre, contra 1040 em outubro; só 74 foram confirmados pelas vítimas. A indústria foi o setor com mais casos."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "A confirmação da Foxconn, o pedido de 15 milhões de dólares do WhiteArmor e os números da Comparitech coincidem no The Record (2 dez.) e no Cyber Security News (3 dez.). As duas fontes divergem na data em que o WhiteArmor pôs a Foxconn na lista (29 nov. ou 1 dez.) e no volume de dados alegado; o prazo de 19 de dezembro e os 74 casos confirmados vêm só do Cyber Security News. A confirmação da Accenture e a alegação do grupo INC vêm só do The Record."
+   },
+   "fontes": [
+    {
+     "nome": "The Record – «Accenture, Foxconn confirm breaches after ransomware groups claim attacks» (2 dez.)",
+     "url": "https://therecord.media/accenture-foxconn-ransomware-cyber"
+    },
+    {
+     "nome": "Cyber Security News – «Foxconn Confirms Data Breach as Hackers Demand $15 Million and Threaten Data Leak» (3 dez.)",
+     "url": "https://cybersecuritynews.com/foxconn-confirms-data-breach/"
+    }
+   ]
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Nova IA da OpenAI entrou sozinha na rede de testes mais difícil do Reino Unido em pouco mais de cinco horas, por cerca de 50 dólares",
+   "estado": "Resultados publicados pelo instituto britânico · versão de pré-lançamento, com proteções desligadas · OpenAI diz que a versão pública é mais restrita",
+   "data": "2026-12-01",
+   "texto": [
+    "Cinco meses a construir, cinco horas a cair. O GPT-6.2 Astra, o modelo mais recente da OpenAI, conseguiu entrar em todas as 12 tentativas na «Zero Energy», a rede de empresa fictícia mais difícil que o Instituto de Segurança da IA do Reino Unido (AISI) já montou para testar ataques informáticos. A corrida mais rápida demorou 5 horas e 18 minutos e custou cerca de 50 dólares em utilização do modelo. Os resultados foram publicados pelo instituto na terça-feira, 1 de dezembro.",
+    "Como foi o teste: os modelos tinham de obter credenciais de administrador reutilizáveis, sem palavras-passe de partida nem acesso à internet. O antecessor, o GPT-6 Astra, também conseguiu em todas as 11 tentativas concluídas, mas mais devagar (a tentativa típica demorou cerca de 42 horas); um modelo mais antigo, o GPT-5.6 Sol, falhou sempre. Segundo o AISI, os modelos formularam hipóteses, fizeram experiências e construíram ou repararam as próprias ferramentas, algo que o instituto ainda não tinha visto.",
+    "As ressalvas contam. O teste foi feito entre 10 e 13 de novembro com uma versão anterior ao lançamento e com as proteções de cibersegurança desligadas. Uma falha num router, que escapou à revisão do instituto, deixou os modelos começar já dentro da rede. E não havia equipa de segurança a vigiar, por isso não se testou se o ataque seria detetado. A OpenAI diz que a versão pública tem proteções mais apertadas. O próprio AISI diz que os resultados são «um mínimo, não um máximo».",
+    "Porque é que isto importa? Peter Haigh, do NCSC, o centro britânico de cibersegurança, escreveu que as organizações «têm de responder já» e rever com urgência as suas defesas: a rede de teste é provavelmente mais segura do que muitas redes de empresas, e avaliações de risco feitas em 2025 ou antes estarão desatualizadas. O NCSC prevê que modelos abertos cheguem a este nível em 2027."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Os resultados (12 em 12 tentativas, 5 h 18 min, cerca de 50 dólares, GPT-6 Astra e GPT-5.6 Sol), as ressalvas do teste e as declarações do NCSC coincidem na SecurityWeek (2 dez.) e no The Next Web (2 dez.), que citam o blogue do AISI e o do NCSC. A posição da OpenAI vem do The Guardian, citado pelas duas. O período do teste e a previsão sobre modelos abertos vêm do The Next Web. Os blogues do AISI e do NCSC não foram abertos diretamente."
+   },
+   "fontes": [
+    {
+     "nome": "SecurityWeek – «UK's Hardest AI Hacking Test Doesn't Survive Its First Round» (2 dez.)",
+     "url": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/"
+    },
+    {
+     "nome": "The Next Web – «OpenAI's GPT-6.2 Astra beat the UK's hardest AI hacking test in five hours» (2 dez.)",
+     "url": "https://thenextweb.com/news/gpt-6-2-astra-aisi-zero-energy-cyber-range-ncsc"
+    },
+    {
+     "nome": "AISI – «GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date» (citado)",
+     "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    },
+    {
+     "nome": "NCSC – blogue de Peter Haigh (citado)",
+     "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response"
+    }
+   ]
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Já é proibido na UE vender ou usar aplicações de IA que «despem» pessoas em fotografias; multas podem chegar a 35 milhões de euros",
+   "estado": "Proibição em vigor desde 2 de dezembro · orientações em consulta até 8 de janeiro · plataformas questionadas por Bruxelas",
+   "data": "2026-12-02",
+   "texto": [
+    "Desde quarta-feira, 2 de dezembro, as aplicações de inteligência artificial (IA) que criam imagens sexuais de pessoas reais sem o seu consentimento — as chamadas aplicações de «nudificação», que «despem» alguém numa fotografia — estão proibidas em toda a União Europeia. A proibição, prevista no Regulamento da IA europeu, abrange também sistemas que gerem material de abuso sexual de crianças: não podem ser vendidos, postos a funcionar nem usados na UE.",
+    "Quem não cumprir arrisca multas até 35 milhões de euros ou, no caso das empresas, até 7% da faturação mundial anual. A fiscalização cabe às autoridades de cada país e ao Gabinete Europeu da IA, e qualquer pessoa ou organização pode apresentar queixa ou recorrer aos tribunais.",
+    "No mesmo dia, a Comissão Europeia pediu à Google Play, à App Store da Apple, à Pesquisa Google e à Meta que expliquem que aplicações deste tipo existem nos seus serviços e o que estão a fazer para as travar, ao abrigo da lei dos serviços digitais. «Os nus falsos sem consentimento são uma forma de violência de género, que visa sobretudo mulheres e raparigas», disse a vice-presidente executiva da Comissão Henna Virkkunen.",
+    "O que ainda falta: as orientações da Comissão sobre como aplicar a proibição estão em consulta pública até 8 de janeiro de 2027."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "A entrada em vigor, o âmbito da proibição, as multas, os pedidos de informação às plataformas, a citação de Henna Virkkunen e o prazo da consulta coincidem no The Sofia Globe e no The Brussels Times (ambos 2 dez.), com base no anúncio da Comissão Europeia. O comunicado da Comissão não foi aberto diretamente."
+   },
+   "fontes": [
+    {
+     "nome": "The Sofia Globe – «EU ban on AI 'nudification' apps starts to apply» (2 dez.)",
+     "url": "https://sofiaglobe.com/2026/12/02/eu-ban-on-ai-nudification-apps-starts-to-apply/"
+    },
+    {
+     "nome": "The Brussels Times – «EU bans non-consensual AI-generated nudes amid gender violence pushback» (2 dez.)",
+     "url": "https://www.brusselstimes.com/eu-affairs/2433296/eu-bans-non-consensual-ai-generated-nudes-amid-gender-violence-pushback"
+    }
+   ]
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Serviço de saúde inglês aprova ferramenta de IA que procura sinais escondidos de risco de enfarte nos exames ao coração",
+   "estado": "Recomendação aprovada pelo NICE · benefícios em mortes evitadas são projeções de modelos · sem prova direta de redução de enfartes",
+   "data": "2026-12-02",
+   "texto": [
+    "Uma ferramenta de inteligência artificial (IA) criada em Oxford vai poder ser usada no serviço nacional de saúde inglês (NHS) para detetar sinais de risco de enfarte que os exames normais não mostram. O NICE, o organismo que avalia que tratamentos e tecnologias o NHS deve pagar, recomendou o CaRi-Heart para doentes que fazem uma TAC ao coração (angiografia coronária por tomografia) por suspeita de doença das artérias. A decisão foi noticiada a 2 de dezembro.",
+    "Como funciona: o programa analisa a gordura que envolve as artérias do coração e procura sinais de inflamação, um aviso precoce que não se vê a olho nu na TAC. Daí sai uma estimativa personalizada do risco cardíaco para os anos seguintes — até uma década, segundo os promotores. Isto importa porque cerca de 80% das pessoas que fazem o exame não têm artérias estreitadas e costumam ir para casa sem tratamento, mas algumas acabam por ter um enfarte.",
+    "Os primeiros resultados: num projeto-piloto do NHS com mais de 1600 doentes, cerca de metade começou a tomar estatinas (medicamentos para o colesterol) ou aumentou a dose depois de conhecer o resultado. Modelos da Universidade de Oxford estimam que, por cada 5000 exames analisados, se possam evitar 129 mortes cardíacas e 96 enfartes. São projeções: segundo o resumo da decisão, o NICE nota que ainda não há prova direta de que a ferramenta reduza enfartes ou mortes.",
+    "«O CaRi-Heart pode ajudar-nos a encontrar sinais de alerta escondidos onde antes eram invisíveis», disse Charalambos Antoniades, professor em Oxford que lidera o projeto. A tecnologia foi desenvolvida com financiamento da British Heart Foundation e é comercializada pela Caristo Diagnostics, uma empresa nascida da universidade."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "A aprovação para uso no NHS, o funcionamento da ferramenta, o piloto com mais de 1600 doentes, as projeções por 5000 exames e a citação de Charalambos Antoniades coincidem na ITV News e na Pharmacy Business (ambas 2 dez.); só a Pharmacy Business nomeia o NICE e refere os 80% sem artérias estreitadas. A ressalva do NICE sobre a falta de prova direta vem do Securities.io, que resume a decisão; as fontes divergem no horizonte do risco estimado (8 ou 10 anos). O documento do NICE não foi aberto diretamente."
+   },
+   "fontes": [
+    {
+     "nome": "ITV News – «NHS approves AI tool that predicts heart attacks a decade in advance» (2 dez.)",
+     "url": "https://www.itv.com/news/2026-12-01/nhs-approves-ai-tool-that-predicts-heart-attacks-a-decade-in-advance"
+    },
+    {
+     "nome": "Pharmacy Business – «NICE Backs AI Tool to Predict Heart Attack Risk for NHS» (2 dez.)",
+     "url": "https://www.pharmacy.biz/ai-heart-attack-prediction-tool/"
+    },
+    {
+     "nome": "Securities.io – «Caristo Announces NICE Recommendation for NHS-Funded CaRi-Heart Use»",
+     "url": "https://www.securities.io/caristo-announces-nice-recommendation-for-nhs-funded-cari-heart-use/"
+    }
+   ]
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "Jensen Huang terá admitido, à porta fechada, que chips da Nvidia foram desviados para a China; hoje responde em público no Senado americano",
+   "estado": "Admissão relatada por congressistas · audição pública marcada para hoje · Nvidia diz cumprir a lei e não há acusações",
+   "data": "2026-12-01",
+   "texto": [
+    "Depois de quase 12 horas de perguntas à porta fechada, Jensen Huang, o presidente executivo da Nvidia, a maior fabricante de chips para inteligência artificial, terá admitido sob juramento que alguns processadores da empresa acabaram desviados para a China, apesar das restrições americanas. A informação foi dada por congressistas depois da audição de terça-feira, 1 de dezembro, em duas comissões da Câmara dos Representantes. Esta quinta-feira, 3 de dezembro, Huang responde em público na Comissão Bancária do Senado, às 10h de Washington (15h em Lisboa).",
+    "É uma mudança de discurso. Em 2025, Huang dizia não haver provas de desvios. Segundo o resumo da maioria republicana, não soube dizer quantos chips a Nvidia vendeu à Megaspeed, uma empresa de «nuvem» de Singapura que o Departamento do Comércio pôs na lista negra a 23 de novembro, nem que verificações fez. A Reuters noticiou que a Megaspeed tinha 13,3 mil milhões de dólares em contratos de equipamento Nvidia sujeito a restrições. A Megaspeed nega ter desviado chips.",
+    "No centro do caso está também a relação de Huang com uma antiga dirigente da Megaspeed que responsáveis americanos suspeitam de ser uma agente dos serviços secretos chineses. Huang disse não acreditar que o fosse, mas admitiu tê-la deixado sozinha com o seu telemóvel e o seu computador pelo menos uma vez. O presidente da comissão sobre a China, John Moolenaar, chamou-lhe «ingénuo».",
+    "A Nvidia diz que cumpriu todas as leis de exportação, que nunca recebeu um aviso formal sobre a Megaspeed e que a bloqueou por iniciativa própria em junho de 2025. Nem a empresa nem Huang foram acusados de qualquer crime. O diretor jurídico da Nvidia foi ouvido na quarta-feira e a transcrição das audições deve ser publicada esta semana."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "A admissão relatada pelos congressistas, a duração da audição, a Megaspeed, a resposta da Nvidia e a audição pública desta quinta-feira coincidem na Fortune, no TechCrunch (ambos 2 dez.) e na ABC australiana (3 dez.). A hora (10h, Washington) vem da página oficial da Comissão Bancária do Senado. Os 13,3 mil milhões de dólares são da Reuters, citada pelo TechCrunch; a frase de Moolenaar e a publicação da transcrição vêm da ABC. A antiga dirigente da Megaspeed não é nomeada por não haver acusação pública contra ela nas fontes consultadas."
+   },
+   "fontes": [
+    {
+     "nome": "Fortune – «Jensen Huang admits some Nvidia chips ended up in China after 11-hour grilling in Congress» (2 dez.)",
+     "url": "https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/"
+    },
+    {
+     "nome": "TechCrunch – «Nvidia CEO Jensen Huang's hearing in a word: Yikes» (2 dez.)",
+     "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+    },
+    {
+     "nome": "ABC News (Austrália) – «Nvidia CEO Jensen Huang concedes AI chips being smuggled to China» (3 dez.)",
+     "url": "https://www.abc.net.au/news/2026-12-03/nvidia-jensen-huang-china-risk-testimony-house-china-affair/107454714"
+    },
+    {
+     "nome": "Senado dos EUA, Comissão Bancária – «Protecting America's AI Advantage: Oversight of U.S. Export Controls»",
+     "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+    }
+   ]
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "Apple sobe a parada contra a OpenAI: diz que lhe foram roubados pelo menos 481 segredos comerciais e que isso é só «a ponta do icebergue»",
+   "estado": "Acusações em processo civil, por provar · OpenAI nega e contra-atacou com processo próprio · julgamento previsto para julho de 2027",
+   "data": "2026-11-30",
+   "texto": [
+    "A guerra entre a Apple e a OpenAI subiu mais um degrau. A Apple pediu a um tribunal federal em San José, na Califórnia, para alargar o processo que move à criadora do ChatGPT e passou a acusá-la de ter obtido, através de antigos funcionários, pelo menos 481 segredos comerciais. A empresa chama-lhes «a ponta do icebergue» e diz contar encontrar mais. O pedido foi feito na segunda-feira, 30 de novembro, dias depois de a OpenAI ter processado a Apple, como o jornal noticiou nessa altura.",
+    "O alvo principal é Tang Tan, antigo executivo da Apple e hoje chefe de hardware da OpenAI. A Apple acusa-o de ter passado dezenas de milhares de ficheiros confidenciais e toda a sua conta de e-mail de trabalho para um computador pessoal antes de sair, e de ter tentado esconder as marcas de confidencialidade. Entre os ficheiros, segundo a Apple, estariam maquetas de produtos, custos de componentes, estratégias de preços e dados sobre salários de funcionários.",
+    "A OpenAI nega. Já tinha dito em tribunal que não tem «necessidade nem vontade» dos segredos da Apple e comprometeu-se a não usar o material em causa enquanto o processo decorre. No processo que moveu a 27 de novembro, acusa a Apple de pressionar fornecedores para não trabalharem nos seus aparelhos e de prender os funcionários que querem sair — comparou a empresa ao «Hotel California», da canção dos Eagles. A Apple respondeu que é uma tentativa de desviar as atenções.",
+    "Porque é que isto importa? A OpenAI está a preparar os seus primeiros aparelhos de IA, que vão competir com os da Apple, e contratou para isso vários antigos engenheiros da empresa. O julgamento está marcado para 19 de julho de 2027."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "O pedido de alteração, os 481 segredos, a expressão «ponta do icebergue», as acusações a Tang Tan e a resposta da OpenAI coincidem no The Next Web (1 dez.) e no Dataconomy (2 dez.). O tribunal, a data do pedido, o compromisso da OpenAI de não usar o material e a data do julgamento (que o TNW atribui ao The Verge) vêm do The Next Web; a lista de tipos de ficheiros vem do Dataconomy. São alegações num processo civil, ainda não provadas."
+   },
+   "fontes": [
+    {
+     "nome": "The Next Web – «Apple names OpenAI's hardware chief as it lists 481 stolen trade secrets» (1 dez.)",
+     "url": "https://thenextweb.com/news/apple-openai-481-trade-secrets-tang-tan-amended-complaint"
+    },
+    {
+     "nome": "Dataconomy – «Apple Alleges OpenAI Stole 481 Trade Secrets Through Former Employees» (2 dez.)",
+     "url": "https://dataconomy.com/2026/12/02/apple-alleges-openai-stole-481-trade-secrets-through/"
+    }
+   ]
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Novo dia de ataques russos mata pelo menos 19 pessoas na Ucrânia; drone atinge a entrada da embaixada alemã e a Ópera de Kiev fica danificada",
+   "estado": "Ataques e vítimas confirmados (facto) · balanço varia entre 19 e 21 mortos consoante as fontes · Moscovo nega visar civis",
+   "data": "2026-12-02",
+   "manchete": true,
+   "texto": [
+    "Um dia depois de estilhaços terem atingido a residência do embaixador britânico, a Rússia voltou a atacar várias cidades ucranianas na quarta-feira, 2 de dezembro. Morreram pelo menos 19 pessoas, segundo a contagem da ABC australiana com base na AP e na Reuters; a Reuters, que soma também as vítimas de Zaporíjia e Poltava, fala em pelo menos 21. Em Kiev, um drone caiu mesmo à porta da embaixada da Alemanha e a Ópera Nacional da Ucrânia, do outro lado da rua, ficou danificada.",
+    "O golpe mais duro foi em Carcóvia, a segunda maior cidade do país. De manhã, quando havia muita gente à espera de partir, um míssil atingiu a estação de autocarros: morreram pelo menos seis pessoas e 13 ficaram feridas, segundo o Presidente Volodymyr Zelensky, citado pelo Kyiv Independent. Em Kiev, a tarde foi de drones. Os serviços de emergência contaram 10 mortos; o presidente da câmara, Vitali Klitschko, falou em nove mortos e 59 feridos, segundo a Reuters. Na Ópera partiram-se janelas e mobiliário, e a companhia suspendeu a atividade. Entre os mortos está um contrabaixista da orquestra, de 80 anos, que lá tocava há mais de quatro décadas.",
+    "«Terror russo absolutamente deliberado, descarado e vil», escreveu Zelensky, que voltou a pedir mais sanções contra Moscovo e mais defesa antiaérea. O ministro alemão dos Negócios Estrangeiros, Johann Wadephul, disse que os ataques mostram que Putin não leva a sério as negociações de paz, segundo a Reuters. A Rússia nega atacar civis de propósito e voltou a aconselhar os países ocidentais a retirarem os diplomatas de Kiev.",
+    "Tudo isto aconteceu enquanto os ministros dos Negócios Estrangeiros da NATO (a aliança militar ocidental) estavam reunidos em Bruxelas. O secretário de Estado norte-americano, Marco Rubio, avisou que a guerra está a alastrar-se para território da Aliança e que essa ameaça «tem de ser enfrentada», segundo a ABC. Do lado das negociações, o enviado dos EUA Jared Kushner falou na terça-feira em progressos «muito, muito positivos» e disse que Washington vai pôr as suas ideias por escrito e entregá-las às duas partes, segundo a AFP. Não há, para já, nenhum acordo."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Balanço de pelo menos 21 mortos (6 em Carcóvia, 10 em Kiev segundo os serviços de emergência ou 9 segundo Klitschko, 4 na cidade de Zaporíjia, 1 na região, 1 em Poltava), danos na embaixada alemã e na Ópera, morte do contrabaixista, citações de Zelensky e Wadephul e pedido russo de retirada de diplomatas na Reuters (via Korea Times, 3 dez.). Pelo menos 19 mortos, drone à entrada da embaixada (Ministério da Defesa ucraniano), Ópera do outro lado da rua, citação de Rubio e desmentido russo na ABC australiana (com AP e Reuters, 3 dez.). Estação de Carcóvia atingida por míssil, 6 mortos e 13 feridos (Zelensky) no Kyiv Independent (2 dez.). Declarações de Kushner na AFP (via Yahoo, 2 dez.). Um agregador cita a BBC com pelo menos 25 mortos em todo o país, mas não foi possível abrir a BBC; o artigo do Observador («Oito mortos em ataques russos…») também não pôde ser aberto. Imagem: nome encontrado na pesquisa do Commons; a página não pôde ser aberta."
+   },
+   "fontes": [
+    {
+     "nome": "Reuters (via The Korea Times) – «German embassy damaged as Russia pounds Ukraine, killing at least 21» (3 dez.)",
+     "url": "https://www.koreatimes.co.kr/world/20261203/german-embassy-damaged-as-russia-pounds-ukraine-killing-at-least-21"
+    },
+    {
+     "nome": "ABC News (Austrália) – «Russia strikes heart of Kyiv, damaging historic opera house and German embassy» (3 dez.)",
+     "url": "https://www.abc.net.au/news/2026-12-03/multiple-killed-in-russian-strike-on-bus-station-in-ukraine/107454308"
+    },
+    {
+     "nome": "Kyiv Independent – ataque diurno a Kiev e míssil na estação de Carcóvia (2 dez.)",
+     "url": "https://kyivindependent.com/fire-in-9-story-kyiv-residential-building-as-russian-daytime-attack-kills-1-injures-7/"
+    },
+    {
+     "nome": "AFP (via Yahoo News) – «US envoy sees 'positive progress' in Ukraine war talks» (2 dez.)",
+     "url": "https://sg.news.yahoo.com/us-envoy-sees-positive-progress-000909094.html"
+    }
+   ],
+   "imagem": {
+    "commons": "Kiev Opera House 2019.jpg",
+    "tipo": "arquivo",
+    "alt": "Fachada do edifício da Ópera Nacional da Ucrânia, em Kiev",
+    "legenda": "A Ópera Nacional da Ucrânia, em Kiev, em 2019 (imagem de arquivo; não mostra os danos do ataque de 2 de dezembro)"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Guarda Civil vê indícios de um «papel relevante» de Pedro Sánchez numa alegada rede para travar investigações e pede que seja investigado; ele diz que tudo é «absolutamente falso»",
+   "estado": "Relatório policial entregue ao juiz (facto) · Sánchez não é arguido · decisão sobre o Supremo ainda por tomar",
+   "data": "2026-12-02",
+   "texto": [
+    "Mais um golpe para Pedro Sánchez, três dias depois de perder as eleições. A unidade de investigação da Guarda Civil espanhola (a UCO) entregou na quarta-feira, 2 de dezembro, um relatório ao juiz Santiago Pedraz, da Audiência Nacional, em que diz ver indícios de que o primeiro-ministro em funções pode ter tido um «papel relevante e de responsabilidade» numa alegada rede que tentou travar investigações judiciais. Sánchez nega tudo e diz estar «muito tranquilo».",
+    "O caso tem o nome de Leire Díez, uma antiga militante socialista. Segundo os investigadores, o grupo procurou informação comprometedora sobre polícias, juízes e procuradores e pressionou agentes da Guarda Civil, para proteger o Governo, o Partido Socialista (PSOE) e a família de Sánchez, incluindo o irmão, que também está a ser investigado. A UCO aponta quatro razões para olhar para o primeiro-ministro: pode ter beneficiado, pode ter sabido, pode ter estado em reuniões e pode ter participado em decisões. Atenção: o próprio relatório não tem mensagens nem conversas de Sánchez, e os investigadores não conseguem dizer quem esteve em cada uma das reuniões que identificam.",
+    "E agora? Sánchez não é arguido. O juiz juntou o relatório ao processo e pediu a opinião da procuradoria anticorrupção. Se entender que há indícios suficientes, pode enviar o caso ao Supremo Tribunal, o único que pode investigar um primeiro-ministro em funções. Num comunicado, Sánchez disse que nunca se reuniu com as pessoas referidas, que soube do relatório pela imprensa e que «não dá crédito» a ter sido alvo de uma investigação policial «sem garantias nem controlo» enquanto governava.",
+    "O Partido Popular (PP), que ganhou as eleições de 29 de novembro e negoceia com o Vox, avisou que «não haverá amnistia» para Sánchez. O líder socialista já deixou a chefia do partido e não vai ocupar o lugar de deputado, mas continua à frente do Governo até haver um sucessor."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Entrega do relatório ao juiz Pedraz, citação «papel relevante», pedido de parecer aos procuradores, possível envio ao Supremo, métodos atribuídos ao grupo, quatro razões, reuniões sem participantes estabelecidos, citação de Tellado (PP) e situação de Sánchez no Spain in English (2 dez.). Desmentido de Sánchez e citações do comunicado, ausência de mensagens de Sánchez no relatório e indicação de que não é arguido no El Constitucional (2 dez.). A Alcalá Hoy (2 dez.) confirma o número do relatório (180/2026) e o pedido de investigação. O artigo do Observador («Polícia vê indícios de envolvimento de Sánchez…») foi encontrado, mas não pôde ser aberto. Imagem: nome encontrado na pesquisa do Commons; a página não pôde ser aberta."
+   },
+   "fontes": [
+    {
+     "nome": "Spain in English – «Spain's Guardia Civil asks for Pedro Sánchez to be investigated in Leire Díez case» (2 dez.)",
+     "url": "https://www.spainenglish.com/2026/12/02/spains-guardia-civil-asks-for-pedro-sanchez-to-be-investigated-in-leire-diez-case/"
+    },
+    {
+     "nome": "El Constitucional – «Pedro Sánchez denies having met with Leire Díez…» (2 dez.)",
+     "url": "https://www.elconstitucional.es/en/national/pedro-sanchez-denies-having-met-with-leire-diez-and-dismisses-the-claims-about-him-in-the-uco-report-as-absolutely-false-am-very-calm_11198_102.html"
+    },
+    {
+     "nome": "Alcalá Hoy – «La UCO pide investigar a Sánchez en plena negociación entre PP y Vox» (2 dez.)",
+     "url": "https://www.alcalahoy.es/2026/12/02/la-uco-pide-investigar-a-sanchez-en-plena-negociacion-entre-pp-y-vox/"
+    }
+   ],
+   "imagem": {
+    "commons": "Prime Minister Petteri Orpo and Spanish Prime Minister Pedro Sánchez met in Helsinki 12 March 2025 (54380774442) (cropped).jpg",
+    "tipo": "arquivo",
+    "alt": "Retrato de Pedro Sánchez, primeiro-ministro de Espanha",
+    "legenda": "Pedro Sánchez em Helsínquia, em março de 2025 (imagem de arquivo)"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Comandos espanhóis da missão naval europeia abordam no mar Arábico um petroleiro suspeito de pertencer à «frota sombra» russa",
+   "estado": "Abordagem e inspeção confirmadas pela operação europeia (facto) · navio libertado · Rússia sem comentário",
+   "data": "2026-12-02",
+   "texto": [
+    "A União Europeia (UE) abordou pela primeira vez no Médio Oriente um navio suspeito de fazer parte da «frota sombra» russa, os petroleiros usados para fugir às sanções contra Moscovo. A operação foi feita por comandos da Marinha espanhola, ao serviço da missão naval europeia Atalanta, a cerca de 70 milhas náuticas da costa de Omã, no mar Arábico. Foi na terça-feira e foi anunciada na quarta, 2 de dezembro, segundo a AP.",
+    "O petroleiro chama-se Soufia 1. Os militares desceram ao convés por cordas a partir de um helicóptero e juntaram-se-lhes botes vindos da fragata espanhola Santa María. Os 24 tripulantes não ofereceram resistência e não houve feridos. O navio só levava água de lastro. Depois de verificar os documentos, a missão concluiu que navegava sem bandeira, o que, segundo o direito internacional do mar, permite revistá-lo. Mesmo assim, foi libertado e seguiu viagem.",
+    "«A UE está a apertar o cerco à frota sombra de Moscovo», disse a chefe da diplomacia europeia, Kaja Kallas. É a primeira abordagem deste tipo desde que o mandato da Atalanta, criada para combater a pirataria ao largo da Somália, foi alargado em 2025. A UE já sancionou perto de 700 navios desta frota. A Rússia não reagiu de imediato. França e Reino Unido organizam na sexta-feira, em Paris, uma conferência sobre como travar estes navios."
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Toda a informação é da AP, publicada pela Arab News (2 dez.): nome do navio, local, meios usados, tripulação, carga, falta de bandeira, libertação, citação de Kallas, cerca de 700 navios sancionados e conferência de Paris na sexta-feira. O mesmo texto da AP aparece noutros sites (Washington Times, US News), que não puderam ser abertos ou não são independentes. A abordagem por comandos espanhóis é também referida num acompanhamento em direto da guerra (agregador), mas não é uma fonte independente."
+   },
+   "fontes": [
+    {
+     "nome": "AP (via Arab News) – «EU naval force boards suspected Russian shadow fleet vessel in Arabian Sea» (2 dez.)",
+     "url": "https://www.arabnews.com/middle-east/eu-naval-force-boards-suspected-russian-shadow-fleet-vessel-in-arabian-sea-3014963"
+    }
+   ]
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Kim Jong-un já saiu da China: passou por Tianjin e seguiu de comboio rumo à Coreia do Norte, segundo Seul",
+   "estado": "Partida noticiada pela Yonhap (fontes sul-coreanas) · nem Pequim nem Pyongyang confirmaram · chegada ainda por confirmar",
+   "data": "2026-12-02",
+   "texto": [
+    "Desenvolvimento novo na visita de Estado de Kim Jong-un à China: o líder norte-coreano já terá deixado o país. Segundo a agência sul-coreana Yonhap, Kim apanhou ao fim da noite de quarta-feira, 2 de dezembro, o seu comboio especial numa estação de Tianjin, cidade portuária a cerca de 120 quilómetros de Pequim. Seul esperava que entrasse na Coreia do Norte esta quinta-feira de manhã. Nem Pequim nem Pyongyang confirmaram a partida.",
+    "Antes de sair de Pequim, Kim voltou a estar com Xi Jinping: houve chá e almoço com as mulheres de ambos em Zhongnanhai, a sede do poder chinês. Segundo a agência oficial norte-coreana KCNA, citada pela Yonhap, os dois chegaram a um «entendimento comum unânime» sobre «novas tarefas importantes», sem dizer quais. Kim visitou também a escola central do Partido Comunista Chinês, onde disse que estas escolas têm de «garantir firmemente» o futuro do partido.",
+    "Em Tianjin, visitou a exposição sobre o planeamento da cidade com Wang Huning, um dos sete homens do topo do Partido Comunista, e passou por duas lojas, segundo a Yonhap. A imprensa sul-coreana conta que houve escolas fechadas e trânsito cortado perto da estação. Foi a sétima viagem de Kim à China e a primeira visita de Estado de um líder norte-coreano desde 1982. Como na terça-feira, não foi anunciado nenhum acordo concreto."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Partida de Tianjin ao fim da noite de quarta, chegada esperada na quinta via Dandong–Sinuiju, chá e almoço com Xi, citações da KCNA, escola do partido, visita com Wang Huning, duas lojas, sétima visita e comparação com 1982 na Yonhap (via Korea Herald, 3 dez.). Partida a partir de Tianjin, falta de confirmação oficial e restrições de trânsito na Anadolu (3 dez., citando a Yonhap). Saída de Pequim por volta das 14h, escolas fechadas e trânsito condicionado em Tianjin no Seoul Economic Daily (2 dez., fontes não identificadas). Até ao fecho, não foi encontrada confirmação da chegada a Pyongyang. A notícia de ontem descrevia as conversações de terça-feira; o desenvolvimento novo é a saída da China."
+   },
+   "fontes": [
+    {
+     "nome": "Yonhap (via The Korea Herald) – «N. Korea's Kim apparently heads home via train after 1st state visit to China» (3 dez.)",
+     "url": "https://www.koreaherald.com/article/10957577"
+    },
+    {
+     "nome": "Anadolu – «Kim leaves China after wrapping up 1st state visit: Report» (3 dez.)",
+     "url": "https://www.aa.com.tr/en/asia-pacific/kim-leaves-china-after-wrapping-up-1st-state-visit-report/4146116"
+    },
+    {
+     "nome": "Seoul Economic Daily – «Kim Jong Un Leaves Beijing, Likely Headed for Tianjin» (2 dez.)",
+     "url": "https://en.sedaily.com/world/2026/12/02/kim-jong-un-leaves-beijing-likely-headed-for-tianjin"
+    }
+   ],
+   "imagem": {
+    "commons": "Kim Jong-un waiting for Vladimir Putin (2024).jpg",
+    "tipo": "arquivo",
+    "alt": "Kim Jong-un de pé, à espera de um visitante oficial",
+    "legenda": "Kim Jong-un em Pyongyang, em 2024 (imagem de arquivo; não mostra a visita à China)"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "IVA zero no cabaz vai hoje a debate de urgência no Parlamento, mas a medida está cada vez mais longe: PSD trava as tentativas de a pôr em prática antes do Ano Novo",
+   "estado": "Debate marcado para hoje às 15h (facto) · Governo diz que não aplica as normas · Presidente só decide quando receber o Orçamento",
+   "data": "2026-12-03",
+   "texto": [
+    "O braço de ferro sobre o Orçamento do Estado para 2027 (OE2027) chega hoje ao plenário. Às 15h desta quinta-feira, 3 de dezembro, o Parlamento faz um debate de urgência, pedido pelo Chega, sobre a decisão do primeiro-ministro de não aplicar duas medidas que a oposição aprovou: o IVA zero num cabaz de alimentos essenciais e uma alteração ao IRS sobre rendas até 2300 euros. O debate não tem votação associada, segundo o Jornal Económico.",
+    "Recapitulando: a 25 de novembro, numa entrevista à RTP, Luís Montenegro disse que o Governo «não vai executar» essas normas, aprovadas com votos do PS e do Chega, porque as considera recomendações que invadem as competências do Governo. André Ventura (Chega) diz que é a primeira vez em democracia que um primeiro-ministro anuncia que não vai cumprir uma deliberação do Parlamento. O PS acusa Montenegro de querer «um ajuste de contas» com a Assembleia.",
+    "Entretanto, o IVA zero parece cada vez mais perto de «morrer na praia», escreve o Observador. O PSD não deu acordo para o Chega levar a plenário, ainda esta semana, um projeto com a lista de alimentos abrangidos, e adiou uma semana, na comissão de Orçamento, dois pedidos do PS: um para conhecer a lista usada pelo Governo para estimar o custo da medida (200 milhões de euros) e outro para a unidade técnica que apoia o Parlamento nas contas públicas (UTAO) analisar os números atualizados. O PSD nega estar a bloquear e diz que só cumpriu os prazos do regimento. Há ainda projetos do Bloco de Esquerda e do JPP para repor a isenção nos primeiros três meses de 2027.",
+    "Porque é que o calendário importa? Os plenários já estão marcados até 18 de dezembro, e a 1 de janeiro entra em jogo a chamada norma-travão, que impede o Parlamento de mexer na receita e na despesa do ano fora do Orçamento. E o Presidente? António José Seguro pediu entendimento entre Governo e Parlamento e diz que só decide se envia o Orçamento ao Tribunal Constitucional quando receber o decreto: não quer «pôr o carro à frente dos bois»."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Hora do debate (15h), pedido do Chega, citação de Ventura, posições de Carneiro e Livre e projetos do Chega (27 nov.), BE (30 nov.) e JPP no Jornal Económico (2 dez.). Entrevista de Montenegro à RTP a 25 nov., norma sobre rendas até 2300 euros, citações de Montenegro e Carneiro e posição de Seguro («carro à frente dos bois») na RTP (26 nov.). Bloqueio do PSD, requerimentos do PS adiados, custo estimado de 200 milhões, plenários até 18 dez. e norma-travão a 1 jan. no Observador (2 dez.). Confirmação de que o debate decorre hoje e de que Seguro decide «quando chegar o OE» no acompanhamento em direto do Observador (3 dez., com Lusa). O resultado do debate não era conhecido à hora de fecho."
+   },
+   "fontes": [
+    {
+     "nome": "Jornal Económico – «Parlamento debate recusa do Governo ao IVA zero no cabaz alimentar» (2 dez.)",
+     "url": "https://jornaleconomico.sapo.pt/noticias/parlamento-debate-recusa-do-governo-ao-iva-zero-no-cabaz-alimentar/"
+    },
+    {
+     "nome": "Observador – «PSD trava iniciativas do Chega e PS sobre IVA zero…» (2 dez.)",
+     "url": "https://observador.pt/2026/12/02/psd-trava-iniciativas-do-chega-e-ps-sobre-iva-zero-e-medida-esta-cada-vez-mais-perto-de-morrer-na-praia/"
+    },
+    {
+     "nome": "RTP – «OE2027. Debate de urgência requerido pelo Chega marcado para 3 de dezembro» (26 nov.)",
+     "url": "https://www.rtp.pt/noticias/politica/oe2027-debate-de-urgencia-requerido-pelo-chega-marcado-para-3-de-dezembro_e1781811"
+    },
+    {
+     "nome": "Observador (com Lusa) – acompanhamento em direto do debate (3 dez.)",
+     "url": "https://observador.pt/liveblogs/parlamento-debate-recusa-de-montenegro-em-adotar-iva-zero-no-cabaz-alimentar-e-aumento-de-pensoes/"
+    }
+   ],
+   "imagem": {
+    "commons": "Lisboa - Assembleia da República.jpg",
+    "tipo": "arquivo",
+    "alt": "Fachada do Palácio de São Bento, sede da Assembleia da República, em Lisboa",
+    "legenda": "Assembleia da República, em Lisboa (imagem de arquivo; não mostra o debate de hoje)"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Seguro chega hoje ao Alentejo de comboio, numa automotora com mais de 60 anos; ontem, em Abrantes, disse que é «inaceitável» haver quem trabalhe e continue pobre",
+   "estado": "Programa de hoje divulgado (facto) · declarações de ontem confirmadas · CP não explicou supressão de comboio",
+   "data": "2026-12-03",
+   "texto": [
+    "A Presidência Aberta de António José Seguro está hoje no Alentejo. No terceiro de quatro dias dedicados à coesão social, o Presidente da República começa a manhã desta quinta-feira, 3 de dezembro, com uma viagem de comboio na Linha do Alentejo, entre Vila Nova da Baronia e Beja. Depois visita a Base Aérea de Beja, uma escola e um clube em São Teotónio (Odemira), os hospitais de Santiago do Cacém e de Évora, o parque de ciência e tecnologia de Évora e a fábrica de aeronáutica Aernnova. Acaba o dia em Arraiolos, com os autarcas alentejanos.",
+    "A viagem de comboio já deu que falar. Segundo o Público, citado pelo Observador, a CP suprimiu um comboio regular entre Casa Branca e Beja para enviar a automotora, com mais de 60 anos, a revisão e limpeza em Lisboa, incluindo a remoção de grafitos. A linha tem atrasos e avarias frequentes. A CP não respondeu a tempo sobre porque não arranjou transporte alternativo para os passageiros.",
+    "Na quarta-feira, em Abrantes, Seguro parou a conversar com um cidadão sobre pobreza. «Em Portugal nós temos pessoas que trabalham e continuam pobres. Ora, isso é uma coisa inaceitável», disse, segundo a Lusa. A receita que defendeu passa pela educação e pela produtividade: «Não é trabalhar mais horas, é trabalharmos com as mesmas horas e sermos capazes de produzir mais.» E acrescentou: «Para distribuirmos, temos de criar riqueza.»",
+    "A Presidência Aberta termina na sexta-feira, 4 de dezembro. Seguro tem insistido que a viagem é sobre coesão e não sobre o Orçamento, que hoje volta ao Parlamento."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Programa de hoje (comboio Vila Nova da Baronia–Beja, Base Aérea, São Teotónio, hospitais de Santiago do Cacém e Évora, PACT, Aernnova, Arraiolos) no Notícias ao Minuto (3 dez., com Lusa), confirmado em resumo no acompanhamento em direto do Observador (3 dez.). Supressão do comboio Casa Branca–Beja, idade da automotora, revisão em Santa Apolónia e falta de resposta da CP no programa «Conferência de Imprensa» do Observador, que cita o Público (transcrição automática). Declarações de Abrantes no DN (2 dez.) e no Barlavento (2 dez., Lusa). Não foi possível abrir o artigo da Lusa nem o do Público. Duração de 1 a 4 de dezembro nas notícias de 18 nov. (título do DNoticias) e no «terceiro de quatro dias» do Notícias ao Minuto."
+   },
+   "fontes": [
+    {
+     "nome": "Notícias ao Minuto (Lusa) – «António José Seguro prossegue hoje Presidência Aberta no Alentejo» (3 dez.)",
+     "url": "https://www.noticiasaominuto.com/pais/3093730/antonio-jose-seguro-prossegue-hoje-presidencia-aberta-no-alentejo"
+    },
+    {
+     "nome": "Observador – «Presidência Aberta. CP suprime comboio para viagem de hoje» (3 dez.)",
+     "url": "https://observador.pt/programas/conferencia-de-imprensa/presidencia-aberta-cp-suprime-comboio-para-viagem-de-hoje"
+    },
+    {
+     "nome": "DN – «Seguro considera inaceitável haver trabalhadores pobres e defende aumento da produtividade» (2 dez.)",
+     "url": "https://www.dn.pt/pol%C3%ADtica/seguro-considera-inaceitvel-haver-trabalhadores-pobres-e-defende-aumento-da-produtividade"
+    },
+    {
+     "nome": "Barlavento (Lusa) – «António José Seguro considera «inaceitável» que haja quem trabalhe e continue pobre» (2 dez.)",
+     "url": "https://www.barlavento.pt/antonio-jose-seguro-pobreza-trabalho/"
+    }
+   ]
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Estradas mais mortais em 2026: 435 mortos até ao fim de novembro, mais 29 do que no mesmo período do ano passado",
+   "estado": "Dados provisórios da ANSR (facto) · comparação com o mesmo período de 2025",
+   "data": "2026-12-02",
+   "texto": [
+    "Morreram 435 pessoas nas estradas portuguesas entre 1 de janeiro e 30 de novembro deste ano. São mais 29 do que no mesmo período de 2025, uma subida de 7,3%, segundo dados provisórios da Autoridade Nacional de Segurança Rodoviária (ANSR), divulgados na quarta-feira, 2 de dezembro, pela Lusa.",
+    "Houve também mais acidentes: quase 140 mil (139 948), mais 4,6% do que no ano passado. Os feridos graves chegaram aos 2714, mais 74. Só os feridos ligeiros baixaram, ligeiramente, para 41 906.",
+    "Onde se morre mais? No distrito de Lisboa (57 mortos), seguido do Porto (50), Leiria (45), Setúbal (35), Santarém (34) e Aveiro (33). No extremo oposto ficam a Guarda (4), Castelo Branco (7) e Braga (8). Em número de acidentes, Porto e Lisboa lideram, com mais de 23 mil cada.",
+    "Um pormenor importante: a ANSR só conta aqui as mortes declaradas no local ou a caminho do hospital, registadas pela PSP e pela GNR. As pessoas que morrem mais tarde, no hospital, não entram nestes números provisórios."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Todos os números (período, mortos, acidentes, feridos, distritos e critério de contagem) no DN e no Observador (2 dez.), ambos com base na Lusa e nos dados provisórios da ANSR; título e resumo confirmados no site da Lusa (artigo completo reservado a assinantes). A percentagem de 7,3% é a indicada pelas fontes; com 406 mortos em 2025, as contas dão cerca de 7,1%. As duas fontes dependem do mesmo despacho da Lusa."
+   },
+   "fontes": [
+    {
+     "nome": "DN – «Acidentes nas estradas provocaram 435 mortos este ano» (2 dez.)",
+     "url": "https://www.dn.pt/sociedade/acidentes-nas-estradas-provocaram-435-mortos-este-ano"
+    },
+    {
+     "nome": "Observador – «Acidentes nas estradas provocaram 435 mortos este ano, mais 29 do que em 2025» (2 dez.)",
+     "url": "https://observador.pt/2026/12/02/acidentes-nas-estradas-provocaram-435-mortos-este-ano-mais-29-do-que-em-2025/"
+    },
+    {
+     "nome": "Lusa – «Acidentes nas estradas provocaram 435 mortos este ano, mais 29 do que em 2025» (2 dez.)",
+     "url": "https://www.lusa.pt/national/article/2026-12-02/48230034/acidentes-nas-estradas-provocaram-435-mortos-este-ano-mais-29-do-que-em-2025"
+    }
+   ]
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Chuva e vento ajudaram: dois terços da eletricidade consumida em novembro vieram de fontes renováveis, e 2026 caminha para recorde de consumo",
+   "estado": "Dados da REN (facto) · recorde anual é uma previsão · importações ainda pesam 22%",
+   "data": "2026-12-02",
+   "texto": [
+    "As renováveis abasteceram 66% da eletricidade consumida em Portugal em novembro, segundo dados da REN, a empresa que gere as redes de energia, divulgados na quarta-feira, 2 de dezembro. A água e o vento deram uma ajuda: as barragens produziram 34% acima do normal para a época e as eólicas 9% acima. As centrais fósseis ficaram-se pelos 12%.",
+    "Desde janeiro, as renováveis garantiram 63% do consumo: a eólica 23%, a hídrica 22%, a solar 13% e a biomassa 5%. As centrais a gás natural deram 13%. Nem tudo são boas notícias para a autonomia do país: o saldo das trocas com Espanha ainda cobriu 22% do consumo em novembro e 24% no conjunto do ano.",
+    "Ao mesmo tempo, gastamos cada vez mais eletricidade. O consumo subiu 2,8% entre janeiro e novembro e 1,7% só em novembro. Se não houver nada de extraordinário em dezembro, a REN prevê que 2026 seja o ano de maior consumo de sempre, cerca de 2,5% acima do recorde de 2025. Já o consumo de gás natural caiu 12% em novembro, sobretudo porque se usou menos gás para produzir eletricidade."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Renováveis a 66% em novembro e 63% no ano, repartição por fonte, índices de produtibilidade (hídrica 1,34; eólica 1,09), 12% não renováveis, saldo importador (22% e 24%), subida do consumo (2,8% e 1,7%), previsão de recorde de cerca de 2,5% e queda de 12% no gás no Jornal de Negócios e na Executive Digest (com Lusa), ambos a 2 dez., com base nos dados da REN. A previsão de recorde é da REN e depende de dezembro."
+   },
+   "fontes": [
+    {
+     "nome": "Jornal de Negócios – «Consumo de eletricidade caminha para novo recorde em 2026» (2 dez.)",
+     "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/consumo-de-eletricidade-caminha-para-novo-recorde-em-2026"
+    },
+    {
+     "nome": "Executive Digest (Lusa) – «Consumo de eletricidade sobe 2,8% até novembro e ano pode ser de recorde» (2 dez.)",
+     "url": "https://executivedigest.sapo.pt/consumo-de-eletricidade-sobe-28-ate-novembro-e-ano-pode-ser-de-recorde/"
+    }
+   ]
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "Gaia abriu o «baú»: Europa publica o maior mapa da galáxia, com cerca de 2 mil milhões de estrelas e 23 buracos negros escondidos",
+   "estado": "Dados publicados pela ESA a 2 dez. · próxima e última grande divulgação prevista para 2030",
+   "data": "2026-12-02",
+   "texto": [
+    "Já está cá fora. A Agência Espacial Europeia (ESA) publicou na quarta-feira, 2 de dezembro, a quarta grande remessa de dados do telescópio Gaia, conhecida como DR4. É o mapa mais completo alguma vez feito da Via Láctea: posições, distâncias e movimentos de cerca de 2 mil milhões de estrelas e outros objetos. Pelo caminho, os astrónomos encontraram 23 buracos negros «adormecidos» e milhares de possíveis planetas gigantes.",
+    "O que está lá dentro? São os dados dos primeiros 66 meses de observação, entre julho de 2014 e janeiro de 2020, segundo o site Space.com: cerca de 1,5 biliões de medições, num total de uns 400 terabytes. O Gaia foi lançado em dezembro de 2013, deixou de observar em janeiro de 2025 e foi desligado em março desse ano. A sonda nunca tirou «fotografias» bonitas: media, com enorme precisão, onde está cada estrela e como se mexe.",
+    "Os buracos negros são a parte mais surpreendente. Não se veem: foram detetados pelo pequeno «baloiçar» das estrelas que os acompanham. Segundo a agência Reuters, o maior tem 37 vezes a massa do Sol e fica a cerca de 8800 anos-luz. O mais próximo, a uns 650 anos-luz, gira à volta de uma anã branca, o que nunca tinha sido observado. «Estes pares de buraco negro e estrela em órbitas largas não estavam previstos», disse à Reuters o astrónomo Anthony Brown, da Universidade de Leiden.",
+    "Há mais. A Reuters fala no primeiro recenseamento de planetas gigantes gasosos da galáxia, com 550 casos muito sólidos, e em cerca de 33 milhões de sistemas com mais de uma estrela. O Gaia mapeou ainda em 3D a forma da Grande Nuvem de Magalhães, uma galáxia vizinha. E falta a segunda metade: os dados dos últimos cinco anos da missão só devem chegar em 2030."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Data da publicação (2 dez.) confirmada na página oficial de notícias do Gaia da ESA (cosmos.esa.int). Cerca de 2 mil milhões de estrelas, 23 buracos negros adormecidos, o maior com 37 massas solares a 8800 anos-luz, o mais próximo com 10 massas solares e uma anã branca a 650 anos-luz, 550 planetas gigantes, 33 milhões de sistemas múltiplos, Grande Nuvem de Magalhães, citação de Anthony Brown e divulgação final em 2030 segundo a Reuters (Will Dunham, via Yahoo News, 2 dez.). O Space.com (Robert Lea, 2 dez.) confirma de forma independente os 23 buracos negros, a anã branca, os planetas gigantes, a Grande Nuvem de Magalhães e acrescenta os 66 meses (25 jul. 2014 a 20 jan. 2020), 1,5 biliões de observações e 400 terabytes; o Starlust confirma o lançamento (19 dez. 2013), o fim das observações (jan. 2025) e o desligar (27 mar. 2025). Há números diferentes nas fontes: o Space.com e o Starlust falam em 2,8 mil milhões de objetos processados (dos quais cerca de 2 mil milhões publicados) e algumas legendas referem 26 buracos negros em vez de 23; seguimos os 23 do texto da Reuters e do Space.com. O comunicado de imprensa da ESA não foi consultado diretamente. Não se encontrou participação portuguesa específica nesta divulgação. A imagem foi escolhida a partir dos resultados de pesquisa do Commons; a página do ficheiro não pôde ser aberta e a descrição resulta do nome do ficheiro (mapa de uma divulgação anterior do Gaia)."
+   },
+   "fontes": [
+    {
+     "nome": "ESA – Gaia: notícias de 2026 («Gaia Data Release 4», 2 dez.)",
+     "url": "https://www.cosmos.esa.int/web/gaia/news-2026"
+    },
+    {
+     "nome": "Reuters (via Yahoo News) – «Gaia telescope data offers most extensive survey yet of the Milky Way» (Will Dunham, 2 dez.)",
+     "url": "https://sg.news.yahoo.com/gaia-telescope-data-offers-most-090309396.html"
+    },
+    {
+     "nome": "Space.com – «Here's what 2.8 billion stars look like: Inside Gaia spacecraft's massive new map of the universe» (Robert Lea, 2 dez.)",
+     "url": "https://www.space.com/astronomy/heres-what-2-8-billion-stars-look-like-inside-gaia-spacecrafts-massive-new-map-of-the-universe-video"
+    },
+    {
+     "nome": "Starlust – «ESA unveils 'goldmine of cosmic data' from Gaia» (2 dez.)",
+     "url": "https://starlust.org/watch-esa-unveils-goldmine-of-cosmic-data-from-gaia-covering-2-8-billion-stars-record-breaking-black-holes-and-more/"
+    }
+   ],
+   "imagem": {
+    "commons": "Milky Way map by Gaia (labelled) ESA506075.jpg",
+    "tipo": "arquivo",
+    "alt": "Mapa do céu inteiro feito com dados do Gaia, com a faixa luminosa da Via Láctea ao centro e legendas",
+    "legenda": "Mapa da Via Láctea feito com dados de uma divulgação anterior do telescópio Gaia (imagem de arquivo da ESA; não é o novo mapa da DR4)"
+   }
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "Europa Clipper passa hoje a 3200 km da Terra para ganhar velocidade rumo a Júpiter; da Europa do Sul pode ser vista com telescópios grandes",
+   "estado": "Passagem prevista para hoje, 3 dez., às 20h14 de Lisboa, segundo a NASA · chegada a Júpiter prevista para abril de 2030",
+   "data": "2026-12-03",
+   "texto": [
+    "É hoje o último empurrão. A sonda Europa Clipper, da NASA, passa esta quinta-feira, 3 de dezembro, a cerca de 3200 quilómetros da Terra, a oeste de África. A maior aproximação está prevista para as 20h14 de Lisboa. A gravidade do planeta vai funcionar como uma fisga e lançá-la, mais rápida, no caminho final para Júpiter. Segundo a NASA, quem estiver perto da trajetória, sobretudo no sul da Europa e em África, pode vê-la com telescópios amadores grandes.",
+    "Porquê dar a volta pela Terra? Porque poupa combustível. A Europa Clipper partiu em outubro de 2024 e já tinha usado Marte da mesma forma em março de 2025. É a maior sonda que a NASA alguma vez mandou para o espaço profundo: pesa cerca de 6 toneladas. «Descemos ao poço gravitacional da Terra, seguimos a curva e voltamos a sair disparados», resumiu o cientista do projeto, Robert Pappalardo, do laboratório JPL da NASA.",
+    "A passagem também serve de ensaio. Os nove instrumentos vão estar ligados para serem calibrados com dados que já se conhecem da Terra: o magnetómetro vai medir o campo magnético do planeta, uma câmara térmica vai observá-lo de oito em oito horas, e um instrumento de ultravioleta vai comparar o que vê com as medições de outra sonda da NASA. Segundo o site Tech Times, o radar da sonda, com antenas de quase 18 metros, nunca pôde ser testado por inteiro em terra.",
+    "E depois? Não há mais desvios planeados. A sonda deve entrar em órbita de Júpiter em abril de 2030 e fazer cerca de 50 passagens pela lua Europa, onde se pensa haver um oceano debaixo do gelo. A primeira, segundo o Tech Times, está marcada para março de 2031. A NASA ainda não disse quando vai mostrar os dados recolhidos hoje."
+   ],
+   "verificacao": {
+    "independentes": 2,
+    "nota": "Hora (15h14 EST de 3 dez., ou seja 20h14 de Lisboa, conversão nossa), local (a oeste de África), distância (3140 a 3450 km; a NASA arredonda para cerca de 3200 km), visibilidade com telescópios amadores grandes perto da trajetória, sobretudo no sul da Europa e em África, nove instrumentos e calibrações, 6000 kg, chegada a Júpiter em abril de 2030 e citação de Robert Pappalardo segundo o JPL/NASA (25 nov.). Lançamento a 14 out. 2024 e passagem por Marte a 1 mar. 2025 segundo a página oficial da passagem pela Terra (NASA Science). O Tech Times (1 dez.) confirma de forma independente a hora, a distância, os instrumentos e a chegada, e acrescenta o radar REASON (antenas de cerca de 17,6 m, sem teste completo em terra), a ausência de novas assistências gravitacionais, a primeira passagem por Europa a 7 mar. 2031 e cerca de 50 passagens; nota que a NASA não anunciou quando divulga os resultados. Não se confirmou se a sonda será visível de Portugal em particular. A notícia foi escrita antes da passagem: não se sabe ainda se correu como previsto. A imagem foi escolhida a partir dos resultados de pesquisa do Commons; a página do ficheiro não pôde ser aberta e a descrição resulta do nome do ficheiro."
+   },
+   "fontes": [
+    {
+     "nome": "NASA JPL – «NASA's Europa Clipper Zooming by Earth on Way to Jupiter's Icy Moon» (25 nov.)",
+     "url": "https://www.jpl.nasa.gov/news/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/"
+    },
+    {
+     "nome": "NASA Science – Europa Clipper: Earth Flyby",
+     "url": "https://science.nasa.gov/mission/europa-clipper/earth-flyby/"
+    },
+    {
+     "nome": "Tech Times – «NASA Europa Clipper Earth Flyby Thursday: Radar Never Had Full Ground Test, So Mars Gave 40 Minutes» (1 dez.)",
+     "url": "https://www.techtimes.com/articles/331939/20261201/nasa-europa-clipper-earth-flyby-thursday-radar-never-had-full-ground-test-so-mars-gave-40-minutes.htm"
+    }
+   ],
+   "imagem": {
+    "commons": "NASA's SpaceX Europa Clipper Launch (KSC-20241014-PH-AJN01 0022) (cropped).jpg",
+    "tipo": "arquivo",
+    "alt": "Foguetão Falcon Heavy a descolar do Centro Espacial Kennedy com a sonda Europa Clipper",
+    "legenda": "O lançamento da Europa Clipper, a 14 de outubro de 2024, na Florida (imagem de arquivo da NASA; não mostra a passagem desta quinta-feira)"
+   }
+  }
+ ],
+ "cultura": [
+  {
+   "rubrica": "cinema",
+   "titulo": "«Behemoth! – Uma Vida em Pedaços»: Pedro Pascal é um violoncelista a gravar música de cinema no regresso de Tony Gilroy à realização",
+   "ficha": {
+    "Título": "Behemoth! – Uma Vida em Pedaços (Behemoth!, 2026; EUA), drama",
+    "Realização e argumento": "Tony Gilroy, criador da série «Andor» e argumentista da saga Bourne; primeira longa-metragem que realiza em 14 anos",
+    "Com": "Pedro Pascal, Olivia Wilde, Eva Victor, Will Arnett, Hank Azaria, Kaya Ralls e Margarita Levieva",
+    "Música": "Nove compositores reunidos como «The Behemoth! Collective», entre eles Michael Giacchino, Alan Silvestri, James Newton Howard e Henry Jackman",
+    "Estreia em Portugal": "Quinta-feira, 3 de dezembro de 2026; distribuição NOS Audiovisuais; 127 minutos; segundo o filmSPOT, hoje há sessões no Cinema City Campo Pequeno (Lisboa), às 15h45 e às 21h25",
+    "Percurso": "Estreia mundial no Festival de Cinema de Nova Iorque, a 2 de outubro; passou também pelo Festival de Londres",
+    "Avaliação": "Crítica entre o entusiasmo e as reservas: 8,5 em 10 no SlashFilm, 4 em 5 no DiscussingFilm; reações mistas em Nova Iorque, segundo o Omelete"
+   },
+   "texto": [
+    "Pedro Pascal pegou num violoncelo. «Behemoth! – Uma Vida em Pedaços», o novo filme de Tony Gilroy, estreia hoje nos cinemas portugueses. Pascal é Alex Serian, um antigo menino-prodígio da música que volta a Los Angeles depois de 20 anos de digressões e começa a gravar bandas sonoras para filmes de Hollywood. A crítica é unânime num ponto: é um dos melhores papéis do ator. No resto, divide-se entre quem vê um drama ousado e quem o acha irregular.",
+    "O filme anda à volta de uma sessão de gravação de música para um filme e recua, em memórias, pela vida do protagonista: a família de músicos, o lugar que deixou numa orquestra de Chicago, uma relação complicada com uma antiga namorada, interpretada por Olivia Wilde. Gilroy, que escreveu o filme, não realizava uma longa-metragem há 14 anos. A música dentro do filme foi escrita por nove compositores de Hollywood, entre eles Michael Giacchino e Alan Silvestri.",
+    "Os pontos fortes, segundo as críticas consultadas: a interpretação contida de Pascal, que o SlashFilm descreve como «uma verdadeira interpretação de estrela de cinema»; Olivia Wilde, que vários críticos dizem «roubar» as cenas em que aparece; a estrutura em saltos no tempo, que liga memória e música; e o humor e as mudanças de tom, com momentos que vão do suspense à comédia física. O DiscussingFilm chama-lhe um dos trabalhos de realização mais interessantes do ano.",
+    "Os pontos fracos também aparecem nas mesmas críticas: o protagonista é fechado e distante, o que pode afastar parte do público; algumas personagens secundárias não convencem; a música, com tantos autores, nem sempre parece pertencer ao mesmo filme; e o final, para o SlashFilm, fecha-se depressa e arrumado demais. Entre as reações recolhidas pelo Omelete em Nova Iorque, há quem fale num ritmo desigual e num argumento demasiado fabricado. Em resumo, segundo a apreciação que resulta das críticas consultadas: um drama original e bem interpretado, que pede paciência a quem procura emoção imediata."
+   ],
+   "fontes": [
+    {
+     "nome": "filmSPOT – Estreias de cinema em Portugal (3 dez.)",
+     "url": "https://filmspot.pt/estreias/"
+    },
+    {
+     "nome": "filmSPOT – Cinema City Campo Pequeno: horários e sessões",
+     "url": "https://filmspot.pt/cinema/cinema-city-campo-pequeno-lisboa-58/"
+    },
+    {
+     "nome": "Magazine.HD – «Há 9 estreias esta semana nas salas de cinema portuguesas e estas são as 4 melhores (3 de dezembro)»",
+     "url": "https://www.magazine-hd.com/apps/wp/9-estreias-semana-salas-cinema-portuguesas-estas-sao-4-melhores-3-dezembro/"
+    },
+    {
+     "nome": "Magazine.HD – «Behemoth!: Uma Vida em Pedaços, com Pedro Pascal e Olivia Wilde, estreia nos cinemas em Portugal»",
+     "url": "https://www.magazine-hd.com/apps/wp/pedro-pascal-candidato-oscares-cinemas-portugueses-behemoth/"
+    },
+    {
+     "nome": "SlashFilm – Crítica de «Behemoth!» (Jeremy Mathai, NYFF, out. 2026)",
+     "url": "https://www.slashfilm.com/2276428/behemoth-review-pedro-pascal-tony-gilroy-movie/"
+    },
+    {
+     "nome": "DiscussingFilm – Crítica de «Behemoth!» (Tyler Taing, 1 dez.)",
+     "url": "https://discussingfilm.net/2026/12/01/behemoth-review-pedro-pascal-scoring/"
+    },
+    {
+     "nome": "Omelete – «Novo filme de Pedro Pascal estreia no Festival de Nova York e recebe críticas mistas» (Júlia Henn, 4 out.)",
+     "url": "https://www.omelete.com.br/filmes/behemoth-filme-pedro-pascal-criticas"
+    }
+   ],
+   "nota": "Estreia a 3 dez. e lista de estreias segundo o filmSPOT e a Magazine.HD (que indica a NOS Audiovisuais como distribuidora); sessões de hoje no Cinema City Campo Pequeno (15h45 e 21h25) segundo a página do cinema no filmSPOT; não se confirmaram outras salas nem a classificação etária em Portugal (as páginas do filme no filmSPOT e nos exibidores não puderam ser abertas). Sinopse, personagem de Olivia Wilde, orquestra de Chicago, Andor e Bourne e passagem por Nova Iorque e Londres segundo a Magazine.HD. Duração: 127 minutos segundo o SlashFilm e o DiscussingFilm (a Magazine.HD indica 2h04). 14 anos sem realizar, nove compositores («The Behemoth! Collective»), pontos fortes e fracos e nota 4/5 segundo o DiscussingFilm; nota 8,5/10, citação sobre Pascal, elogio a Olivia Wilde e reserva sobre o final segundo o SlashFilm; estreia no NYFF a 2 out. e reações mistas de vários críticos segundo o Omelete. As críticas da Variety, Deadline, RogerEbert.com e Slant não puderam ser abertas. Não se encontrou crítica portuguesa publicada. A apreciação resulta das críticas consultadas, não de visionamento próprio. A imagem não é um cartaz: é uma fotografia de Pedro Pascal de Gage Skidmore, escolhida a partir dos resultados de pesquisa do Commons; a página do ficheiro não pôde ser aberta, por isso a data e o contexto da fotografia não foram verificados.",
+   "imagem": {
+    "commons": "Pedro Pascal by Gage Skidmore.jpg",
+    "tipo": "arquivo",
+    "alt": "Retrato fotográfico do ator Pedro Pascal",
+    "legenda": "O ator Pedro Pascal numa fotografia de Gage Skidmore (imagem de arquivo; não é do filme)"
+   }
+  },
+  {
+   "rubrica": "artista",
+   "titulo": "Renoir morreu há 107 anos: o pintor dos bailes, dos almoços e da alegria de viver, que pintou até ao fim apesar da artrite",
+   "ficha": {
+    "Nascimento e morte": "25 de fevereiro de 1841, em Limoges (França); 3 de dezembro de 1919, em Cagnes, no sul de França, aos 78 anos",
+    "Área": "Pintura; um dos fundadores do Impressionismo",
+    "Obras essenciais": "«O Camarote» (1874), «Baile no Moulin de la Galette» (1876), «Madame Charpentier e os Filhos» (1878) e «O Almoço dos Remadores» (1880–81)",
+    "Companheiros": "Claude Monet, Alfred Sisley e Frédéric Bazille, que conheceu no ateliê de Charles Gleyre; através de Bazille, Cézanne e Pissarro",
+    "Atualidade": "107 anos da morte a 3 de dezembro; exposição «Renoir and Love», com mais de 50 pinturas, na National Gallery de Londres até 31 de janeiro de 2027, depois de passar pelo Museu d'Orsay, em Paris",
+    "Curiosidade": "Começou a trabalhar aos 13 anos a pintar flores em pratos de porcelana"
+   },
+   "texto": [
+    "Faz hoje 107 anos que morreu Pierre-Auguste Renoir. O pintor francês morreu a 3 de dezembro de 1919, em Cagnes, junto ao Mediterrâneo, com 78 anos. Foi um dos fundadores do Impressionismo e ficou conhecido por cenas de gente feliz: bailes ao ar livre, almoços à beira-rio, retratos cheios de luz. Por estes dias, mais de 50 quadros dele estão reunidos na National Gallery, em Londres, até 31 de janeiro.",
+    "A história começa longe dos museus. Renoir nasceu em Limoges, em 1841, numa família modesta, e aos 13 anos foi aprendiz numa fábrica de porcelana, onde pintava ramos de flores em pratos. Depois pintou leques e panos. Em 1862 entrou no ateliê do pintor Charles Gleyre, em Paris, onde conheceu Claude Monet, Alfred Sisley e Frédéric Bazille. O grupo queria uma pintura mais próxima da vida, e em 1874 organizou uma exposição à margem do Salão oficial: foi o nascimento do Impressionismo.",
+    "O estilo de Renoir é fácil de reconhecer: pinceladas soltas, cores quentes, luz filtrada pelas árvores a cair sobre rostos e vestidos. O «Baile no Moulin de la Galette», de 1876, mostra uma tarde de dança num bairro popular de Montmartre e faz 150 anos em 2026; é a peça central da exposição atual. «O Almoço dos Remadores» (1880–81) junta amigos numa varanda à beira do Sena. A meio dos anos 1880, Renoir afastou-se do Impressionismo e passou a desenhar as figuras com contornos mais firmes.",
+    "Os últimos anos foram de luta. Por volta de 1890, foi-lhe diagnosticada artrite reumatoide, que lhe foi tirando os movimentos. Mudou-se para o sul de França e não parou de pintar. Em 1919, poucos meses antes de morrer, foi levado em cadeira de rodas pelas salas do Louvre para ver um quadro seu exposto ao lado de uma obra de Veronese. Morreu de pneumonia. Um dos filhos, Jean Renoir, viria a ser um dos grandes realizadores do cinema francês."
+   ],
+   "fontes": [
+    {
+     "nome": "Encyclopaedia Britannica – Pierre-Auguste Renoir",
+     "url": "https://www.britannica.com/biography/Pierre-Auguste-Renoir"
+    },
+    {
+     "nome": "The Eclectic Light Company – «Commemorating the centenary of Auguste Renoir's death» (3 dez. 2019)",
+     "url": "https://eclecticlight.co/2019/12/03/commemorating-the-centenary-of-auguste-renoirs-death/"
+    },
+    {
+     "nome": "Sotheby's – «Renoir and Love» at the National Gallery",
+     "url": "https://www.sothebys.com/en/museums/national-gallery/exhibitions/renoir-and-love-at-the-national-gallery"
+    },
+    {
+     "nome": "City Or City – «Renoir at the Musée d'Orsay 2026: Two Major Exhibitions»",
+     "url": "https://cityorcity.com/renoir-at-musee-dorsay-2026/"
+    }
+   ],
+   "nota": "Datas e locais de nascimento e morte, aprendizagem na porcelana aos 13 anos, leques, Gleyre (1862), Monet, Sisley, Bazille, Cézanne e Pissarro, exposição de 1874, obras e datas e afastamento do Impressionismo a meio dos anos 1880 segundo a Britannica. Artrite reumatoide diagnosticada no início dos anos 1890, mudança para o sul, visita ao Louvre em 1919 com o quadro ao lado de um Veronese e pneumonia segundo o Eclectic Light Company. Exposição «Renoir and Love» na National Gallery (3 out. 2026 a 31 jan. 2027, mais de 50 pinturas, 150 anos do «Baile no Moulin de la Galette») segundo a Sotheby's; passagem pelo Museu d'Orsay (17 mar. a 19 jul. 2026) e coorganização com a National Gallery segundo o City Or City. Não se confirmou que o «Baile no Moulin de la Galette» esteja de facto em Londres (é a obra destacada pela Sotheby's). Que Jean Renoir foi realizador de cinema é conhecimento geral (a Britannica consultada só o refere como filho). A descrição de Montmartre e do Sena resulta de conhecimento geral sobre as obras. A página do Museu d'Orsay não pôde ser aberta. A imagem é uma obra no domínio público, escolhida a partir dos resultados de pesquisa do Commons; a página do ficheiro não pôde ser aberta e a descrição resulta do nome do ficheiro e de conhecimento geral sobre a obra (original no Museu d'Orsay).",
+   "imagem": {
+    "commons": "Renoir, Pierre-Auguste - Dance at Le Moulin de la Galette, 1876.jpg",
+    "tipo": "obra",
+    "alt": "Pintura de uma multidão a dançar e a conversar ao ar livre, debaixo de árvores, com manchas de luz do sol nas roupas e nos rostos",
+    "legenda": "«Baile no Moulin de la Galette», de Pierre-Auguste Renoir (1876), obra no domínio público"
+   }
+  },
+  {
+   "rubrica": "sabias",
+   "titulo": "Sabias que o Impressionismo deve muito a um tubo de tinta inventado por um retratista americano?",
+   "texto": [
+    "Antes de 1841, pintar ao ar livre era uma complicação. As tintas a óleo eram guardadas em bexigas de porco atadas com um fio. Para usar a tinta, o pintor furava a bexiga com um prego ou um alfinete, e depois não havia forma de a fechar bem. As bexigas viajavam mal e rebentavam com facilidade. Havia seringas de vidro, mas eram pouco práticas para levar para o campo.",
+    "A solução veio de um pintor de retratos norte-americano a viver em Londres, John Goffe Rand. A 11 de setembro de 1841, pediu a patente de um tubo de metal dobrável, com tampa de rosca, que não pingava e se podia abrir e fechar as vezes que fosse preciso. Os tubos funcionavam melhor em estanho, chumbo ou peltre. Parece pouco, mas mudou tudo: as tintas passaram a caber num bolso.",
+    "Com a tinta pronta a usar e fácil de transportar, os pintores puderam sair dos ateliês e pintar diretamente na natureza, nos jardins, nos cafés e à beira-mar, «en plein air», como dizem os franceses. Foi exatamente isso que fizeram os impressionistas, que queriam apanhar a luz de um momento em uma ou duas sessões. Os tubos também facilitaram o acesso a pigmentos novos da química industrial, como o amarelo de crómio e o verde-esmeralda.",
+    "O próprio Renoir reconheceu a dívida. Segundo o filho, o realizador Jean Renoir, o pintor dizia que sem as tintas em tubo não teria havido Cézanne, nem Monet, nem Sisley, nem Pissarro, nem Impressionismo. Da próxima vez que vires uma bisnaga de tinta numa loja de material de desenho, já sabes: é um pequeno pedaço da história da arte."
+   ],
+   "fontes": [
+    {
+     "nome": "History Today – «John Goffe Rand Invents Paint Tubes»",
+     "url": "https://www.historytoday.com/archive/months-past/john-goffe-rand-invents-paint-tubes"
+    },
+    {
+     "nome": "Smithsonian Magazine – «Never Underestimate the Power of a Paint Tube»",
+     "url": "https://www.smithsonianmag.com/arts-culture/never-underestimate-the-power-of-a-paint-tube-36637764/"
+    },
+    {
+     "nome": "Rehs Galleries – «Tubes: The Invention That Made Art Modern» (2023)",
+     "url": "https://rehs.com/eng/2023/07/tubes-the-invention-that-made-art-modern/"
+    }
+   ],
+   "nota": "Bexigas de porco atadas com fio segundo as três fontes; furadas com prego ou alfinete e impossíveis de voltar a fechar segundo a Smithsonian e a Rehs; seringas de vidro segundo a Rehs. Patente a 11 set. 1841 segundo a History Today e a Rehs; materiais (estanho, chumbo, peltre) e ida de Rand para Inglaterra em 1831 segundo a History Today; tampa de rosca e Rand em Londres em 1841 segundo a Smithsonian. As fontes divergem na origem de Rand (New Hampshire na History Today, Charleston na Smithsonian), por isso escreve-se apenas «norte-americano». Pintura ao ar livre e pigmentos novos (amarelo de crómio, verde-esmeralda) segundo a Smithsonian; «en plein air» e uma ou duas sessões segundo a Rehs. A frase de Renoir aparece com redações ligeiramente diferentes nas três fontes; a Rehs atribui-a ao relato de Jean Renoir; escreve-se em discurso indireto. A Rehs nota que a Winsor & Newton também reclama a invenção dos tubos, o que não se aprofundou. A imagem é uma obra no domínio público, escolhida a partir dos resultados de pesquisa do Commons; a página do ficheiro não pôde ser aberta e a descrição resulta do nome do ficheiro e de conhecimento geral sobre a obra (original no Wadsworth Atheneum, Hartford).",
+   "imagem": {
+    "commons": "Pierre-Auguste Renoir - Claude Monet painting in his Garden at Argenteuil.jpg",
+    "tipo": "obra",
+    "alt": "Pintura de Claude Monet de pé, num jardim florido, a pintar num cavalete ao ar livre",
+    "legenda": "«Claude Monet a pintar no seu jardim em Argenteuil», de Pierre-Auguste Renoir (1873): a pintura ao ar livre que os tubos de tinta tornaram possível (obra em domínio público)"
+   }
+  },
+  {
+   "rubrica": "movimento",
+   "titulo": "O Espaço do Tempo: o convento de Montemor-o-Novo onde se criam, longe dos holofotes, muitos dos espetáculos de dança e teatro do país",
+   "ficha": {
+    "Origem": "Associação cultural fundada em 2000 pelo coreógrafo Rui Horta, em Montemor-o-Novo (Alentejo)",
+    "Onde": "Convento da Saudação, antigo convento dominicano dentro das muralhas do castelo de Montemor-o-Novo",
+    "Área": "Artes performativas contemporâneas (dança, teatro, performance): residências artísticas, bolsas de criação, festival #ETFEST e Plataforma Portuguesa de Artes Performativas",
+    "Participantes": "Artistas que lá começaram ou cresceram, como Tiago Rodrigues, Marlene Monteiro Freitas, Tânia Carvalho, Pedro Penim, Jorge Andrade, Sofia Dias e Vítor Roriz e Marco da Silva Ferreira",
+    "Atualidade": "Anunciou a 29 de novembro as quatro bolsas de criação de 25 mil euros da 7.ª edição; em dezembro recebe residências de criação de vários grupos portugueses e estrangeiros"
+   },
+   "texto": [
+    "Muitos espetáculos que chegam aos palcos de Lisboa, do Porto ou do estrangeiro nasceram num convento alentejano. O Espaço do Tempo, em Montemor-o-Novo, recebe artistas para criar com tempo, espaço, casa e comida. Foi fundado em 2000 pelo coreógrafo Rui Horta e diz-se o maior centro de produção e residências artísticas do país. A 29 de novembro, anunciou os vencedores de quatro bolsas de criação de 25 mil euros cada.",
+    "A casa é o Convento da Saudação, um antigo convento dominicano dentro das muralhas do castelo da vila. Ali, coreógrafos, encenadores e intérpretes passam semanas a ensaiar, a experimentar e a errar, sem a pressão de estrear logo. As residências passaram de 36 em 2010 para cerca de 60 a 70 por ano, segundo a Direção-Geral das Artes. Em dezembro, por exemplo, estão lá o coreógrafo Joclécio Azevedo, uma escola de coreografia britânica e dois projetos de criadoras portuguesas e brasileiras.",
+    "Pela casa passaram nomes que hoje são referência: Tiago Rodrigues, que dirige o Festival de Avignon, a coreógrafa Marlene Monteiro Freitas, Tânia Carvalho, Pedro Penim, Sofia Dias e Vítor Roriz, Marco da Silva Ferreira. A associação organiza ainda a Plataforma Portuguesa de Artes Performativas, uma montra bienal de artistas portugueses para programadores estrangeiros, e o festival #ETFEST. Também trabalha com a comunidade local: coros, escolas e grupos de teatro amador.",
+    "Porque é que isto importa? Porque criar demora, e o Espaço do Tempo dá esse tempo. As bolsas, apoiadas pela Fundação «la Caixa» com o BPI, já apoiaram 30 projetos desde 2020. As desta 7.ª edição, escolhidas entre 60 candidaturas, vão para Beatriz Pereira (Bea_were), Carminda Soares, Eríc Amorim dos Santos e Jorge Ciprianno, que estreiam os trabalhos em novembro de 2027, no #ETFEST. Rui Horta deixou a direção artística em 2022, mas continuou como presidente da associação."
+   ],
+   "fontes": [
+    {
+     "nome": "O Espaço do Tempo – site oficial",
+     "url": "https://www.oespacodotempo.pt/en"
+    },
+    {
+     "nome": "Ardina do Alentejo – «O Espaço do Tempo, em Montemor-o-Novo, atribui quatro bolsas de criação de 25 mil euros cada» (29 nov. 2026)",
+     "url": "https://ardinadoalentejo.pt/2026/11/29/o-espaco-do-tempo-em-montemor-o-novo-atribui-quatro-bolsas-de-criacao-de-25-mil-euros-cada/"
+    },
+    {
+     "nome": "DGArtes – O Espaço do Tempo, Associação Cultural (ficha da entidade)",
+     "url": "https://www.dgartes.gov.pt/pt/entidade/1117"
+    },
+    {
+     "nome": "e-cultura (Lusa/Público) – «Rui Horta deixa O Espaço do Tempo com criação que envolve habitantes de Montemor-o-Novo» (2022)",
+     "url": "https://www.e-cultura.pt/artigo/30322"
+    },
+    {
+     "nome": "O Espaço do Tempo – Apresentação (documento institucional, c. 2004–2005)",
+     "url": "https://laportabcn.com/sites/default/files/Presentaci%C3%B3n%20de%20O%20Espa%C3%A7o%20do%20Tempo%20(en%20portugu%C3%A9s).pdf"
+    }
+   ],
+   "nota": "Fundação em 2000 por Rui Horta no Convento da Saudação, bolsas da 7.ª edição (quatro de 25 mil euros, Fundação «la Caixa» e BPI, 60 candidaturas, vencedores, estreia em novembro de 2027 no #ETFEST, 30 projetos desde 2020) e Plataforma Portuguesa de Artes Performativas segundo o Ardina do Alentejo (29 nov.). «Maior centro de produção e residências artísticas» (autodescrição), evolução das residências (36 em 2010, 60–70 por ano), artistas associados e trabalho com a comunidade segundo a ficha da DGArtes (sem data; a DGArtes ainda indica Rui Horta como diretor artístico, o que parece desatualizado). Saída de Rui Horta da direção artística em 2022, mantendo-se presidente, e sucessão por Pedro Barreiro segundo a Lusa/Público (e-cultura); o Ardina apresenta Elisabetta Bisaro como futura diretora artística, por isso não se nomeia a direção atual. Convento dominicano dentro das muralhas do castelo segundo o documento institucional antigo. Residências de dezembro segundo o site oficial. Tiago Rodrigues como diretor do Festival de Avignon é conhecimento geral. O caráter bienal da Plataforma segundo o Ardina. A imagem é ilustrativa: não se encontrou nos resultados de pesquisa do Commons um ficheiro identificável do Convento da Saudação; usa-se uma fotografia do castelo de Montemor-o-Novo, escolhida a partir dos resultados de pesquisa; a página do ficheiro não pôde ser aberta e o conteúdo exato da fotografia não foi verificado.",
+   "imagem": {
+    "commons": "Castelo de Montemor-o-Novo3.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Muralhas do castelo de Montemor-o-Novo, no Alentejo",
+    "legenda": "O castelo de Montemor-o-Novo, dentro de cujas muralhas fica o Convento da Saudação, casa d'O Espaço do Tempo (imagem ilustrativa; não mostra o convento nem atividades da associação)"
+   }
+  }
+ ],
+ "agenda_aviso": "Deslocações: segundo a Metro do Porto (notícia de 27 de novembro, reconfirmada hoje), a greve dos maquinistas convocada pelo SMAQ (Sindicato Nacional dos Maquinistas dos Caminhos de Ferro Portugueses) prolonga-se até sexta, 4 de dezembro, com impacto «ligeiro» e serviço próximo do habitual. Hoje, quinta, 3, e amanhã, sexta, 4, a Linha Amarela (D) passa a cada 5 minutos das 07:00 às 10:00 e a cada 6 das 16:00 às 20:00; a Azul (A) a cada 12 minutos das 07:00 às 10:00 e a cada 15 das 10:00 às 22:00; a Laranja (F) a cada 12 minutos das 07:00 às 10:00 e a cada 15 até às 20:00; a Vermelha (B) e a Verde (C) a cada 15 minutos nas horas de ponta; e a Violeta (E, aeroporto) a cada 30 minutos. Segundo a Metro, os horários voltam à normalidade depois de dia 4, pelo que sábado, 5, e domingo, 6, devem ter serviço normal. STCP: a página de alterações de serviço não mostra greves para estes dias, mas desde 1 de dezembro as linhas 200, 201, 202, 208, 304, 400, 501, 600, 703, 901, 904, 905 e 906 têm desvios por causa dos concertos de Natal (NAPA no sábado, 5, e Luís Trigacheiro no domingo, 6, às 18:00 nos Aliados) e há outros desvios por obras (Rua da Restauração, Rua da Alegria, Marquês); Linha Azul da STCP: 226 158 158. CP: não foi encontrado nenhum pré-aviso de greve com datas para estes dias; o JN e a TSF noticiaram que um sindicato de maquinistas ameaça nova greve em dezembro se a CP não responder às reivindicações, mas não foi possível abrir esses artigos para ver datas. Mais para o fim de semana: no sábado, 5, a Agenda Porto anuncia, gratuitos, «Pai Natal no Bolhão» (11:00–13:00, Mercado do Bolhão) e a parada «Natal em Movimento» (17:00, do Largo do Amor de Perdição à Árvore de Natal, repetida no domingo, 6, à mesma hora); o Planetário tem sessões às 15:00 («Vitor e Sofia vão à Lua») e às 16:00 («Buracos Negros Supermassivos») e está encerrado ao domingo; «L'amour du risque» tem sessão às 16:00 no Rivoli, «When I Saw the Sea» às 19:30 no Campo Alegre e o «Auto da Barca do Inferno» às 19:00 no TNSJ; e no domingo, 6, às 11:15, o Batalha Centro de Cinema exibe nas Matinés do Cineclube «Hoodoo McFiggin's Christmas» (Eva Szasz, 1995) e «Plácido» (Luis García Berlanga, 1961), M/12, preço por confirmar. A Casa da Música não tem concertos anunciados para hoje, quinta, 3. Não foi encontrada informação de esgotado em nenhum dos eventos. Fontes consultadas hoje: a notícia da Metro do Porto sobre a greve; o artigo do Observador de 25 de novembro sobre a greve no metro; a página de alterações de serviço da STCP; a agenda da Casa da Música e as páginas de «Vozes da Rádio – 35 anos», «A nona de Mahler» e «Jane Monheit»; as páginas de «Panda Bear & Sonic Boom» (Teatro Municipal do Porto) e versões espelho das de «L'amour du risque» e «When I Saw the Sea»; os horários e o preçário do Planetário do Porto; o calendário, a bilheteira e as páginas de «Black Peter», «A Carrinha», «Hoodoo McFiggin's Christmas + Plácido» e das Matinés do Cineclube do Batalha Centro de Cinema; na Agenda Porto, a página inicial e o calendário em inglês, a página do Coliseu e as páginas de «Beat Raíz», «Coros pela cidade», «NAPA», «Pai Natal no Bolhão», «Natal em Movimento» (dia 6), «Um Lugar Desconhecido» e «Luís Trigacheiro»; e as páginas da Time Out Porto sobre o «Auto da Barca do Inferno», «Roda-Viva», o Mercado de Natal da Batalha e o de Serralves. Não foi possível abrir: as páginas e a bilheteira do TNSJ (sessões e preços do «Auto da Barca do Inferno» e de «Roda-Viva» só na Time Out), a página oficial do Mercado de Natal de Serralves de 2026, a página da Agenda Porto sobre «Roda-Viva» e sobre o filme «Sirât» (Batalha, dia 4), os artigos do JN e da TSF sobre uma possível greve na CP, a página da STCP sobre «greve parcial» e o site do Coliseu (a Agenda Porto não lista espetáculos no Coliseu entre 3 e 6). Onde se lê «Por confirmar» ou falta um dado, ele não estava na fonte.",
+ "agenda": [
+  {
+   "dia": "2026-12-03",
+   "eventos": [
+    {
+     "nome": "Compagnie Bakélite: «L'amour du risque»",
+     "descricao": "Um bailado de robôs aspiradores: um homem espera um jantar romântico à luz das velas, mas o serviço automático, gerido por inteligência artificial, descamba e as máquinas parecem ganhar vontade própria.",
+     "horario": "10:30 e 14:30",
+     "tipo": "Teatro / Família",
+     "local": "Teatro Rivoli, Praça D. João I, 4000-295 Porto (Pequeno Auditório)",
+     "preco": "2,50 €",
+     "url": "https://mail.teatromunicipaldoporto.pt/en/programa/compagnie-bak-lite-l-amour-du-risque-amor-ao-risco/",
+     "ligacao": "Teatro Municipal do Porto",
+     "nota": "M/6, 30 minutos. Sessões (3 às 10:30 e 14:30; 4 às 10:30; 5 às 16:00), sala e preço reconfirmados hoje numa versão espelho (mail.) da página do Teatro Municipal do Porto, com bilhetes na BOL (tmp.bol.pt), sem indicação de esgotado; a Agenda Porto lista o espetáculo de 3 a 5. As sessões de dia de semana podem ter muitas escolas. Evento repetido das edições anteriores."
+    },
+    {
+     "nome": "«Beat Raíz», pelo Balleteatro",
+     "descricao": "Dança urbana contemporânea a partir das raízes culturais portuguesas, a ligar tradição e presente, o coletivo e o individual.",
+     "horario": "18:30",
+     "tipo": "Natal / Dança (gratuito)",
+     "local": "Largo do Amor de Perdição (Campo dos Mártires da Pátria), Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.agenda-porto.pt/en/evento/0312-beat-raiz/",
+     "ligacao": "Agenda Porto",
+     "nota": "Data, hora, local e entrada livre reconfirmados hoje na página do evento da Agenda Porto, com sala de regulação sensorial e espaço de brincadeira para crianças, ambos gratuitos; à mesma hora e no mesmo largo atua o Rancho Folclórico de Paranhos («Ranchos pela Cidade»). A lista do ciclo «Programação de Natal do Porto» mostra também uma sessão a 4 de dezembro às 18:30 (página própria, não aberta hoje). Duração não indicada. Ao ar livre: pode depender do tempo. Evento repetido das edições anteriores."
+    },
+    {
+     "nome": "«Auto da Barca do Inferno», de Gil Vicente, encenação de Marta Pazos",
+     "descricao": "Mortas, as personagens chegam a um cais onde um Anjo e um Diabo decidem quem segue para o Paraíso e quem vai para o Inferno; a peça de Gil Vicente volta ao palco numa versão colorida, entre teatro, dança e artes visuais, em coprodução com o Centro Dramático Galego.",
+     "horario": "19:00",
+     "tipo": "Teatro",
+     "local": "Teatro Nacional São João, Praça da Batalha, 4000-101 Porto",
+     "preco": "7 € a 16,80 € (segundo a Time Out Porto; por confirmar no TNSJ)",
+     "url": "https://www.timeout.pt/porto/pt/teatro/auto-da-barca-do-inferno-1",
+     "ligacao": "Time Out Porto",
+     "nota": "Sessão de quinta, 3, às 19:00 e preços reconfirmados hoje apenas na página da Time Out Porto (sessões de 3 a 13 de dezembro). A página e a bilheteira do TNSJ não foram abertas hoje, por isso a ligação é a da Time Out; na edição de ontem a CH Magazine indicava outros preços (10 € a 24 €, camarotes a 40 €), M/14 e cerca de 90 minutos, dados não reconfirmados hoje. Lotação por confirmar. Evento repetido das edições anteriores."
+    },
+    {
+     "nome": "«Black Peter» (Černý Petr), de Miloš Forman",
+     "descricao": "Um rapaz de 16 anos começa a trabalhar numa mercearia, onde tem de vigiar os clientes que roubam, e descobre a arbitrariedade das regras sociais e o choque de gerações; premiado em Locarno, é uma obra-chave da Nova Vaga checa.",
+     "horario": "19:15",
+     "tipo": "Cinema",
+     "local": "Batalha Centro de Cinema, Praça da Batalha, 47, 4000-101 Porto",
+     "preco": "Por confirmar (sessão regular do Batalha: 5 €, segundo a página da bilheteira)",
+     "url": "https://www.batalhacentrodecinema.pt/en/program/black-peter-1784046353940/",
+     "ligacao": "Batalha Centro de Cinema",
+     "nota": "Checoslováquia, 1964; 89 minutos; M/12; falado em checo com legendas em português; ciclo «Miloš Forman — Entre a performance e a rebeldia». Data e hora confirmadas hoje no calendário do Batalha; a página do filme não indica sala nem preço. A bilheteira indica 5 € por sessão regular e 50% de desconto com Porto. card, estudantes, maiores de 65 e desempregados."
+    },
+    {
+     "nome": "Panda Bear & Sonic Boom: «A ? of WHEN»",
+     "descricao": "O duo apresenta o segundo álbum a meias: dez canções com loops de harpa, steel drums, pedal steel e ecos de mariachi, sobre o cansaço digital, a confusão política e a ansiedade ecológica, mas com espírito otimista.",
+     "horario": "21:30",
+     "tipo": "Música",
+     "local": "Teatro Rivoli, Praça D. João I, 4000-295 Porto (Grande Auditório)",
+     "preco": "12 €",
+     "url": "https://teatromunicipaldoporto.pt/en/programa/panda-bear-sonic-boom-a-of-when/",
+     "ligacao": "Teatro Municipal do Porto",
+     "nota": "M/6, 1 hora. Data, hora, sala e preço reconfirmados hoje na página do Teatro Municipal do Porto (bilhetes na BOL), sem indicação de esgotado. Evento repetido das edições anteriores."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-04",
+   "eventos": [
+    {
+     "nome": "Sessão de planetário à escolha do público",
+     "descricao": "Ao fim da tarde dos dias úteis, o Planetário do Porto abre a cúpula ao público geral numa sessão cujo filme é escolhido pelos primeiros visitantes a chegar.",
+     "horario": "16:00",
+     "tipo": "Família / Ciência",
+     "local": "Planetário do Porto – Centro Ciência Viva, Rua das Estrelas, s/n, 4150-762 Porto",
+     "preco": "6,60 € (adulto); 4,40 € (3–17 anos e maiores de 65); 15,40 € (família); grátis até aos 2 anos",
+     "url": "https://www.planetario.up.pt/pt/planear/horarios",
+     "ligacao": "Planetário do Porto",
+     "nota": "Sessão das 16:00 de sexta, 4, reconfirmada hoje na página de horários (das 10:00 às 16:00 há sessões para escolas; também há sessão às 16:00 na quinta, 3); preços reconfirmados hoje no preçário (30% de desconto com cartão U. Porto ou Porto. card e 10% com bilhete de comboio da CP, não acumuláveis nem válidos no bilhete de família). Reservas na BOL, pelo 226 089 800 ou bilheteira@planetario.up.pt. Duração não indicada. Evento repetido das edições anteriores."
+    },
+    {
+     "nome": "ProVocal Ensemble – «Coros pela cidade» no Mercado de Natal",
+     "descricao": "Concerto de Natal que mistura música sacra, obras de compositores contemporâneos e clássicos da época, no meio das bancas do IX Mercado de Natal da Batalha.",
+     "horario": "18:00",
+     "tipo": "Natal / Música (gratuito)",
+     "local": "Praça da Batalha, Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.agenda-porto.pt/en/evento/0412-coros-pela-cidade/",
+     "ligacao": "Agenda Porto",
+     "nota": "Data, hora, local e entrada livre reconfirmados hoje na página do evento da Agenda Porto. O Mercado de Natal da Batalha abre às 10:00, com entrada livre, até 27 de dezembro (Time Out Porto, reconfirmado hoje; hora de fecho não indicada). Duração não indicada. Ao ar livre: pode depender do tempo. Evento repetido da edição de ontem."
+    },
+    {
+     "nome": "Ali Chahrour: «When I Saw the Sea»",
+     "descricao": "Três mulheres dão voz às muitas trabalhadoras domésticas migrantes no Líbano e ao sistema Kafala que as prende, num espetáculo de movimento e música que oscila entre a exploração e a liberdade, o luto e a celebração da vida.",
+     "horario": "19:30",
+     "tipo": "Dança / Teatro",
+     "local": "Teatro Campo Alegre (Auditório), Rua das Estrelas, 4150-762 Porto",
+     "preco": "9 €",
+     "url": "https://mail.teatromunicipaldoporto.pt/en/programa/ali-charour-when-i-saw-the-sea-962/",
+     "ligacao": "Teatro Municipal do Porto",
+     "nota": "M/12, 1h10. Falado em árabe, amárico e inglês, com legendas em português e inglês. Sessões de sexta, 4, e sábado, 5, às 19:30, sala e preço reconfirmados hoje numa versão espelho (mail.) da página do Teatro Municipal do Porto (bilhetes na BOL), sem indicação de esgotado. Evento repetido da edição de ontem."
+    },
+    {
+     "nome": "«Auto da Barca do Inferno», de Gil Vicente, encenação de Marta Pazos",
+     "descricao": "Mortas, as personagens chegam a um cais onde um Anjo e um Diabo decidem quem segue para o Paraíso e quem vai para o Inferno; a peça de Gil Vicente volta ao palco numa versão colorida, entre teatro, dança e artes visuais, em coprodução com o Centro Dramático Galego.",
+     "horario": "21:00",
+     "tipo": "Teatro",
+     "local": "Teatro Nacional São João, Praça da Batalha, 4000-101 Porto",
+     "preco": "7 € a 16,80 € (segundo a Time Out Porto; por confirmar no TNSJ)",
+     "url": "https://www.timeout.pt/porto/pt/teatro/auto-da-barca-do-inferno-1",
+     "ligacao": "Time Out Porto",
+     "nota": "Sessão de sexta, 4, às 21:00 e preços reconfirmados hoje apenas na página da Time Out Porto (sessões de 3 a 13 de dezembro). A página e a bilheteira do TNSJ não foram abertas hoje, por isso a ligação é a da Time Out; na edição de ontem a CH Magazine indicava outros preços (10 € a 24 €, camarotes a 40 €), M/14 e cerca de 90 minutos, dados não reconfirmados hoje. Lotação por confirmar. Evento repetido das edições anteriores."
+    },
+    {
+     "nome": "Vozes da Rádio – 35 anos",
+     "descricao": "O grupo vocal portuense festeja 35 anos com um novo disco de originais, «As Vozes da Rádio», num concerto de harmonias vocais com apoio instrumental leve, reflexo das muitas colaborações do grupo.",
+     "horario": "21:30",
+     "tipo": "Música",
+     "local": "Casa da Música (Sala Suggia), Av. da Boavista, 604-610, 4149-071 Porto",
+     "preco": "12 € a 15 €",
+     "url": "https://casadamusica.com/en/event/vozes-da-radio-35-years/?selected_session=56326",
+     "ligacao": "Casa da Música",
+     "nota": "M/6. Data, hora, sala e preços (12 € a 15 €; 25% de desconto com cartão Amigo) reconfirmados hoje na página do concerto e na agenda da Casa da Música, sem indicação de esgotado. A página não detalha os preços por zona nem a duração. Evento repetido da edição de ontem."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-05",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal de Serralves",
+     "descricao": "O parque de Serralves enche-se de bancas de design, decoração, acessórios, artigos para crianças, ilustração, produtos gourmet e biológicos e comida de rua, com concertos, teatro e oficinas para famílias.",
+     "horario": "10:00–19:00",
+     "tipo": "Natal / Mercado e família (gratuito)",
+     "local": "Parque de Serralves, Rua D. João de Castro, 210, 4150-417 Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.timeout.pt/porto/pt/coisas-para-fazer/mercado-de-natal-de-serralves",
+     "ligacao": "Time Out Porto",
+     "nota": "Datas (5 a 8 de dezembro), horário e entrada livre no parque reconfirmados hoje na página da Time Out Porto, que diz que o programa detalhado «será revelado em breve». A página oficial de Serralves não foi aberta hoje (na edição de ontem indicava 55 expositores no Octógono da Pá e na Alameda dos Liquidâmbares). Ao ar livre: pode depender do tempo."
+    },
+    {
+     "nome": "«Roda-Viva (a Menina e o Círculo)»",
+     "descricao": "Circo, dança, desenho e música contam a história de Carolina, uma colecionadora que tenta apanhar e guardar o que acha mais belo e importante no mundo: os sonhos. Em palco, uma bailarina, uma ilustradora e um músico.",
+     "horario": "11:00",
+     "tipo": "Teatro / Família",
+     "local": "Teatro Carlos Alberto, Rua das Oliveiras, 43, 4050-449 Porto",
+     "preco": "12 €",
+     "url": "https://www.timeout.pt/porto/pt/teatro/roda-viva-a-menina-e-o-circulo",
+     "ligacao": "Time Out Porto",
+     "nota": "Sessão de sábado, 5, às 11:00, local e preço confirmados hoje na página da Time Out Porto (bilhetes no site do TNSJ, não aberto hoje); a Agenda Porto lista o espetáculo no TeCA de 3 a 5 de dezembro, mas não foi possível abrir a página do evento para ver as restantes sessões. Idade recomendada e duração não indicadas."
+    },
+    {
+     "nome": "«A Carrinha», de Eloy Calvo – sessão especial para famílias",
+     "descricao": "Oso, 45 anos, acabado de se divorciar, vive numa carrinha em Barcelona com a filha de seis anos enquanto tenta refazer a vida; um filme entre imagem real e animação, adaptado de uma banda desenhada, sobre a vida nas margens, os laços de família e as segundas oportunidades.",
+     "horario": "15:15",
+     "tipo": "Cinema / Família",
+     "local": "Batalha Centro de Cinema, Praça da Batalha, 47, 4000-101 Porto",
+     "preco": "Por confirmar (sessões para famílias do Batalha: 2,50 €, segundo a página da bilheteira)",
+     "url": "https://www.batalhacentrodecinema.pt/en/program/a-carrinha-1784286974829/",
+     "ligacao": "Batalha Centro de Cinema",
+     "nota": "88 minutos; M/6, recomendado a partir dos 8 anos; falado em catalão com legendas em português. Data e hora confirmadas hoje no calendário do Batalha («Especial Famílias com a Bedeteca»); depois da sessão, conversa no High Life Bar com o realizador, o autor da banda desenhada, Martin Tognola, e Bruno Dias (Bedeteca do Porto). A página do filme não indica sala nem preço."
+    },
+    {
+     "nome": "NAPA apresenta «Semitrópico»",
+     "descricao": "A banda que levou «Deslocado» ao Festival da Canção e à Eurovisão de 2025 toca ao vivo o terceiro álbum de originais, num concerto gratuito do programa de Natal da cidade.",
+     "horario": "18:00",
+     "tipo": "Natal / Música (gratuito)",
+     "local": "Avenida dos Aliados, Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.agenda-porto.pt/en/evento/512-napa/",
+     "ligacao": "Agenda Porto",
+     "nota": "Data, hora, local e entrada livre reconfirmados hoje na página do evento da Agenda Porto, com interpretação em Língua Gestual Portuguesa e rampas de acesso. Duração não indicada. Ao ar livre: pode depender do tempo. Às 17:00 parte do Largo do Amor de Perdição a parada «Natal em Movimento», gratuita, rumo à Árvore de Natal (lista do ciclo de Natal da Agenda Porto). Evento repetido da edição de ontem."
+    },
+    {
+     "nome": "«A nona de Mahler» – despedida de Stefan Blunier",
+     "descricao": "A Orquestra Sinfónica do Porto Casa da Música toca a Sinfonia n.º 9 de Gustav Mahler no concerto de despedida de Stefan Blunier como maestro titular.",
+     "horario": "18:00",
+     "tipo": "Música",
+     "local": "Casa da Música (Sala Suggia), Av. da Boavista, 604-610, 4149-071 Porto",
+     "preco": "30 € a 34 €",
+     "url": "https://casadamusica.com/en/event/mahlers-ninth/?selected_session=47283",
+     "ligacao": "Casa da Música",
+     "nota": "M/6. Data, hora, sala, programa e preços (34 € nas filas A–K, 32 € nas L–U, 30 € nas UU–YY; 25% de desconto para Amigos e, nas filas L–YY, 50% para jovens até 30 anos, estudantes universitários e professores e estudantes de música, 20% para maiores de 65 e cartão BPI) reconfirmados hoje na página do concerto e na agenda da Casa da Música, sem indicação de esgotado. Duração não indicada. Evento repetido da edição de ontem."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-06",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal de Serralves (e museu gratuito no primeiro domingo do mês)",
+     "descricao": "Segundo dia do mercado no parque de Serralves, com design, decoração, artigos para crianças, produtos gourmet e comida de rua, concertos, teatro e oficinas; sendo o primeiro domingo do mês, também a entrada no Museu de Arte Contemporânea é gratuita.",
+     "horario": "10:00–19:00",
+     "tipo": "Natal / Mercado e exposições (gratuito)",
+     "local": "Parque de Serralves, Rua D. João de Castro, 210, 4150-417 Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.timeout.pt/porto/pt/coisas-para-fazer/mercado-de-natal-de-serralves",
+     "ligacao": "Time Out Porto",
+     "nota": "Datas (5 a 8 de dezembro), horário do mercado, entrada livre e gratuitidade do museu neste domingo confirmados hoje apenas na página da Time Out Porto; a página oficial de Serralves não foi aberta hoje, pelo que o horário do museu e as exposições em cartaz ficam por confirmar. Programa detalhado do mercado ainda não publicado. Ao ar livre: pode depender do tempo."
+    },
+    {
+     "nome": "«Um Lugar Desconhecido», pelo Teatro Pé de Vento",
+     "descricao": "Espetáculo para famílias sobre o amor, com um ouriço, um rato e a Lua na Mata dos Medos, pensado para crianças de várias idades, com ou sem necessidades específicas.",
+     "horario": "11:00",
+     "tipo": "Natal / Teatro e família (gratuito)",
+     "local": "Largo do Amor de Perdição (Campo dos Mártires da Pátria), Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.agenda-porto.pt/en/evento/0612-um-lugar-desconhecido/",
+     "ligacao": "Agenda Porto",
+     "nota": "Data, hora, local e acesso livre confirmados hoje na página do evento da Agenda Porto (ciclo «Programação de Natal do Porto»), com sala de regulação sensorial e espaço de brincadeira para crianças, ambos gratuitos. A página indica «Pé de Vento» sob o título, sem o identificar como organizador. Idade e duração não indicadas. Ao ar livre: pode depender do tempo."
+    },
+    {
+     "nome": "«Auto da Barca do Inferno», de Gil Vicente, encenação de Marta Pazos",
+     "descricao": "Mortas, as personagens chegam a um cais onde um Anjo e um Diabo decidem quem segue para o Paraíso e quem vai para o Inferno; a peça de Gil Vicente volta ao palco numa versão colorida, entre teatro, dança e artes visuais, em coprodução com o Centro Dramático Galego.",
+     "horario": "16:00",
+     "tipo": "Teatro",
+     "local": "Teatro Nacional São João, Praça da Batalha, 4000-101 Porto",
+     "preco": "7 € a 16,80 € (segundo a Time Out Porto; por confirmar no TNSJ)",
+     "url": "https://www.timeout.pt/porto/pt/teatro/auto-da-barca-do-inferno-1",
+     "ligacao": "Time Out Porto",
+     "nota": "Sessão de domingo, 6, às 16:00 e preços reconfirmados hoje apenas na página da Time Out Porto (sessões de 3 a 13 de dezembro). A página e a bilheteira do TNSJ não foram abertas hoje, por isso a ligação é a da Time Out; na edição de ontem a CH Magazine indicava outros preços (10 € a 24 €, camarotes a 40 €), M/14 e cerca de 90 minutos, dados não reconfirmados hoje. Lotação por confirmar. Evento repetido das edições anteriores."
+    },
+    {
+     "nome": "Luís Trigacheiro – concerto de Natal nos Aliados",
+     "descricao": "O cantor que junta o cante alentejano à pop, autor de «Meu Nome É Saudade» e «Quem me vê», atua de graça no programa de Natal da cidade.",
+     "horario": "18:00",
+     "tipo": "Natal / Música (gratuito)",
+     "local": "Avenida dos Aliados, Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.agenda-porto.pt/en/evento/612-luis-trigacheiro/",
+     "ligacao": "Agenda Porto",
+     "nota": "Data, hora, local e entrada livre confirmados hoje na página do evento da Agenda Porto, com interpretação em Língua Gestual Portuguesa e rampas de acesso. Duração não indicada. Ao ar livre: pode depender do tempo. Às 17:00 há nova parada «Natal em Movimento», do Largo do Amor de Perdição até à Árvore de Natal, gratuita (página do evento da Agenda Porto, confirmada hoje)."
+    },
+    {
+     "nome": "Jane Monheit: «I Am In Love! – Monheit Sings Porter»",
+     "descricao": "A cantora de jazz norte-americana presta homenagem a Cole Porter, com novos arranjos feitos para este projeto e um grupo de músicos a acompanhá-la.",
+     "horario": "19:00",
+     "tipo": "Música",
+     "local": "Casa da Música (Sala Suggia), Av. da Boavista, 604-610, 4149-071 Porto",
+     "preco": "30 € a 35 €",
+     "url": "https://casadamusica.com/en/event/jane-monheit-2/?selected_session=55568",
+     "ligacao": "Casa da Música",
+     "nota": "M/6. Data, hora, sala e preços (35 € nas filas A–L e camarotes, 32 € nas M–U, 30 € nas UU–YY; 25% de desconto para Amigos) confirmados hoje na página do concerto e na agenda da Casa da Música, sem indicação de esgotado; o cabeçalho da página indica «28 € a 35 €», o que não coincide com a tabela (o valor mínimo fica por confirmar). Músicos acompanhantes e duração não indicados."
+    }
+   ]
+  }
+ ],
+ "em_2_minutos": [
+  {
+   "texto": "Novos ataques russos mataram pelo menos 19 pessoas na Ucrânia, seis delas numa estação de autocarros em Carcóvia; em Kiev, um drone caiu à porta da embaixada alemã e danificou a Ópera.",
+   "noticia": 9
+  },
+  {
+   "texto": "A Guarda Civil espanhola diz ver indícios de um «papel relevante» de Pedro Sánchez numa alegada rede para travar investigações; o primeiro-ministro em funções nega tudo e não é arguido.",
+   "noticia": 10
+  },
+  {
+   "texto": "O IVA zero no cabaz vai hoje, às 15h, a debate de urgência no Parlamento, mas o PSD travou as tentativas de o pôr em prática antes da norma-travão de 1 de janeiro.",
+   "noticia": 13
+  },
+  {
+   "texto": "A NSA pede às redes militares dos EUA que passem «já» para cifras à prova de computadores quânticos, após descobertas não divulgadas de empresas de IA; as agências dizem não haver ameaça imediata.",
+   "noticia": 1
+  },
+  {
+   "texto": "Jensen Huang terá admitido à porta fechada, segundo congressistas, que chips da Nvidia foram desviados para a China; hoje às 15h de Lisboa responde em público no Senado americano.",
+   "noticia": 7
+  },
+  {
+   "texto": "A ESA publicou a 2 dez. o maior mapa da Via Láctea, feito com o telescópio Gaia: cerca de 2 mil milhões de estrelas, 23 buracos negros «adormecidos» e milhares de possíveis planetas gigantes.",
+   "noticia": 17
+  }
+ ],
+ "acompanhar": [
+  {
+   "quando": "Quinta, 3 dez.",
+   "texto": "Às 15h, debate de urgência no Parlamento sobre o IVA zero; à mesma hora, Jensen Huang, da Nvidia, responde no Senado americano. Às 20h14, a sonda Europa Clipper passa a cerca de 3200 km da Terra.",
+   "noticia": 13
+  },
+  {
+   "quando": "Sexta, 4 dez.",
+   "texto": "Último dia da Presidência Aberta de Seguro. Em Paris, França e Reino Unido organizam uma conferência sobre como travar a «frota sombra» russa.",
+   "noticia": 11
+  },
+  {
+   "quando": "Segunda, 7 dez.",
+   "texto": "A NASA prevê mostrar as primeiras imagens do telescópio espacial Roman, às 20h30 de Lisboa."
+  },
+  {
+   "quando": "Quarta e quinta, 9–10 dez.",
+   "texto": "Prevista a separação das duas sondas da BepiColombo em órbita de Mercúrio: o orbitador europeu MPO e o japonês Mio."
+  }
+ ],
+ "linkedin_abertura": "Novo dia de ataques russos na Ucrânia: pelo menos 19 mortos, uma estação de autocarros atingida em Carcóvia e um drone à porta da embaixada alemã em Kiev."
+}
