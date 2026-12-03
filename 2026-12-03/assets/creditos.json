@@ -1,0 +1,56 @@
+{
+ "img/01-kiev-opera-house-2019.jpg": {
+  "estado": "ok",
+  "autor": "Anntinomy",
+  "licenca": "CC BY-SA 4.0",
+  "origem": "https://commons.wikimedia.org/wiki/File:Kiev_Opera_House_2019.jpg"
+ },
+ "img/02-national-security-agency-headquarters-fort-meade-maryland.jpg": {
+  "estado": "ok",
+  "autor": "National Security Agency",
+  "licenca": "Public domain",
+  "origem": "https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg"
+ },
+ "img/03-prime-minister-petteri-orpo-and-spanish-prime-minister-pedro.jpg": {
+  "estado": "ok",
+  "autor": "FinnishGovernment",
+  "licenca": "CC BY 2.0",
+  "origem": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Petteri_Orpo_and_Spanish_Prime_Minister_Pedro_S%C3%A1nchez_met_in_Helsinki_12_March_2025_(54380774442)_(cropped).jpg"
+ },
+ "img/04-lisboa-assembleia-da-rep-blica.jpg": {
+  "estado": "ok",
+  "autor": "António M.L. Cabral",
+  "licenca": "CC BY 2.5",
+  "origem": "https://commons.wikimedia.org/wiki/File:Lisboa_-_Assembleia_da_Rep%C3%BAblica.jpg"
+ },
+ "img/05-milky-way-map-by-gaia-labelled-esa506075.jpg": {
+  "estado": "ok",
+  "autor": "European Space Agency",
+  "licenca": "CC BY-SA 3.0 igo",
+  "origem": "https://commons.wikimedia.org/wiki/File:Milky_Way_map_by_Gaia_(labelled)_ESA506075.jpg"
+ },
+ "img/06-pedro-pascal-by-gage-skidmore.jpg": {
+  "estado": "ok",
+  "autor": "Gage Skidmore",
+  "licenca": "CC BY-SA 3.0",
+  "origem": "https://commons.wikimedia.org/wiki/File:Pedro_Pascal_by_Gage_Skidmore.jpg"
+ },
+ "img/07-renoir-pierre-auguste-dance-at-le-moulin-de-la-galette-1876.jpg": {
+  "estado": "ok",
+  "autor": "Pierre-Auguste Renoir",
+  "licenca": "Public domain",
+  "origem": "https://commons.wikimedia.org/wiki/File:Renoir,_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette,_1876.jpg"
+ },
+ "img/08-pierre-auguste-renoir-claude-monet-painting-in-his-garden-at.jpg": {
+  "estado": "ok",
+  "autor": "Pierre-Auguste Renoir",
+  "licenca": "Public domain",
+  "origem": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Claude_Monet_painting_in_his_Garden_at_Argenteuil.jpg"
+ },
+ "img/09-castelo-de-montemor-o-novo3.jpg": {
+  "estado": "ok",
+  "autor": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+  "licenca": "CC BY 2.0",
+  "origem": "https://commons.wikimedia.org/wiki/File:Castelo_de_Montemor-o-Novo3.jpg"
+ }
+}
