@@ -1,0 +1,65 @@
+[
+ {
+  "id": 1,
+  "ficheiro": "img/01-eccles-building-26088200676.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eccles_Building_%2826088200676%29.jpg?width=1000",
+  "commons": "Eccles Building (26088200676).jpg",
+  "reserva": "assets/reserva-mundo.svg"
+ },
+ {
+  "id": 2,
+  "ficheiro": "img/02-datacenter-server-racks-22370909788.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Datacenter_Server_Racks_%2822370909788%29.jpg?width=1000",
+  "commons": "Datacenter Server Racks (22370909788).jpg",
+  "reserva": "assets/reserva-ciberseguranca.svg"
+ },
+ {
+  "id": 3,
+  "ficheiro": "img/03-european-council-building-in-brussels.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/European_council_building_in_Brussels.jpg?width=1000",
+  "commons": "European council building in Brussels.jpg",
+  "reserva": "assets/reserva-mundo.svg"
+ },
+ {
+  "id": 4,
+  "ficheiro": "img/04-summer-empty-classroom-blackboard-and-flowers-on-tables-2023.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Summer_empty_classroom%2C_blackboard_and_flowers_on_tables%2C_2023.jpg?width=1000",
+  "commons": "Summer empty classroom, blackboard and flowers on tables, 2023.jpg",
+  "reserva": "assets/reserva-portugal.svg"
+ },
+ {
+  "id": 5,
+  "ficheiro": "img/05-last-image-showing-all-of-dimorphos-by-dart.png",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Last_image_showing_all_of_Dimorphos_by_DART.png?width=1000",
+  "commons": "Last image showing all of Dimorphos by DART.png",
+  "reserva": "assets/reserva-espaco.svg"
+ },
+ {
+  "id": 6,
+  "ficheiro": "img/06-35mm-cinema-projectors.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/35mm_cinema_projectors.jpg?width=1000",
+  "commons": "35mm cinema projectors.jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ },
+ {
+  "id": 7,
+  "ficheiro": "img/07-frida-kahlo-by-guillermo-kahlo-3.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frida_Kahlo%2C_by_Guillermo_Kahlo_3.jpg?width=1000",
+  "commons": "Frida Kahlo, by Guillermo Kahlo 3.jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ },
+ {
+  "id": 8,
+  "ficheiro": "img/08-volc-n-press.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Volc%C3%A1n_Press.jpg?width=1000",
+  "commons": "Volcán Press.jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ },
+ {
+  "id": 9,
+  "ficheiro": "img/09-porto-praca-d-joao-i.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Porto_Praca_D_Joao_I.JPG?width=1000",
+  "commons": "Porto Praca D Joao I.JPG",
+  "reserva": "assets/reserva-cultura.svg"
+ }
+]

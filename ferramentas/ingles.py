@@ -32,6 +32,8 @@ SECCOES_EN = {"Cibersegurança": "Cybersecurity", "Inteligência Artificial": "A
 
 # Textos da página (ordem: os mais longos primeiro, para não partir frases)
 HTML = [
+    ("Feito com inteligência artificial (OpenAI — ChatGPT/Codex), a partir de regras editoriais definidas e supervisionadas pela autora. Pode conter erros: confirma sempre nas fontes indicadas em cada notícia.",
+     "Made with artificial intelligence (OpenAI — ChatGPT/Codex), following editorial rules set and supervised by the author. It may contain errors: always check the sources listed under each story."),
     # rodapé
     ("Cada notícia indica o estado da informação (facto confirmado, declaração, proposta, previsão ou anúncio), a data e as fontes consultadas. Procuramos confirmação em duas fontes independentes; quando só há uma, isso fica assinalado. Os textos são sínteses originais. As imagens têm autoria e licença identificadas; imagens de arquivo e ilustrativas estão marcadas como tal.",
      "Each story shows the status of the information (confirmed fact, statement, proposal, forecast or announcement), the date and the sources consulted. We look for confirmation from two independent sources; when there is only one, this is flagged. All texts are original summaries. Images carry their author and licence; archive and illustrative images are labelled as such. This English edition is an AI translation of the Portuguese original, checked against it; most sources are in Portuguese or English."),

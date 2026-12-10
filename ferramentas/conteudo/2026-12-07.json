@@ -1,0 +1,778 @@
+{
+ "data": "2026-12-07",
+ "numero": "045",
+ "noticias": [
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Microsoft confirma exploração de falha no webmail do Exchange",
+   "data": "2026-12-07",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "A Microsoft confirmou ataques a uma falha no Outlook Web Access do Exchange instalado nas organizações. Um email preparado pode executar código na sessão do leitor, mediante interação. O Exchange Online não é afetado.",
+    "A empresa reativou uma mitigação temporária e não tinha anunciado uma correção definitiva na informação do dia. É importante distinguir o código executado no navegador do utilizador de uma tomada direta do servidor."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+     "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido.",
+    "legenda": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido"
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "TeamViewer publica correções para falha de gravidade máxima",
+   "data": "2026-12-07",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "A TeamViewer lançou atualizações para uma cadeia de vulnerabilidades que pode permitir execução de código através da rede. A falha CVE-2026-125690 recebeu uma classificação de gravidade de 10 em 10.",
+    "O fabricante afirmou não ter prova de exploração e adiou pormenores técnicos para dar tempo à atualização dos clientes. A gravidade potencial não deve ser confundida com a confirmação de que todos os equipamentos afetados foram atacados."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+     "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido.",
+    "legenda": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido"
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Ataques a Apereo CAS expõem segredos de autenticação, diz CrowdStrike",
+   "data": "2026-12-07",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "A CrowdStrike descreveu três intrusões de outubro em sistemas Apereo CAS, usados para iniciar sessão em vários serviços. Num dos casos, foram roubados cerca de nove mil segredos que permitem gerar códigos de autenticação multifator.",
+    "Os investigadores avaliam que houve assistência de IA com intervenção humana. O método de entrada inicial não foi observado diretamente. A distinção importa: o relatório não prova uma operação inteiramente autónoma nem atribui a campanha a um grupo conhecido."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+     "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido.",
+    "legenda": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Agente Muse da Meta chega à Europa, incluindo Portugal",
+   "data": "2026-12-07",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "A Meta anunciou a disponibilidade do agente Muse na Europa, incluindo Portugal. O sistema transforma pedidos em planos de várias etapas, podendo trabalhar com correio eletrónico, calendários e páginas na internet.",
+    "Segundo a descrição da empresa, ações importantes como enviar mensagens ou fazer compras exigem autorização. A disponibilidade anunciada não constitui um teste independente à fiabilidade. Os acessos concedidos pelo utilizador continuam a definir o alcance das tarefas."
+   ],
+   "fontes": [
+    {
+     "nome": "ECO — Meta lança agente de IA Muse na Europa, incluindo Portugal",
+     "url": "https://eco.sapo.pt/2026/12/07/meta-lanca-agente-de-ia-muse-na-europa-incluindo-portugal/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "ByteDance admite atraso na IA e reforça investigação própria",
+   "data": "2026-12-07",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "A ByteDance, dona do TikTok, reconheceu uma distância considerável face aos principais laboratórios de IA. Zhu Wenjia, responsável pelo pós-treino dos modelos, defendeu a investigação independente num discurso divulgado pela empresa.",
+    "A avaliação é do próprio executivo, não uma classificação universal de desempenho. O discurso aponta dificuldades de dados, computação e experiência. A escolha de desenvolver capacidades próprias procura reduzir dependências, mas mantém riscos técnicos e comerciais."
+   ],
+   "fontes": [
+    {
+     "nome": "ECO — Dona do TikTok admite atraso na corrida à IA e aposta em investigação própria",
+     "url": "https://eco.sapo.pt/2026/12/07/dona-do-tiktok-admite-atraso-na-corrida-a-ia-e-aposta-em-investigacao-propria/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Guterres alerta para desfasamento entre tecnologia e controlo de armas biológicas",
+   "data": "2026-12-07",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "António Guterres pediu controlos mais fortes perante os avanços da biotecnologia e da IA, numa reunião em Genebra sobre armas biológicas. O secretário-geral da ONU considera que a capacidade institucional não acompanha a velocidade tecnológica.",
+    "O alerta descreve riscos e necessidades de governação, não a confirmação de um novo ataque. O debate inclui comunicação de incidentes e avaliação dos sistemas mais poderosos. São propostas para supervisão, ainda dependentes de decisões e cooperação entre países."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — ONU reforça alertas sobre IA e risco de armas biológicas",
+     "url": "https://pt.euronews.com/2026/12/07/onu-reforca-alertas-sobre-ia-e-risco-de-armas-biologicas"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "DayOne anuncia campus de centros de dados em Abrantes para 2029",
+   "data": "2026-12-07",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "A DayOne anunciou um investimento previsto de cinco mil milhões de euros num campus no Pego, em Abrantes. O projeto é apresentado em três fases, numa área de cerca de 82 hectares, com entrada em funcionamento a partir de 2029.",
+    "A empresa aponta para 450 empregos diretos e capacidade máxima de 440 megawatts. São metas anunciadas, não resultados já concretizados. Licenciamento, energia e construção serão necessários para transformar o acordo com o município em infraestrutura operacional."
+   ],
+   "fontes": [
+    {
+     "nome": "ECO — Empresa de Singapura vai investir cinco mil milhões em centro de dados em Abrantes",
+     "url": "https://eco.sapo.pt/2026/12/07/empresa-de-singapura-vai-investir-cinco-mil-milhoes-em-centro-de-dados-em-abrantes/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "Negociações de fusão entre Tesla e SpaceX terminam sem acordo",
+   "data": "2026-12-07",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "Tesla e SpaceX terminaram negociações para uma possível fusão sem chegar a acordo sobre os termos, incluindo a avaliação das empresas, segundo a Reuters citada pelo ECO. Os grupos tinham criado comités para analisar a operação.",
+    "O fim das conversações não significa o fim de todas as parcerias entre as empresas. A notícia distingue uma fusão societária de projetos comuns, num momento em que automóveis, energia, robótica e computação aproximam áreas antes mais separadas."
+   ],
+   "fontes": [
+    {
+     "nome": "ECO — Tesla e SpaceX falham acordo de fusão. Seria um dos maiores negócios de sempre",
+     "url": "https://eco.sapo.pt/2026/12/07/tesla-e-spacex-falham-acordo-de-fusao-seria-um-dos-maiores-negocios-de-sempre/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Metsola candidata-se a terceiro mandato no Parlamento Europeu",
+   "data": "2026-12-07",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "Roberta Metsola apresentou ao Partido Popular Europeu a candidatura a um terceiro mandato na presidência do Parlamento Europeu. A votação está marcada para 19 de janeiro.",
+    "A candidatura depende de apoios para obter a maioria dos votos expressos. As negociações entre populares, socialistas e liberais continuam relevantes, sobretudo perante divergências sobre alianças à direita. Uma posição favorável nas conversas não equivale a uma reeleição garantida."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Roberta Metsola candidata-se a terceiro mandato: tensões entre PPE, socialistas e liberais complicam eleição",
+     "url": "https://pt.euronews.com/2026/12/07/metsola-procura-terceiro-mandato-tensoes-entre-ppe-socialistas-e-liberais-complicam-eleica"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo.",
+    "legenda": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Reino Unido anuncia novo pacote de Storm Shadow para a Ucrânia",
+   "data": "2026-12-07",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "O primeiro-ministro britânico Andy Burnham anunciou novo fornecimento de mísseis Storm Shadow à Ucrânia. As entregas deverão começar no mês seguinte, segundo o anúncio feito em Londres.",
+    "Volodymyr Zelensky saudou o apoio e discutiu também assistência para o inverno e sanções. O anúncio não confirma que o material já tenha sido entregue. A evolução militar e a proteção das populações continuam a exigir acompanhamento separado."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Reino Unido vai fornecer à Ucrânia novo pacote de mísseis Storm Shadow",
+     "url": "https://pt.euronews.com/2026/12/07/reino-unido-vai-fornecer-a-ucrania-novo-pacote-de-misseis-storm-shadow"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo.",
+    "legenda": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "ONU pede financiamento para ajudar 148 milhões de pessoas em 2027",
+   "data": "2026-12-07",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "As Nações Unidas apresentaram um apelo de cerca de 34 mil milhões de euros para assistência humanitária em 2027. O plano procura chegar a 148 milhões de pessoas em situações particularmente graves.",
+    "A organização estima necessidades mais amplas do que aquelas que o plano consegue abranger. O apelo é uma meta de financiamento, não dinheiro já recebido. As lacunas de recursos, as restrições de acesso e a insegurança condicionam a ajuda que chega às populações."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — ONU pede 34 mil milhões de euros para ajuda humanitária em 2027 a 148 milhões de pessoas",
+     "url": "https://pt.euronews.com/2026/12/07/onu-pede-34-mil-milhoes-de-euros-para-ajuda-humanitaria-em-2027-a-148-milhoes-de-pessoas"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo.",
+    "legenda": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Cuba recebe 36 toneladas de ajuda médica da UE e da ONU",
+   "data": "2026-12-07",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "Um carregamento de 36 toneladas de ajuda médica chegou a Cuba numa operação que envolve a União Europeia e o Fundo das Nações Unidas para a População. Inclui medicamentos e materiais básicos para serviços de saúde.",
+    "O envio responde à escassez de recursos num sistema pressionado por dificuldades económicas e energéticas. A chegada de um carregamento não resolve todas as necessidades, mas permite apoiar cuidados concretos, incluindo saúde materna e reprodutiva."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Cuba recebe 36 toneladas de ajuda da UE e da ONU perante escassez de medicamentos e material sanitário",
+     "url": "https://pt.euronews.com/2026/12/07/cuba-recebe-36-toneladas-de-ajuda-da-ue-e-da-onu-perante-escassez-de-medicamentos-e-materi"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo.",
+    "legenda": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Governo defende venda total da TAP perante proposta da Lufthansa",
+   "data": "2026-12-07",
+   "estado": "Proposta; ainda sem aplicação confirmada",
+   "texto": [
+    "O secretário de Estado Hugo Espírito Santo defendeu antecipar a privatização total da TAP, referindo uma proposta de 2.552 milhões de euros da Lufthansa. A oposição exige explicações sobre a mudança de calendário.",
+    "O montante referido é uma proposta, não uma venda concluída. A decisão política, os termos e as aprovações necessárias são etapas distintas. Os trabalhadores pedem cautela quanto ao emprego e à continuidade territorial."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Lufthansa propõe 2.552 milhões de euros pela TAP e Governo português defende privatização total imediata",
+     "url": "https://pt.euronews.com/2026/12/07/lufthansa-propoe-2552-milhoes-de-euros-pela-tap-e-governo-portugues-defende-privatizacao-t"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "manchete": true,
+   "imagem": {
+    "commons": "Tap.a330-200.cs-toe.arp.jpg",
+    "tipo": "arquivo",
+    "alt": "Airbus A330 da TAP em Heathrow, em 2006. Arquivo; não representa a frota atual nem a negociação.",
+    "legenda": "Airbus A330 da TAP em Heathrow, em 2006. Arquivo; não representa a frota atual nem a negociação"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Açores passam do socorro à avaliação de estragos e apoios",
+   "data": "2026-12-07",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "O Governo dos Açores anunciou apoio à recuperação dos danos provocados pelas enxurradas em São Miguel, incluindo através do fundo regional de emergência climática. As primeiras estimativas já apontam para prejuízos de vários milhões de euros.",
+    "Os levantamentos são provisórios e distinguem infraestruturas públicas de bens particulares. Os municípios procuram medidas rápidas para as famílias, enquanto se discute como reduzir o risco de novas inundações. Anunciar um apoio não confirma que todos os pagamentos tenham sido realizados."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Temporal nos Açores deixa prejuízo de vários milhões de euros",
+     "url": "https://pt.euronews.com/2026/12/07/temporal-nos-acores-deixa-prejuizo-de-varios-milhoes-de-euros"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento.",
+    "legenda": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Prosseguem buscas por três portugueses após queda de aeronave na Galiza",
+   "data": "2026-12-07",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "As buscas por três ocupantes portugueses de uma aeronave foram retomadas ao largo da Galiza. O voo de recreio tinha partido do aeródromo da Maia no domingo, tendo sido encontrados destroços no mar.",
+    "O Ministério dos Negócios Estrangeiros acompanha a operação com as autoridades espanholas. A localização de destroços não permite concluir o destino dos desaparecidos nem a causa do acidente. Nesta edição, mantém-se a designação de desaparecidos."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Três portugueses desaparecidos após queda de aeronave na Galiza",
+     "url": "https://pt.euronews.com/2026/12/07/tres-portugueses-desaparecidos-apos-queda-de-aeronave-na-galiza"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento.",
+    "legenda": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Paróquias e voluntários recuperam imóveis para responder à crise da habitação",
+   "data": "2026-12-07",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "Iniciativas apresentadas no programa 70×7 juntam paróquias, associações e autarquias para reabilitar casas e criar respostas de renda acessível. Os exemplos divulgados abrangem Vila do Conde, Braga, Porto e Lisboa.",
+    "Os projetos combinam alojamento com acompanhamento das famílias. São respostas locais, com capacidade limitada, e não uma solução geral já medida para o problema nacional. Mostram, ainda assim, como edifícios e redes existentes podem ser mobilizados para necessidades concretas."
+   ],
+   "fontes": [
+    {
+     "nome": "Diocese de Leiria-Fátima — Paróquias e voluntários respondem à crise da habitação, 7 dezembro",
+     "url": "https://www.leiria-fatima.pt/paroquias-e-voluntarios-mobilizam-se-para-responder-a-crise-da-habitacao/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento.",
+    "legenda": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento"
+   }
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "Roman revela as primeiras imagens e prepara a fase científica",
+   "data": "2026-12-07",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "A NASA divulgou sete primeiras vistas do telescópio espacial Nancy Grace Roman, apresentadas em São Francisco a 7 de dezembro. As imagens mostram regiões de formação de estrelas e outros campos do Universo com grande cobertura.",
+    "O telescópio foi lançado em agosto. Estas imagens demonstram instrumentos e capacidade de observação; não são, por si só, uma resposta às questões sobre matéria ou energia escuras. A fase científica e os estudos publicados terão de testar as novas possibilidades."
+   ],
+   "fontes": [
+    {
+     "nome": "NASA — NASA Releases First Images From Nancy Grace Roman Space Telescope",
+     "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Milky Way map by Gaia (labelled) ESA506075.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Mapa da Via Láctea produzido pela missão Gaia. Ilustração do tema; não é uma imagem do Roman.",
+    "legenda": "Mapa da Via Láctea produzido pela missão Gaia. Ilustração do tema; não é uma imagem do Roman"
+   }
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "Hera mostra a face marcada pelo impacto da DART em Dimorphos",
+   "data": "2026-12-03",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "Uma imagem divulgada pela ESA a 3 de dezembro permite observar a grande cratera deixada pela colisão da DART em Dimorphos. A sombra realça a margem e uma estrutura interior cuja interpretação ainda é incerta.",
+    "A DART alterou a órbita do asteroide em 2022. A Hera procura medir o efeito físico do impacto para melhorar o conhecimento sobre defesa planetária. A imagem não indica uma ameaça iminente à Terra: é uma investigação de uma experiência planeada."
+   ],
+   "fontes": [
+    {
+     "nome": "ESA — Hera’s asteroid shows its crater face (3 dez.)",
+     "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "BepiColombo meets Mercury ESA23493072.png",
+    "tipo": "arquivo",
+    "alt": "Mercúrio fotografado pela BepiColombo em 1 de outubro de 2021. Arquivo; não mostra a separação dos orbitadores",
+    "legenda": "Mercúrio fotografado pela BepiColombo em 1 de outubro de 2021. Arquivo; não mostra a separação dos orbitadores"
+   }
+  }
+ ],
+ "cultura": [
+  {
+   "rubrica": "cinema",
+   "titulo": "«Eu Sou Rocky»: o filme antes do filme",
+   "texto": [
+    "Peter Farrelly acompanha o jovem Sylvester Stallone na luta para levar «Rocky» ao cinema e interpretar o protagonista. Anthony Ippolito assume esse papel numa história sobre escrita, persistência e negociação. A estreia portuguesa consta do calendário de 3 de dezembro.",
+    "A Folha destaca a interpretação de Ippolito e a combinação de humor e emoção. A Scream & Yell valoriza a construção dos bastidores, mas encontra menos desenvolvimento na relação amorosa. A atração está no processo de fazer cinema; a reserva é o espaço menor concedido a algumas relações fora desse processo."
+   ],
+   "fontes": [
+    {
+     "nome": "cinevisao.pt",
+     "url": "https://cinevisao.pt/estreias-de-filmes/dezembro-2026/"
+    },
+    {
+     "nome": "www1.folha.uol.com.br — 'Eu Sou o Rocky' lembra bastidores de filme clássico e emociona",
+     "url": "https://www1.folha.uol.com.br/ilustrada/2026/11/eu-sou-o-rocky-lembra-bastidores-de-filme-classico-e-emociona.shtml"
+    },
+    {
+     "nome": "screamyell.com.br — SCREAM & YELL Crítica: “Eu Sou o Rocky” entrega um olhar aprofundado sobre a criação de um ”filme formador de caráter”",
+     "url": "https://screamyell.com.br/site/2026/11/24/critica-eu-sou-o-rocky-entrega-uma-olhar-aprofundado-sobre-a-criacao-de-filme-formador-de-carater/"
+    }
+   ],
+   "nota": "Análise sem spoilers baseada nas críticas identificadas, sem visionamento próprio. A estreia consta das fontes portuguesas; não se confirmou uma sessão em cada sala nesta data. Confirmar a programação do exibidor.",
+   "imagem": {
+    "commons": "35mm cinema projectors.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Projetores de cinema de 35 mm. Imagem ilustrativa; não mostra este filme.",
+    "legenda": "Projetores de cinema de 35 mm. Imagem ilustrativa; não mostra este filme"
+   },
+   "ficha": {
+    "Realização": "Peter Farrelly",
+    "Estreia em Portugal": "3 dezembro 2026"
+   }
+  },
+  {
+   "rubrica": "artista",
+   "titulo": "Camille Claudel: dar à escultura uma voz própria",
+   "texto": [
+    "Camille Claudel desenvolveu uma obra centrada no gesto, no movimento e nas relações entre figuras. Trabalhou com Auguste Rodin, mas o seu percurso merece ser lido pela autonomia das próprias esculturas. «A Idade Madura» e «A Valsa» estão entre as obras que permitem esse encontro.",
+    "No Museu Rodin, as esculturas de Claudel tornam visível uma investigação própria sobre equilíbrio e expressão. A proximidade biográfica entre os dois artistas não substitui a observação da forma. É nas posições dos corpos, nos intervalos e nas superfícies que o trabalho começa a falar."
+   ],
+   "fontes": [
+    {
+     "nome": "musee-rodin.fr — Camille Claudel",
+     "url": "https://www.musee-rodin.fr/musee/collections/galerie-des-themes/camille-claudel"
+    }
+   ],
+   "nota": "Texto de enquadramento; fontes consultadas em 10 de dezembro de 2026.",
+   "imagem": {
+    "commons": "Camille Claudel.jpg",
+    "tipo": "arquivo",
+    "alt": "Retrato de Camille Claudel. Fotografia de arquivo.",
+    "legenda": "Retrato de Camille Claudel. Fotografia de arquivo"
+   }
+  },
+  {
+   "rubrica": "sabias",
+   "titulo": "Sabias que o zootrópio anima desenhos sem um ecrã?",
+   "texto": [
+    "Um tambor com fendas roda à volta de uma sequência de imagens. Ao olhar pelas aberturas, cada desenho aparece por instantes e o conjunto pode ser percebido como movimento. O zootrópio foi um dos dispositivos óticos populares antes do cinema.",
+    "A sequência tem de fechar: o último desenho prepara o regresso ao primeiro. Esse ciclo curto aproxima o aparelho de um GIF, apesar dos materiais diferentes. O efeito depende tanto do intervalo entre as imagens como do desenho de cada uma."
+   ],
+   "fontes": [
+    {
+     "nome": "Wikipedia — Zoetrope",
+     "url": "https://en.wikipedia.org/wiki/Zoetrope"
+    }
+   ],
+   "nota": "Texto de enquadramento; fontes consultadas em 10 de dezembro de 2026.",
+   "imagem": {
+    "commons": "Zoetrope (AM 2001.6.1-1).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Zootrópio de uma coleção museológica. Imagem ilustrativa.",
+    "legenda": "Zootrópio de uma coleção museológica. Imagem ilustrativa"
+   }
+  },
+  {
+   "rubrica": "movimento",
+   "titulo": "Carpintarias de São Lázaro: de oficina a espaço cultural",
+   "texto": [
+    "As Carpintarias de São Lázaro, em Lisboa, acolhem exposições e programação ao vivo. O antigo espaço de trabalho tornou-se um lugar de encontro entre práticas artísticas. A agenda oficial apresenta «It goes without saying», de João Tabarra, de 24 de outubro a 10 de janeiro.",
+    "A proposta aproxima a experiência de um edifício da descoberta de arte contemporânea. As exposições têm horário de quinta a domingo, segundo o sítio oficial; os espetáculos seguem calendários próprios. Confirmar a sessão evita confundir atividade regular com entrada livre em qualquer momento."
+   ],
+   "fontes": [
+    {
+     "nome": "carpintariasdesaolazaro.pt",
+     "url": "https://www.carpintariasdesaolazaro.pt/"
+    }
+   ],
+   "nota": "Texto de enquadramento; fontes consultadas em 10 de dezembro de 2026.",
+   "imagem": {
+    "commons": "Photobooks by Jason Eskenazi.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Livros de fotografia. Imagem ilustrativa da edição e exposição; não documenta as Carpintarias.",
+    "legenda": "Livros de fotografia. Imagem ilustrativa da edição e exposição; não documenta as Carpintarias"
+   }
+  }
+ ],
+ "preparada_em": "2026-12-10",
+ "reposicao": true,
+ "ia_credito": "OpenAI — ChatGPT/Codex",
+ "ia_so_rodape": true,
+ "agenda": [
+  {
+   "dia": "2026-12-07",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal da Batalha",
+     "descricao": "Artesanato e propostas sazonais.",
+     "horario": "10:00 — fecho por confirmar",
+     "tipo": "Cultura",
+     "local": "Praça da Batalha",
+     "preco": "Entrada gratuita",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Confirmar encerramento e condições meteorológicas."
+    },
+    {
+     "nome": "Mercado de Natal de Serralves",
+     "descricao": "Expositores e atividades no parque.",
+     "horario": "10:00–19:00",
+     "tipo": "Cultura",
+     "local": "Parque de Serralves",
+     "preco": "Entrada gratuita no parque",
+     "url": "https://www.timeout.pt/porto/pt/coisas-para-fazer/mercado-de-natal-de-serralves",
+     "ligacao": "Time Out Porto",
+     "nota": "Programa anunciado para 5 a 8 de dezembro; confirmar atividades e lotação."
+    },
+    {
+     "nome": "Alice Neel",
+     "descricao": "Exposição de pintura e retrato.",
+     "horario": "10:00–18:00",
+     "tipo": "Cultura",
+     "local": "Museu de Serralves",
+     "preco": "Por confirmar",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-alice-neel/",
+     "ligacao": "Serralves",
+     "nota": "Bilhete de acesso ao museu; preço por confirmar. Horário de inverno, sujeito a alteração."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-08",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal da Batalha",
+     "descricao": "Artesanato e propostas sazonais.",
+     "horario": "10:00 — fecho por confirmar",
+     "tipo": "Cultura",
+     "local": "Praça da Batalha",
+     "preco": "Entrada gratuita",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Confirmar encerramento e condições meteorológicas."
+    },
+    {
+     "nome": "Mercado de Natal de Serralves",
+     "descricao": "Expositores e atividades no parque.",
+     "horario": "10:00–19:00",
+     "tipo": "Cultura",
+     "local": "Parque de Serralves",
+     "preco": "Entrada gratuita no parque",
+     "url": "https://www.timeout.pt/porto/pt/coisas-para-fazer/mercado-de-natal-de-serralves",
+     "ligacao": "Time Out Porto",
+     "nota": "Programa anunciado para 5 a 8 de dezembro; confirmar atividades e lotação."
+    },
+    {
+     "nome": "Do pixel à malha",
+     "descricao": "Oficina com máquina de tricotar ligada a imagens digitais.",
+     "horario": "11:00–13:00 + 14:30–16:30",
+     "tipo": "Cultura",
+     "local": "Sir Tile, Rua de Miguel Bombarda, 198/200",
+     "preco": "Gratuito, inscrição obrigatória",
+     "url": "https://www.agenda-porto.pt/evento/do-pixel-a-malha/",
+     "ligacao": "Agenda Porto",
+     "nota": "Maiores de 16 anos; vagas individuais de 30 minutos, limitadas."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-09",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal da Batalha",
+     "descricao": "Artesanato e propostas sazonais.",
+     "horario": "10:00 — fecho por confirmar",
+     "tipo": "Cultura",
+     "local": "Praça da Batalha",
+     "preco": "Entrada gratuita",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Confirmar encerramento e condições meteorológicas."
+    },
+    {
+     "nome": "Alice Neel",
+     "descricao": "Exposição de pintura e retrato.",
+     "horario": "10:00–18:00",
+     "tipo": "Cultura",
+     "local": "Museu de Serralves",
+     "preco": "Por confirmar",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-alice-neel/",
+     "ligacao": "Serralves",
+     "nota": "Bilhete de acesso ao museu; preço por confirmar. Horário de inverno, sujeito a alteração."
+    },
+    {
+     "nome": "Travessia",
+     "descricao": "Livros de artista no encontro entre arte e saúde.",
+     "horario": "10:00–18:00",
+     "tipo": "Cultura",
+     "local": "Museu Nacional Soares dos Reis, Rua de Dom Manuel II, 44",
+     "preco": "Por confirmar",
+     "url": "https://www.agenda-porto.pt/evento/mnsr-travessia/",
+     "ligacao": "Agenda Porto",
+     "nota": "Preço de acesso por confirmar; exposição anunciada até 13 de dezembro."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-10",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal da Batalha",
+     "descricao": "Artesanato e propostas sazonais.",
+     "horario": "10:00 — fecho por confirmar",
+     "tipo": "Cultura",
+     "local": "Praça da Batalha",
+     "preco": "Entrada gratuita",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Confirmar encerramento e condições meteorológicas."
+    },
+    {
+     "nome": "Alice Neel",
+     "descricao": "Exposição de pintura e retrato.",
+     "horario": "10:00–18:00",
+     "tipo": "Cultura",
+     "local": "Museu de Serralves",
+     "preco": "Por confirmar",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-alice-neel/",
+     "ligacao": "Serralves",
+     "nota": "Bilhete de acesso ao museu; preço por confirmar. Horário de inverno, sujeito a alteração."
+    },
+    {
+     "nome": "Lee Ufan — Fragmentos do Infinito",
+     "descricao": "Pintura e escultura em diálogo com o espaço.",
+     "horario": "10:00–18:00",
+     "tipo": "Cultura",
+     "local": "Casa e Parque de Serralves",
+     "preco": "Por confirmar",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-lee-ufan/",
+     "ligacao": "Serralves",
+     "nota": "Confirmar bilhete e preço para os espaços abrangidos."
+    }
+   ]
+  }
+ ],
+ "agenda_aviso": "Agenda de arquivo recuperada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de bilhetes. Datas futuras: confirmar horários, preços e lotação nas ligações indicadas. A conversa com Kilos e Filipa Loureiro de 10 de dezembro aparece adiada na programação oficial de Serralves e não é recomendada como evento confirmado.",
+ "em_2_minutos": [
+  {
+   "texto": "Governo defende venda total da TAP perante proposta da Lufthansa",
+   "noticia": 13
+  },
+  {
+   "texto": "Microsoft confirma exploração de falha no webmail do Exchange",
+   "noticia": 1
+  },
+  {
+   "texto": "Agente Muse da Meta chega à Europa, incluindo Portugal",
+   "noticia": 4
+  },
+  {
+   "texto": "DayOne anuncia campus de centros de dados em Abrantes para 2029",
+   "noticia": 7
+  },
+  {
+   "texto": "ONU pede financiamento para ajudar 148 milhões de pessoas em 2027",
+   "noticia": 11
+  },
+  {
+   "texto": "Roman revela as primeiras imagens e prepara a fase científica",
+   "noticia": 17
+  }
+ ],
+ "acompanhar": [
+  {
+   "quando": "2026-12-08",
+   "texto": "Do pixel à malha — 11:00–13:00 + 14:30–16:30. Confirmar condições na agenda.",
+   "ancora": "agenda"
+  },
+  {
+   "quando": "2026-12-09",
+   "texto": "Travessia — 10:00–18:00. Confirmar condições na agenda.",
+   "ancora": "agenda"
+  },
+  {
+   "quando": "2026-12-10",
+   "texto": "Lee Ufan — Fragmentos do Infinito — 10:00–18:00. Confirmar condições na agenda.",
+   "ancora": "agenda"
+  }
+ ],
+ "linkedin_abertura": "Governo defende venda total da TAP perante proposta da Lufthansa",
+ "resumo": "Governo defende venda total da TAP perante proposta da Lufthansa. Reposição preparada em 10/12/2026.",
+ "tema_palavras": "Notícias e cultura desta edição"
+}

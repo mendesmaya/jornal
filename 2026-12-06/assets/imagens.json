@@ -1,0 +1,23 @@
+[
+ {
+  "id": 1,
+  "ficheiro": "img/01-code-on-computer-monitor-unsplash.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Code_on_computer_monitor_%28Unsplash%29.jpg?width=1000",
+  "commons": "Code on computer monitor (Unsplash).jpg",
+  "reserva": "assets/reserva-ia.svg"
+ },
+ {
+  "id": 2,
+  "ficheiro": "img/02-ponta-delgada-vista-geral.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ponta_Delgada_%28vista_geral%29.jpg?width=1000",
+  "commons": "Ponta Delgada (vista geral).jpg",
+  "reserva": "assets/reserva-portugal.svg"
+ },
+ {
+  "id": 3,
+  "ficheiro": "img/03-gadi-eisenkot-r-h-3639.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gadi_Eisenkot_%28R_H_3639%29.jpg?width=1000",
+  "commons": "Gadi Eisenkot (R H 3639).jpg",
+  "reserva": "assets/reserva-mundo.svg"
+ }
+]

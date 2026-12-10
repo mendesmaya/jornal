@@ -1,0 +1,778 @@
+{
+ "data": "2026-12-04",
+ "numero": "042",
+ "noticias": [
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Reino Unido anuncia proibição de resgates para serviços públicos e infraestruturas críticas",
+   "data": "2026-12-04",
+   "estado": "Proposta; ainda sem aplicação confirmada",
+   "texto": [
+    "O Governo britânico anunciou um plano para impedir hospitais, escolas, autarquias e operadores de infraestruturas críticas de pagar resgates a grupos de ransomware, que bloqueiam sistemas ou ameaçam divulgar dados.",
+    "O plano prevê também deveres de comunicação dos incidentes. O anúncio procura retirar rendimento ao crime, mas não significa que todas as obrigações já estejam em vigor. A aplicação e os prazos legais terão de ser acompanhados."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+     "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido.",
+    "legenda": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido"
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Zimbra: mudar a palavra-passe pode não terminar um acesso indevido",
+   "data": "2026-12-04",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "A Rapid7 descreveu uma forma de manter acesso a uma caixa de correio Zimbra mesmo depois de o titular alterar a palavra-passe. O problema envolve permissões entre contas, segundo o relatório noticiado pelo The Hacker News.",
+    "A análise inclui falhas sem correção pública e distingue-as da atualização 10.1.22, que resolve outros problemas. Não foram relatados ataques com estas técnicas. A conclusão é específica: recuperar uma conta pode exigir rever permissões, além de terminar sessões."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+     "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido.",
+    "legenda": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido"
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Histórico do GitHub ajuda a reconstituir campanha de espionagem",
+   "data": "2026-12-04",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "Investigadores da Apiiro identificaram 80.409 comandos de espionagem no histórico de repositórios usados por uma campanha conhecida como ShadowCloud. A análise aponta para vítimas em 23 países e atividade ao longo de cerca de dois anos.",
+    "O GitHub foi usado como canal de comando e controlo, não descrito como origem de uma invasão à plataforma. Os dados alargam uma investigação anteriormente divulgada pela Kaspersky. A atribuição deve continuar a ser apresentada como avaliação dos investigadores."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+     "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido.",
+    "legenda": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Qwen4 chega com pesos abertos e leitura de texto, imagens e vídeo",
+   "data": "2026-12-04",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "O Qwen4-35B-A3B, da Alibaba, foi disponibilizado no Hugging Face com licença Apache 2.0. O modelo recebe texto, imagens e vídeo e dispõe de uma janela de contexto de cerca de um milhão de tokens.",
+    "Os pesos abertos permitem que outras equipas estudem e executem o sistema, sujeito aos requisitos de equipamento. A disponibilidade não comprova desempenho igual em todas as tarefas. Não se reproduzem aqui comparações promocionais sem uma avaliação independente equivalente."
+   ],
+   "fontes": [
+    {
+     "nome": "Qwen / Hugging Face — Qwen / Qwen4-35B-A3B Like 7.9k Follow Qwen 127k Qwen4-35B-A3B Citation",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+     "nome": "raw.githubusercontent.com",
+     "url": "https://raw.githubusercontent.com/huggingface/blog/main/qwen4.md"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Google apresenta Pillowfort para criar e modificar jogos com IA",
+   "data": "2026-12-04",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "A Google apresentou o Pillowfort, uma experiência para criar jogos 2D e 3D com a família Gemini 4. A ferramenta permite partir de uma ideia ou de desenhos e ajustar o resultado através de instruções e marcações no ecrã.",
+    "Segundo a empresa, é possível partilhar um jogo no navegador ou exportar o projeto. A publicação direta no Playground continua anunciada para mais tarde. A notícia descreve as funções apresentadas, sem pressupor que substituem todo o trabalho de desenvolvimento."
+   ],
+   "fontes": [
+    {
+     "nome": "theverge.com — Google has a new game-making tool for ‘co-creation’ with AI",
+     "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Governo reconhece importância estratégica de candidatura a gigafábricas de IA",
+   "data": "2026-12-04",
+   "estado": "Facto confirmado na fonte consultada",
+   "texto": [
+    "A Resolução do Conselho de Ministros n.º 234/2026 reconhece a importância estratégica da candidatura portuguesa ao concurso europeu para gigafábricas de inteligência artificial. O diploma foi publicado no Diário da República de 4 de dezembro.",
+    "O reconhecimento político não significa que a candidatura tenha vencido ou que a infraestrutura esteja construída. O concurso é promovido pela EuroHPC, a iniciativa europeia de computação de alto desempenho. A decisão final e a execução permanecem etapas distintas."
+   ],
+   "fontes": [
+    {
+     "nome": "Diário da República — Resolução do Conselho de Ministros n.º 234/2026",
+     "url": "https://files.diariodarepublica.pt/gratuitos/1s/2026/12/23500.pdf"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "Nvidia enfrenta novo escrutínio depois da audição de Jensen Huang",
+   "data": "2026-12-04",
+   "estado": "Investigação em curso; sem condenação",
+   "texto": [
+    "A Nvidia enfrenta pressão para preservar registos sobre negócios associados à Megaspeed, depois da audição de Jensen Huang no Senado norte-americano. Os senadores procuram esclarecer como chips avançados podem ter chegado à China.",
+    "A empresa também tinha de concluir o relatório financeiro trimestral dentro do prazo. Pedidos de documentos e suspeitas sobre desvios de chips não equivalem a uma conclusão judicial sobre a responsabilidade da empresa ou dos seus dirigentes."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Estados Unidos: Nvidia enfrenta novo teste após inquérito duro no Senado",
+     "url": "https://pt.euronews.com/2026/12/04/estados-unidos-nvidia-enfrenta-novo-teste-apos-inquerito-duro-no-senado"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "Hamburgo testa recuperação de energia nas travagens dos camiões",
+   "data": "2026-12-04",
+   "estado": "Estudo; conclusões com limites",
+   "texto": [
+    "Uma empresa austríaca está a testar no porto de Hamburgo um sistema que transforma parte da energia das travagens de veículos pesados em eletricidade. A experiência procura aproveitar um movimento que normalmente desperdiça energia em calor.",
+    "A reportagem apresenta um teste em condições reais, não uma solução comprovada para toda a rede rodoviária. O interesse está em medir se locais com travagens frequentes conseguem produzir energia útil sem prejudicar a circulação ou aumentar outros custos."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Alemanha: porto de Hamburgo gera eletricidade limpa com travagens de camiões",
+     "url": "https://pt.euronews.com/2026/12/04/alemanha-porto-de-hamburgo-gera-eletricidade-limpa-com-travagens-de-camioes-pesados"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Fórum Económico Mundial escolhe Lagarde; nomeação depende de avaliação ética",
+   "data": "2026-12-04",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "O conselho do Fórum Económico Mundial escolheu por unanimidade Christine Lagarde para presidir à organização. A nomeação fica sujeita à avaliação do comité de ética do Banco Central Europeu, segundo o anúncio de 4 de dezembro.",
+    "A entrada em funções é apontada para março, depois da saída anunciada do BCE em fevereiro. São etapas futuras: a escolha não significa que Lagarde já tenha deixado o banco central ou assumido o novo cargo."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Christine Lagarde eleita presidente do Fórum Económico Mundial",
+     "url": "https://pt.euronews.com/2026/12/04/christine-lagarde-eleita-presidente-do-forum-economico-mundial"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Lagarde, Christine (official portrait 2011).jpg",
+    "tipo": "arquivo",
+    "alt": "Christine Lagarde num retrato oficial de 2011. Imagem de arquivo.",
+    "legenda": "Christine Lagarde num retrato oficial de 2011. Imagem de arquivo"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Eisenkot promete apresentar novo governo israelita na semana seguinte",
+   "data": "2026-12-04",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "Gadi Eisenkot anunciou que pretende apresentar um novo governo de Israel na semana seguinte, depois de rejeitar uma proposta de unidade de Benjamin Netanyahu. Continua a procurar uma coligação mais ampla.",
+    "O anúncio não equivale à aprovação parlamentar de um executivo. Eisenkot admitiu avançar com um governo de emergência e tentar alargá-lo depois, ou regressar às urnas se não conseguir apoio suficiente. A composição e a votação continuam por confirmar."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Israel: Eisenkot promete formar novo governo na próxima semana sem Netanyahu",
+     "url": "https://pt.euronews.com/2026/12/04/israel-eisenkot-promete-formar-novo-governo-na-proxima-semana-sem-netanyahu"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo.",
+    "legenda": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Guterres pede entrada de ajuda em Gaza perante chuva e inundações",
+   "data": "2026-12-04",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "António Guterres pediu a Israel que remova obstáculos à ajuda humanitária em Gaza, onde chuva e inundações agravam a situação das famílias deslocadas. A ONU reclama tendas, bombas de água, peças e maquinaria para responder à emergência.",
+    "Segundo os dados citados, cerca de 1,4 milhões de pessoas vivem deslocadas em tendas ou abrigos improvisados. O pedido humanitário não demonstra que o material já tenha entrado. A prioridade descrita é proteger quem enfrenta o inverno sem habitação segura."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Israel enfrenta pressão da ONU para levantar barreiras à ajuda numa altura em que Gaza enfrenta tempestades",
+     "url": "https://pt.euronews.com/2026/12/04/israel-enfrenta-pressao-da-onu-para-levantar-barreiras-a-ajuda-numa-altura-em-que-gaza-enf"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo.",
+    "legenda": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "González Urrutia regressa a Caracas depois do exílio",
+   "data": "2026-12-03",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "Edmundo González Urrutia regressou a Caracas na quinta-feira, após mais de dois anos de exílio em Espanha, segundo a reportagem publicada a 4 de dezembro. Entrou no país sem ser detido e reencontrou María Corina Machado.",
+    "Foi recebido por apoiantes da oposição no aeroporto. O regresso é um acontecimento político relevante, mas não resolve, por si só, as disputas institucionais venezuelanas. As reuniões e compromissos anunciados para os dias seguintes precisam de confirmação própria."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Venezuela: González Urrutia regressa a Caracas sem ser detido",
+     "url": "https://pt.euronews.com/2026/12/04/venezuela-gonzalez-urrutia-regressa-a-caracas-sem-ser-detido"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo.",
+    "legenda": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Portugal escolhe contribuição financeira no mecanismo europeu de solidariedade",
+   "data": "2026-12-04",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "Portugal optou por pagar 12,26 milhões de euros no mecanismo europeu de solidariedade para 2027, em alternativa à recolocação de 609 refugiados e requerentes de asilo. A decisão foi divulgada após o Conselho de Assuntos Internos.",
+    "O Governo justifica a escolha com a pressão sobre o sistema nacional. A opção diz respeito a este mecanismo europeu, não a uma proibição geral de pedir proteção em Portugal. Os números devem ser lidos dentro desse âmbito específico."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Portugal volta a escolher pagar para não receber refugiados e requerentes de asilo",
+     "url": "https://pt.euronews.com/2026/12/04/portugal-volta-a-escolher-pagar-para-nao-receber-refugiados-e-requerentes-de-asilo"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento.",
+    "legenda": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Cabaz de Natal monitorizado pela DECO sobe quase 11% num ano",
+   "data": "2026-12-04",
+   "estado": "Estudo; conclusões com limites",
+   "texto": [
+    "Um cabaz de 16 produtos de Natal acompanhados pela DECO PROteste custa 60,22 euros, mais 5,87 euros do que um ano antes. O bacalhau é um dos produtos com maior peso, segundo a análise citada pela Euronews.",
+    "O cabaz é um instrumento de comparação, não o preço obrigatório de uma ceia em qualquer loja. A variação refere-se aos produtos e às quantidades monitorizados. Comparar valores locais continua a ser necessário para perceber a despesa efetiva de cada família."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Natal mais caro em Portugal: cabaz de 16 produtos já custa mais 11% do que há um ano",
+     "url": "https://pt.euronews.com/2026/12/04/natal-mais-caro-em-portugal-cabaz-de-16-produtos-ja-custa-mais-11-do-que-ha-um-ano"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento.",
+    "legenda": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Ambiente manda auditar toda a cadeia das lamas das ETAR",
+   "data": "2026-12-04",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "A ministra Maria da Graça Carvalho determinou uma auditoria à gestão das lamas das estações de tratamento de águas residuais. A IGAMAOT vai avaliar recolha, transporte, tratamento e destino final, perante fragilidades na capacidade disponível.",
+    "O despacho prevê um plano em 15 dias, seguido de relatórios intercalar e final após aprovação. A auditoria procura identificar riscos e responsabilidades; não permite antecipar a existência de crimes nem concluir que toda a cadeia opera de forma irregular."
+   ],
+   "fontes": [
+    {
+     "nome": "jornaleconomico.sapo.pt — Ministra do Ambiente manda auditar todo o sistema de gestão de lamas das ETAR",
+     "url": "https://jornaleconomico.sapo.pt/noticias/ministra-do-ambiente-manda-auditar-todo-o-sistema-de-gestao-de-lamas-das-etar/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento.",
+    "legenda": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Santa Casa abre alojamento temporário para 12 famílias monoparentais",
+   "data": "2026-12-04",
+   "estado": "Facto confirmado na fonte consultada",
+   "texto": [
+    "A Santa Casa da Misericórdia de Lisboa inaugurou um espaço de alojamento temporário para 12 famílias, destinado a mães que criam os filhos sozinhas. A abertura foi noticiada pela RTP a 4 de dezembro.",
+    "A resposta acrescenta capacidade de acolhimento num contexto de dificuldade no acesso à habitação. A notícia consultada não detalha os critérios de admissão nem os prazos de permanência. Esses dados não devem ser deduzidos a partir do número de lugares."
+   ],
+   "fontes": [
+    {
+     "nome": "RTP — Santa Casa de Lisboa inaugura alojamento temporário para 12 famílias",
+     "url": "https://www.rtp.pt/noticias/pais/santa-casa-de-lisboa-inaugura-alojamento-temporario-para-12-familias_v1783392"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento.",
+    "legenda": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento"
+   }
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "Portugal e Finlândia assinam memorando para quatro satélites",
+   "data": "2026-12-04",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "Portugal e Finlândia assinaram um memorando para adquirir e produzir quatro satélites, num investimento anunciado de 88 milhões de euros pelo programa SAFE. Três equipamentos deverão ser construídos em Portugal.",
+    "O memorando estabelece uma intenção e uma cooperação industrial; não significa que os satélites estejam concluídos ou lançados. O calendário de produção e a entrada em operação são etapas a acompanhar, com interesse para a capacidade espacial portuguesa."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Portugal e Finlândia assinam acordo de 88 milhões de euros para aquisição e produção de quatro satélites",
+     "url": "https://pt.euronews.com/2026/12/04/portugal-e-finlandia-assinam-acordo-de-88-milhoes-de-euros-para-aquisicao-e-producao-de-qu"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "manchete": true,
+   "imagem": {
+    "commons": "NASA Earth America 2002.jpg",
+    "tipo": "ilustrativa",
+    "alt": "A Terra vista do espaço numa composição da NASA de 2002. Ilustração do tema; não mostra os satélites anunciados.",
+    "legenda": "A Terra vista do espaço numa composição da NASA de 2002. Ilustração do tema; não mostra os satélites anunciados"
+   }
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "BepiColombo prepara a separação dos dois orbitadores em Mercúrio",
+   "data": "2026-12-04",
+   "estado": "Operação prevista; sujeita a alteração",
+   "texto": [
+    "A ESA confirmou que a separação dos orbitadores europeu MPO e japonês Mio está prevista para a noite de 9 para 10 de dezembro. Viajaram juntos desde 2018 e já se encontram em órbita de Mercúrio.",
+    "A manobra exige desligar ligações de energia e dados e afastar as sondas com segurança. A confirmação do sucesso está anunciada para 10 de dezembro. Nesta edição de 4 de dezembro, continua a ser uma operação futura, não um resultado alcançado."
+   ],
+   "fontes": [
+    {
+     "nome": "ESA — BepiColombo orbiters to separate on 9–10 December",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "BepiColombo meets Mercury ESA23493072.png",
+    "tipo": "arquivo",
+    "alt": "Mercúrio fotografado pela BepiColombo em 1 de outubro de 2021. Arquivo; não mostra a separação dos orbitadores",
+    "legenda": "Mercúrio fotografado pela BepiColombo em 1 de outubro de 2021. Arquivo; não mostra a separação dos orbitadores"
+   }
+  }
+ ],
+ "cultura": [
+  {
+   "rubrica": "cinema",
+   "titulo": "«Yalda»: quando a justiça entra num estúdio de televisão",
+   "texto": [
+    "Uma jovem condenada depende do perdão de outra mulher durante uma emissão televisiva. Massoud Bakhshi usa essa situação para aproximar justiça, desigualdade e espetáculo. Produzido em 2019, «Yalda: A Noite do Perdão» surge no calendário português de estreias de 3 de dezembro.",
+    "A Screen International destaca a acessibilidade e o ritmo do melodrama, mas alerta para o risco de simplificar questões de vida e morte. O formato televisivo concentra a tensão e torna visível a pressão sobre as duas mulheres. A reserva crítica está nessa mesma concentração: o mecanismo dramático pode sobrepor-se à complexidade social."
+   ],
+   "fontes": [
+    {
+     "nome": "cinevisao.pt",
+     "url": "https://cinevisao.pt/estreias-de-filmes/dezembro-2026/"
+    },
+    {
+     "nome": "screendaily.com — ‘Yalda, A Night For Forgiveness’: Sundance Review",
+     "url": "https://www.screendaily.com/reviews/yalda-a-night-for-forgiveness-sundance-review/5146074.article"
+    }
+   ],
+   "nota": "Análise sem spoilers baseada nas críticas identificadas, sem visionamento próprio. A estreia consta das fontes portuguesas; não se confirmou uma sessão em cada sala nesta data. Confirmar a programação do exibidor.",
+   "imagem": {
+    "commons": "35mm cinema projectors.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Projetores de cinema de 35 mm. Imagem ilustrativa; não mostra este filme.",
+    "legenda": "Projetores de cinema de 35 mm. Imagem ilustrativa; não mostra este filme"
+   },
+   "ficha": {
+    "Realização": "Massoud Bakhshi",
+    "Estreia em Portugal": "3 dezembro 2026"
+   }
+  },
+  {
+   "rubrica": "artista",
+   "titulo": "Matisse: a cor que constrói o espaço",
+   "texto": [
+    "Henri Matisse, nascido em 1869, ajudou a tornar a cor independente da descrição naturalista. No fauvismo, tons intensos e contrastes passam a organizar a imagem. «A Dança» é uma das obras mais conhecidas dessa procura de ritmo e equilíbrio.",
+    "Mais tarde, os recortes de papel pintado abriram outra etapa. «Icarus», do livro «Jazz», mostra como uma silhueta e poucas cores podem criar tensão. A simplicidade aparente resulta de escolhas de forma, escala e intervalo; não significa ausência de trabalho."
+   ],
+   "fontes": [
+    {
+     "nome": "Wikipedia — Henri Matisse",
+     "url": "https://en.wikipedia.org/wiki/Henri_Matisse"
+    }
+   ],
+   "nota": "Texto de enquadramento; fontes consultadas em 10 de dezembro de 2026.",
+   "imagem": {
+    "commons": "Henri Matisse, 1913, photograph by Alvin Langdon Coburn.jpg",
+    "tipo": "arquivo",
+    "alt": "Henri Matisse fotografado por Alvin Langdon Coburn em 1913. Arquivo.",
+    "legenda": "Henri Matisse fotografado por Alvin Langdon Coburn em 1913. Arquivo"
+   }
+  },
+  {
+   "rubrica": "sabias",
+   "titulo": "Sabias que muitos passos de cinema são gravados depois?",
+   "texto": [
+    "O trabalho de Foley recria sons de movimentos e objetos em sincronização com a imagem: passos, roupa, portas ou gestos. Os artistas observam a cena e constroem uma camada sonora controlada. O nome recorda o técnico Jack Foley.",
+    "O objetivo nem sempre é reproduzir literalmente o objeto que aparece. Um material diferente pode produzir um som mais legível na mistura. A naturalidade que se ouve resulta, muitas vezes, de uma decisão artificial e muito precisa."
+   ],
+   "fontes": [
+    {
+     "nome": "Wikipedia — Foley (sound design)",
+     "url": "https://en.wikipedia.org/wiki/Foley_(filmmaking)"
+    }
+   ],
+   "nota": "Texto de enquadramento; fontes consultadas em 10 de dezembro de 2026.",
+   "imagem": {
+    "commons": "Foley Room at the Sound Design Campus.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Sala de trabalho de Foley. Imagem ilustrativa da criação de efeitos sonoros.",
+    "legenda": "Sala de trabalho de Foley. Imagem ilustrativa da criação de efeitos sonoros"
+   }
+  },
+  {
+   "rubrica": "movimento",
+   "titulo": "gnration: música e cultura digital em Braga",
+   "texto": [
+    "O gnration cruza música, artes visuais e cultura digital em Braga. A programação oficial reúne concertos, residências e propostas que investigam a relação entre tecnologia, imagem e experiência. Não é preciso reduzir a cultura digital a um conjunto de aparelhos.",
+    "O projeto oferece um espaço para observar como ferramentas e ideias se transformam em linguagem artística. A agenda apresenta já o início de 2027, sinal de continuidade da atividade. Datas, condições de acesso e bilhetes devem ser confirmados na página de cada proposta."
+   ],
+   "fontes": [
+    {
+     "nome": "gnration.pt",
+     "url": "https://www.gnration.pt/"
+    }
+   ],
+   "nota": "Texto de enquadramento; fontes consultadas em 10 de dezembro de 2026.",
+   "imagem": {
+    "commons": "Turntables and mixer.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Gira-discos e mesa de mistura. Imagem ilustrativa; não é uma atuação no gnration.",
+    "legenda": "Gira-discos e mesa de mistura. Imagem ilustrativa; não é uma atuação no gnration"
+   }
+  }
+ ],
+ "preparada_em": "2026-12-10",
+ "reposicao": true,
+ "ia_credito": "OpenAI — ChatGPT/Codex",
+ "ia_so_rodape": true,
+ "agenda": [
+  {
+   "dia": "2026-12-04",
+   "eventos": [
+    {
+     "nome": "Sessão de planetário à escolha do público",
+     "descricao": "Ao fim da tarde dos dias úteis, o Planetário do Porto abre a cúpula ao público geral numa sessão cujo filme é escolhido pelos primeiros visitantes a chegar.",
+     "horario": "16:00",
+     "tipo": "Família / Ciência",
+     "local": "Planetário do Porto – Centro Ciência Viva, Rua das Estrelas, s/n, 4150-762 Porto",
+     "preco": "6,60 € (adulto); 4,40 € (3–17 anos e maiores de 65); 15,40 € (família); grátis até aos 2 anos",
+     "url": "https://www.planetario.up.pt/pt/planear/horarios",
+     "ligacao": "Planetário do Porto",
+     "nota": "Registo recuperado do arquivo e página novamente consultada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de lugares; confirmar condições na fonte."
+    },
+    {
+     "nome": "ProVocal Ensemble – «Coros pela cidade» no Mercado de Natal",
+     "descricao": "Concerto de Natal que mistura música sacra, obras de compositores contemporâneos e clássicos da época, no meio das bancas do IX Mercado de Natal da Batalha.",
+     "horario": "18:00",
+     "tipo": "Natal / Música (gratuito)",
+     "local": "Praça da Batalha, Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.agenda-porto.pt/en/evento/0412-coros-pela-cidade/",
+     "ligacao": "Agenda Porto",
+     "nota": "Registo recuperado do arquivo e página novamente consultada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de lugares; confirmar condições na fonte."
+    },
+    {
+     "nome": "Ali Chahrour: «When I Saw the Sea»",
+     "descricao": "Três mulheres dão voz às muitas trabalhadoras domésticas migrantes no Líbano e ao sistema Kafala que as prende, num espetáculo de movimento e música que oscila entre a exploração e a liberdade, o luto e a celebração da vida.",
+     "horario": "19:30",
+     "tipo": "Dança / Teatro",
+     "local": "Teatro Campo Alegre (Auditório), Rua das Estrelas, 4150-762 Porto",
+     "preco": "9 €",
+     "url": "https://mail.teatromunicipaldoporto.pt/en/programa/ali-charour-when-i-saw-the-sea-962/",
+     "ligacao": "Teatro Municipal do Porto",
+     "nota": "Registo recuperado do arquivo e página novamente consultada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de lugares; confirmar condições na fonte."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-05",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal de Serralves",
+     "descricao": "O parque de Serralves enche-se de bancas de design, decoração, acessórios, artigos para crianças, ilustração, produtos gourmet e biológicos e comida de rua, com concertos, teatro e oficinas para famílias.",
+     "horario": "10:00–19:00",
+     "tipo": "Natal / Mercado e família (gratuito)",
+     "local": "Parque de Serralves, Rua D. João de Castro, 210, 4150-417 Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.timeout.pt/porto/pt/coisas-para-fazer/mercado-de-natal-de-serralves",
+     "ligacao": "Time Out Porto",
+     "nota": "Registo recuperado do arquivo e página novamente consultada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de lugares; confirmar condições na fonte."
+    },
+    {
+     "nome": "«Roda-Viva (a Menina e o Círculo)»",
+     "descricao": "Circo, dança, desenho e música contam a história de Carolina, uma colecionadora que tenta apanhar e guardar o que acha mais belo e importante no mundo: os sonhos. Em palco, uma bailarina, uma ilustradora e um músico.",
+     "horario": "11:00",
+     "tipo": "Teatro / Família",
+     "local": "Teatro Carlos Alberto, Rua das Oliveiras, 43, 4050-449 Porto",
+     "preco": "12 €",
+     "url": "https://www.timeout.pt/porto/pt/teatro/roda-viva-a-menina-e-o-circulo",
+     "ligacao": "Time Out Porto",
+     "nota": "Registo recuperado do arquivo e página novamente consultada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de lugares; confirmar condições na fonte."
+    },
+    {
+     "nome": "«A Carrinha», de Eloy Calvo – sessão especial para famílias",
+     "descricao": "Oso, 45 anos, acabado de se divorciar, vive numa carrinha em Barcelona com a filha de seis anos enquanto tenta refazer a vida; um filme entre imagem real e animação, adaptado de uma banda desenhada, sobre a vida nas margens, os laços de família e as segundas oportunidades.",
+     "horario": "15:15",
+     "tipo": "Cinema / Família",
+     "local": "Batalha Centro de Cinema, Praça da Batalha, 47, 4000-101 Porto",
+     "preco": "Por confirmar (sessões para famílias do Batalha: 2,50 €, segundo a página da bilheteira)",
+     "url": "https://www.batalhacentrodecinema.pt/en/program/a-carrinha-1784286974829/",
+     "ligacao": "Batalha Centro de Cinema",
+     "nota": "Registo recuperado do arquivo e página novamente consultada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de lugares; confirmar condições na fonte."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-06",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal de Serralves (e museu gratuito no primeiro domingo do mês)",
+     "descricao": "Segundo dia do mercado no parque de Serralves, com design, decoração, artigos para crianças, produtos gourmet e comida de rua, concertos, teatro e oficinas; sendo o primeiro domingo do mês, também a entrada no Museu de Arte Contemporânea é gratuita.",
+     "horario": "10:00–19:00",
+     "tipo": "Natal / Mercado e exposições (gratuito)",
+     "local": "Parque de Serralves, Rua D. João de Castro, 210, 4150-417 Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.timeout.pt/porto/pt/coisas-para-fazer/mercado-de-natal-de-serralves",
+     "ligacao": "Time Out Porto",
+     "nota": "Registo recuperado do arquivo e página novamente consultada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de lugares; confirmar condições na fonte."
+    },
+    {
+     "nome": "«Um Lugar Desconhecido», pelo Teatro Pé de Vento",
+     "descricao": "Espetáculo para famílias sobre o amor, com um ouriço, um rato e a Lua na Mata dos Medos, pensado para crianças de várias idades, com ou sem necessidades específicas.",
+     "horario": "11:00",
+     "tipo": "Natal / Teatro e família (gratuito)",
+     "local": "Largo do Amor de Perdição (Campo dos Mártires da Pátria), Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.agenda-porto.pt/en/evento/0612-um-lugar-desconhecido/",
+     "ligacao": "Agenda Porto",
+     "nota": "Registo recuperado do arquivo e página novamente consultada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de lugares; confirmar condições na fonte."
+    },
+    {
+     "nome": "«Auto da Barca do Inferno», de Gil Vicente, encenação de Marta Pazos",
+     "descricao": "Mortas, as personagens chegam a um cais onde um Anjo e um Diabo decidem quem segue para o Paraíso e quem vai para o Inferno; a peça de Gil Vicente volta ao palco numa versão colorida, entre teatro, dança e artes visuais, em coprodução com o Centro Dramático Galego.",
+     "horario": "16:00",
+     "tipo": "Teatro",
+     "local": "Teatro Nacional São João, Praça da Batalha, 4000-101 Porto",
+     "preco": "7 € a 16,80 € (segundo a Time Out Porto; por confirmar no TNSJ)",
+     "url": "https://www.timeout.pt/porto/pt/teatro/auto-da-barca-do-inferno-1",
+     "ligacao": "Time Out Porto",
+     "nota": "Registo recuperado do arquivo e página novamente consultada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de lugares; confirmar condições na fonte."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-07",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal da Batalha",
+     "descricao": "Artesanato e propostas sazonais.",
+     "horario": "10:00 — fecho por confirmar",
+     "tipo": "Cultura",
+     "local": "Praça da Batalha",
+     "preco": "Entrada gratuita",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Confirmar encerramento e condições meteorológicas."
+    },
+    {
+     "nome": "Mercado de Natal de Serralves",
+     "descricao": "Expositores e atividades no parque.",
+     "horario": "10:00–19:00",
+     "tipo": "Cultura",
+     "local": "Parque de Serralves",
+     "preco": "Entrada gratuita no parque",
+     "url": "https://www.timeout.pt/porto/pt/coisas-para-fazer/mercado-de-natal-de-serralves",
+     "ligacao": "Time Out Porto",
+     "nota": "Programa anunciado para 5 a 8 de dezembro; confirmar atividades e lotação."
+    },
+    {
+     "nome": "Alice Neel",
+     "descricao": "Exposição de pintura e retrato.",
+     "horario": "10:00–18:00",
+     "tipo": "Cultura",
+     "local": "Museu de Serralves",
+     "preco": "Por confirmar",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-alice-neel/",
+     "ligacao": "Serralves",
+     "nota": "Bilhete de acesso ao museu; preço por confirmar. Horário de inverno, sujeito a alteração."
+    }
+   ]
+  }
+ ],
+ "agenda_aviso": "Agenda de arquivo recuperada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de bilhetes. Datas futuras: confirmar horários, preços e lotação nas ligações indicadas. A conversa com Kilos e Filipa Loureiro de 10 de dezembro aparece adiada na programação oficial de Serralves e não é recomendada como evento confirmado.",
+ "em_2_minutos": [
+  {
+   "texto": "Portugal e Finlândia assinam memorando para quatro satélites",
+   "noticia": 17
+  },
+  {
+   "texto": "Reino Unido anuncia proibição de resgates para serviços públicos e infraestruturas críticas",
+   "noticia": 1
+  },
+  {
+   "texto": "Qwen4 chega com pesos abertos e leitura de texto, imagens e vídeo",
+   "noticia": 4
+  },
+  {
+   "texto": "Eisenkot promete apresentar novo governo israelita na semana seguinte",
+   "noticia": 10
+  },
+  {
+   "texto": "Portugal escolhe contribuição financeira no mecanismo europeu de solidariedade",
+   "noticia": 13
+  },
+  {
+   "texto": "BepiColombo prepara a separação dos dois orbitadores em Mercúrio",
+   "noticia": 18
+  }
+ ],
+ "acompanhar": [
+  {
+   "quando": "2026-12-05",
+   "texto": "«A Carrinha», de Eloy Calvo – sessão especial para famílias — 15:15. Confirmar condições na agenda.",
+   "ancora": "agenda"
+  },
+  {
+   "quando": "2026-12-06",
+   "texto": "«Auto da Barca do Inferno», de Gil Vicente, encenação de Marta Pazos — 16:00. Confirmar condições na agenda.",
+   "ancora": "agenda"
+  },
+  {
+   "quando": "2026-12-07",
+   "texto": "Alice Neel — 10:00–18:00. Confirmar condições na agenda.",
+   "ancora": "agenda"
+  }
+ ],
+ "linkedin_abertura": "Portugal e Finlândia assinam memorando para quatro satélites",
+ "resumo": "Portugal e Finlândia assinam memorando para quatro satélites. Reposição preparada em 10/12/2026.",
+ "tema_palavras": "Notícias e cultura desta edição"
+}

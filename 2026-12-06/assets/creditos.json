@@ -1,0 +1,20 @@
+{
+ "img/01-code-on-computer-monitor-unsplash.jpg": {
+  "estado": "ok",
+  "autor": "Markus Spiske markusspiske",
+  "licenca": "CC0",
+  "origem": "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
+ },
+ "img/02-ponta-delgada-vista-geral.jpg": {
+  "estado": "ok",
+  "autor": "Águia9",
+  "licenca": "CC BY-SA 4.0",
+  "origem": "https://commons.wikimedia.org/wiki/File:Ponta_Delgada_(vista_geral).jpg"
+ },
+ "img/03-gadi-eisenkot-r-h-3639.jpg": {
+  "estado": "ok",
+  "autor": "Ronen Horesh",
+  "licenca": "CC BY-SA 4.0",
+  "origem": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_(R_H_3639).jpg"
+ }
+}

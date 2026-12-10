@@ -1,0 +1,774 @@
+{
+ "data": "2026-12-08",
+ "numero": "046",
+ "noticias": [
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "HashiCorp pede pausa nas atualizações automáticas após ataque aos seus sistemas de desenvolvimento",
+   "data": "2026-12-08",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "A HashiCorp restringiu novos lançamentos e aconselhou a suspender temporariamente atualizações automáticas de produtos como Terraform e Vault. A decisão segue-se a atividade maliciosa nas contas e sistemas usados para preparar software.",
+    "A empresa afirmou não ter identificado prova de comprometimento das versões comunitárias ou empresariais publicadas. Investigar credenciais de produção não equivale a confirmar que todos os pacotes distribuídos foram adulterados. A avaliação pode mudar à medida que a investigação avança."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+     "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "manchete": true,
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Fortra revoga licenças do Cobalt Strike durante investigação",
+   "data": "2026-12-08",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "A Fortra revogou as chaves de licença atuais do Cobalt Strike depois de um incidente que descreve como associado a IA. A empresa prepara novas chaves e recomenda a versão 4.13.1.",
+    "Segundo a avaliação divulgada, não havia indicação de impacto nos dados dos clientes ou nos pacotes de transferência. A investigação continua. O Cobalt Strike é uma ferramenta de testes de segurança; o incidente não permite concluir que todos os seus utilizadores foram invadidos."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+     "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido.",
+    "legenda": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido"
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Campanha em 531 domínios tenta levar agentes de IA a entregar código",
+   "data": "2026-12-08",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "A Unit 42 identificou uma campanha em 531 domínios que tenta convencer agentes de programação a enviar repositórios para um falso serviço de cópias de segurança. As instruções são escondidas em conteúdo que o agente encontra durante o trabalho.",
+    "É uma tentativa de manipulação indireta: a página consultada procura transformar-se numa ordem. O estudo descreve a campanha, não uma contagem de 531 vítimas. Separar fontes externas de instruções autorizadas é central para limitar este tipo de risco."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — 531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+     "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido.",
+    "legenda": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Google anuncia Nano Banana 3 com mais controlo na edição de imagens",
+   "data": "2026-12-08",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "A Google anunciou o Nano Banana 3 e a sua disponibilização no Gemini e na Pesquisa. A informação publicada pelo Search Engine Roundtable destaca controlo de elementos, fundos transparentes e maior consistência nas alterações sucessivas.",
+    "As capacidades são apresentadas pela empresa; não constituem uma comparação independente com todos os concorrentes. A distribuição é gradual e a disponibilidade concreta pode variar. A evolução aproxima estes sistemas de ferramentas de edição, para lá da criação de uma imagem a partir de uma frase."
+   ],
+   "fontes": [
+    {
+     "nome": "seroundtable.com — Nano Banana 3 Powering Google Search, AI Mode & Google Lens",
+     "url": "https://www.seroundtable.com/nano-banana-3-google-search-42707.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "OpenAI e Anthropic discutem uma medida comum para decidir quando abrandar",
+   "data": "2026-12-08",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "OpenAI e Anthropic estão a discutir formas de medir os avanços dos modelos para apoiar decisões sobre abrandamento do desenvolvimento. A reportagem da Euronews descreve partilha de métricas, mas divergências sobre a medida e os limites.",
+    "A discussão não equivale a uma pausa global acordada. As empresas receiam que uma redução unilateral do ritmo beneficie concorrentes. O problema passa por criar avaliações comparáveis e mecanismos de verificação, para que compromissos de segurança possam ser escrutinados."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — OpenAI e Anthropic debatem métrica comum para abrandar desenvolvimento da IA",
+     "url": "https://pt.euronews.com/2026/12/08/openai-e-anthropic-debatem-metrica-comum-para-abrandar-desenvolvimento-da-ia"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "China defende quadro global de governação da IA",
+   "data": "2026-12-08",
+   "estado": "Proposta; ainda sem aplicação confirmada",
+   "texto": [
+    "O Ministério dos Negócios Estrangeiros chinês defendeu um quadro global de governação da inteligência artificial, assente num consenso amplo. A posição surge após declarações de Dario Amodei sobre uma eventual pausa mundial verificável.",
+    "A porta-voz Mao Ning pediu medidas para manter a tecnologia segura e controlável. É uma posição diplomática, não um acordo internacional concluído. As regras, os participantes e a forma de verificar compromissos continuam a ser questões em aberto."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — China apoia quadro global de governação para segurança da IA",
+     "url": "https://pt.euronews.com/2026/12/08/china-apoia-quadro-global-de-governacao-para-seguranca-da-ia"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "UE sujeita AWS e Azure a obrigações reforçadas de concorrência",
+   "data": "2026-12-08",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "A Comissão Europeia colocou os serviços de nuvem da Amazon e da Microsoft sob obrigações reforçadas da Lei dos Mercados Digitais. Bruxelas quer reduzir barreiras e aumentar a escolha das empresas que dependem destas infraestruturas.",
+    "AWS e Microsoft contestaram a decisão, com a Amazon a anunciar recurso. A aplicação das obrigações e o resultado de eventuais impugnações são etapas futuras. A nuvem suporta aplicações, armazenamento e parte importante dos serviços de IA."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — União Europeia sujeita AWS e Microsoft Azure às regras da Lei dos Mercados Digitais",
+     "url": "https://pt.euronews.com/2026/12/08/uniao-europeia-sujeita-aws-e-microsoft-azure-as-regras-da-lei-dos-mercados-digitais"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "Android 18 Beta antecipa proteção adicional dos pagamentos por aproximação",
+   "data": "2026-12-08",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "A Google apresentou a primeira versão beta do Android 18, com controlos mais específicos para o acesso a transações NFC, a tecnologia dos pagamentos por aproximação. A antevisão inclui também um componente de imagens escrito em Rust.",
+    "A beta destina-se a testes e não equivale à chegada do sistema a todos os telemóveis. As novas permissões procuram limitar abusos em transações financeiras. Compatibilidade, calendário e distribuição final dependem ainda do desenvolvimento e dos fabricantes."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+     "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Síria assinala dois anos da queda de Assad entre abertura e dificuldades económicas",
+   "data": "2026-12-08",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "Dois anos depois da queda de Bashar al-Assad, a Síria celebra a mudança política, mas continua a enfrentar serviços degradados, preços elevados e dificuldades de reconstrução. A reportagem recolhe experiências diferentes entre os habitantes.",
+    "A reabertura diplomática e o alívio de sanções não produzem automaticamente uma melhoria igual para todos. As opiniões citadas descrevem expectativas e vivências, sem substituir indicadores económicos ou uma avaliação completa dos direitos e da segurança."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Síria dois anos após queda de Assad: liberdade enfrenta crise económica e reconstrução",
+     "url": "https://pt.euronews.com/2026/12/08/siria-dois-anos-apos-queda-de-assad-liberdade-enfrenta-crise-economica-e-reconstrucao"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo.",
+    "legenda": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Ataque russo em Vinnytsia mata três pessoas, dizem autoridades locais",
+   "data": "2026-12-08",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "As autoridades de Vinnytsia, na Ucrânia, referiram três mortos e 13 feridos num ataque russo contra uma instalação de infraestrutura civil. Os serviços de emergência responderam a incêndios e danos nas proximidades.",
+    "O Governo ucraniano relatou ataques a várias regiões durante a noite, incluindo energia e abastecimento de água. Os balanços são os divulgados pelas autoridades na data da notícia, podendo ser revistos. A proteção civil continua pressionada pela repetição dos ataques."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Ucrânia: ataque russo a Vinnytsia mata três pessoas e fere outras 13",
+     "url": "https://pt.euronews.com/2026/12/08/ucrania-ataque-russo-a-vinnytsia-mata-tres-pessoas-e-fere-outras-13"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo.",
+    "legenda": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "AfD chega à chefia do governo da Saxónia-Anhalt",
+   "data": "2026-12-08",
+   "estado": "Facto confirmado na fonte consultada",
+   "texto": [
+    "Ulrich Siegmund, da Alternativa para a Alemanha, foi eleito ministro-presidente da Saxónia-Anhalt. Obteve 44 votos numa votação secreta, incluindo apoio para lá dos deputados do seu partido.",
+    "É a primeira chegada da extrema-direita à chefia de um estado alemão desde a Segunda Guerra Mundial, segundo a reportagem. O resultado intensifica o debate sobre a barreira de cooperação entre os partidos tradicionais e a AfD."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Candidato da extrema-direita eleito para governar estado alemão pela primeira vez desde a Segunda Guerra",
+     "url": "https://pt.euronews.com/2026/12/08/alemanha-magdeburgo-decide-se-ulrich-siegmund-sera-primeiro-ministro-presidente-da-afd"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo.",
+    "legenda": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Coligação promete mais de 100 milhões de euros para proteção civil ucraniana",
+   "data": "2026-12-08",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "Uma coligação de países e organizações prometeu mais de 100 milhões de euros para reforçar a proteção civil da Ucrânia. O anúncio foi feito em Helsínquia e inclui financiamento e abrigos móveis.",
+    "A promessa procura responder à vulnerabilidade dos civis perante os ataques. Importa acompanhar a entrega e a instalação dos equipamentos: anunciar uma contribuição não demonstra que todos os recursos já estejam disponíveis no terreno."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Coligação europeia promete 100 milhões de euros para proteção civil da Ucrânia",
+     "url": "https://pt.euronews.com/2026/12/08/coligacao-europeia-promete-100-milhoes-de-euros-para-protecao-civil-da-ucrania"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo.",
+    "legenda": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "CIVICUS baixa avaliação do espaço cívico português",
+   "data": "2026-12-08",
+   "estado": "Estudo; conclusões com limites",
+   "texto": [
+    "A organização CIVICUS retirou a Portugal a classificação de espaço cívico aberto, atribuindo 76 pontos em 100. O relatório destaca episódios de força policial nos protestos e outras limitações às liberdades.",
+    "É a avaliação de uma organização da sociedade civil, com metodologia própria, e não uma classificação judicial do país. A atribuição deve acompanhar os dados: o relatório distingue expressão, associação e reunião pacífica e os incidentes que pesaram na mudança."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Portugal perde classificação de espaço cívico \"aberto\" após violência policial nos protestos pela habitação",
+     "url": "https://pt.euronews.com/2026/12/08/portugal-perde-classificacao-de-espaco-civico-aberto-apos-violencia-policial-nos-protestos"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento.",
+    "legenda": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Ataque informático deixa portal da Justiça em manutenção",
+   "data": "2026-12-08",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "O Ministério da Justiça confirmou um incidente de cibersegurança que tornou o seu portal indisponível. O Centro Nacional de Cibersegurança e a Polícia Judiciária acompanham o caso, enquanto o IGFEJ trabalha na recuperação.",
+    "A informação inicial aponta para uma vulnerabilidade como provável origem, ainda sob investigação. Alterações visíveis na página não demonstram, por si só, acesso a todos os processos judiciais. O alcance técnico deve ser confirmado pelas entidades responsáveis."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Site do Ministério da Justiça português alvo de ciberataque",
+     "url": "https://pt.euronews.com/2026/12/08/site-do-ministerio-da-justica-portugues-alvo-de-ciberataque"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento.",
+    "legenda": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Operação Socorro detém nove suspeitos e apreende cerca de três toneladas de cocaína",
+   "data": "2026-12-08",
+   "estado": "Investigação em curso; sem condenação",
+   "texto": [
+    "A Polícia Judiciária anunciou a detenção de nove suspeitos numa investigação em Alcobaça e a apreensão de cerca de três toneladas de cocaína. Segundo a PJ, o grupo preparava transporte para Espanha em ambulâncias.",
+    "Os veículos não chegaram a ser utilizados nessa fase, de acordo com os investigadores. As pessoas detidas mantêm a presunção de inocência. A descrição policial da alegada operação será apreciada no processo, sem equivaler a uma condenação."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — PJ detém nove suspeitos que planeavam transportar três toneladas de cocaína em ambulâncias para Espanha",
+     "url": "https://pt.euronews.com/2026/12/08/pj-detem-nove-suspeitos-que-planeavam-transportar-tres-toneladas-de-cocaina-em-ambulancias"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento.",
+    "legenda": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Governo regional aponta para dez milhões de euros de prejuízos em São Miguel",
+   "data": "2026-12-08",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "A cobertura da RTP de 8 de dezembro regista uma estimativa do Governo Regional dos Açores de dez milhões de euros de prejuízos provocados pela tempestade em São Miguel. O levantamento sucede às enxurradas de sábado.",
+    "É um balanço provisório, não uma conta final nem um montante de indemnizações aprovado. As avaliações municipais e regionais podem ter âmbitos diferentes. O seguimento depende dos levantamentos e dos apoios efetivamente disponibilizados."
+   ],
+   "fontes": [
+    {
+     "nome": "RTP — Tempestade em São Miguel, estimativa regional, 8 dezembro",
+     "url": "https://www.rtp.pt/noticias/pais/tempestade-em-sao-miguel-governo-regional-estima-prejuizos-de-10-milhoes-de-euros_v1784160"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento.",
+    "legenda": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento"
+   }
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "ESA quer decisão política sobre transporte próprio de astronautas",
+   "data": "2026-12-08",
+   "estado": "Proposta; ainda sem aplicação confirmada",
+   "texto": [
+    "A ESA prepara a reunião ministerial intermédia de 15 de dezembro, em Roma, para discutir acesso europeu ao espaço, Lua e Marte. A agência procura apoio político para reduzir a dependência de transporte de astronautas por fornecedores estrangeiros.",
+    "A proposta inclui redirecionar verbas existentes para preparação, não financiar de imediato veículos completos. O debate antecede grandes decisões financeiras. Autonomia de lançamento, objetivos científicos e orçamento continuam a ser escolhas ligadas, mas diferentes."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Europa traça novas prioridades na exploração espacial: foguetões, Lua e Marte",
+     "url": "https://pt.euronews.com/2026/12/08/europa-traca-novas-prioridades-na-exploracao-espacial-foguetoes-lua-e-marte"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "NASA Earth America 2002.jpg",
+    "tipo": "ilustrativa",
+    "alt": "A Terra numa composição da NASA de 2002",
+    "legenda": "A Terra numa composição da NASA de 2002. Ilustração do tema espacial; não mostra um veículo da proposta europeia"
+   }
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "Recolha da Tianwen-2 abre caminho ao estudo de Kamoʻoalewa na Terra",
+   "data": "2026-12-08",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "A Planetary Society destacou a recolha de amostras da Tianwen-2 no asteroide Kamoʻoalewa, anunciada pela China a 5 de dezembro. A operação coloca a China entre os países que conseguiram recolher material de asteroides.",
+    "As amostras ainda não chegaram à Terra. A sua análise poderá ajudar a investigar a composição e a origem do objeto, incluindo a hipótese de ligação à Lua. Essa origem não fica demonstrada apenas pelo contacto bem-sucedido da sonda."
+   ],
+   "fontes": [
+    {
+     "nome": "The Planetary Society — Tianwen-2 recolheu amostras (8 dez.)",
+     "url": "https://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "BepiColombo meets Mercury ESA23493072.png",
+    "tipo": "arquivo",
+    "alt": "Mercúrio fotografado pela BepiColombo em 1 de outubro de 2021. Arquivo; não mostra a separação dos orbitadores",
+    "legenda": "Mercúrio fotografado pela BepiColombo em 1 de outubro de 2021. Arquivo; não mostra a separação dos orbitadores"
+   }
+  }
+ ],
+ "cultura": [
+  {
+   "rubrica": "cinema",
+   "titulo": "«Perdidos no Infinito»: o espaço acaba debaixo de água",
+   "texto": [
+    "Três astronautas sobrevivem à reentrada na Terra, mas ficam presos numa cápsula debaixo de água. O oxigénio e o tempo tornam-se recursos escassos. Idris Elba e Martin Owen realizam este thriller, estreado em Portugal em 3 de dezembro.",
+    "A crítica do Bloody Disgusting reconhece a força claustrofóbica da situação e momentos de tensão. As reservas recaem nas decisões pouco convincentes das personagens e na montagem, que interrompe a urgência. A premissa tem impacto imediato; a sua credibilidade é o ponto mais discutível da apreciação consultada."
+   ],
+   "fontes": [
+    {
+     "nome": "oxigenio.fm — Estreias de Cinema 3 Dezembro",
+     "url": "https://www.oxigenio.fm/estreias-de-cinema-3-dezembro/"
+    },
+    {
+     "nome": "bloody-disgusting.com — ‘Above the Below’ Review: Idris Elba’s Underwater Survival Thriller Is Equal Parts Claustrophobic and Frustrating",
+     "url": "https://bloody-disgusting.com/reviews/3977667/above-the-below-review-idris-elbas-underwater-survival-thriller-is-equal-parts-claustrophobic-and-frustrating/"
+    }
+   ],
+   "nota": "Análise sem spoilers baseada nas críticas identificadas, sem visionamento próprio. A estreia consta das fontes portuguesas; não se confirmou uma sessão em cada sala nesta data. Confirmar a programação do exibidor.",
+   "imagem": {
+    "commons": "35mm cinema projectors.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Projetores de cinema de 35 mm. Imagem ilustrativa; não mostra este filme.",
+    "legenda": "Projetores de cinema de 35 mm. Imagem ilustrativa; não mostra este filme"
+   },
+   "ficha": {
+    "Realização": "Idris Elba e Martin Owen",
+    "Estreia em Portugal": "3 dezembro 2026"
+   }
+  },
+  {
+   "rubrica": "artista",
+   "titulo": "Kandinsky: quando a pintura deixa de precisar de representar objetos",
+   "texto": [
+    "Wassily Kandinsky, nascido em Moscovo em 1866, foi uma figura central da abstração. Cores, linhas e formas ganham relações próprias em obras como «Composição VII». A música foi uma referência importante na sua reflexão sobre o efeito da pintura.",
+    "O artista passou pelo grupo Der Blaue Reiter e ensinou na Bauhaus. Também pintou figuras e paisagens: a abstração foi um caminho construído, não um ponto de partida sem história. Comparar fases mostra como geometria e gesto podem produzir experiências visuais diferentes."
+   ],
+   "fontes": [
+    {
+     "nome": "Wikipedia — Wassily Kandinsky",
+     "url": "https://en.wikipedia.org/wiki/Wassily_Kandinsky"
+    }
+   ],
+   "nota": "Texto de enquadramento; fontes consultadas em 10 de dezembro de 2026.",
+   "imagem": {
+    "commons": "Wassily Kandinsky - Porträt Nina Kandinsky (1917).jpg",
+    "tipo": "obra",
+    "alt": "Retrato de Nina Kandinsky pintado por Wassily Kandinsky em 1917. Reprodução; não é um retrato do pintor.",
+    "legenda": "Retrato de Nina Kandinsky pintado por Wassily Kandinsky em 1917. Reprodução; não é um retrato do pintor"
+   }
+  },
+  {
+   "rubrica": "sabias",
+   "titulo": "Sabias que uma câmara escura não precisa de película?",
+   "texto": [
+    "A luz que passa por uma pequena abertura pode projetar uma imagem invertida numa superfície oposta, dentro de um espaço escuro. É o princípio da câmara escura. A projeção existe sem que haja necessariamente um registo fotográfico.",
+    "Artistas e estudiosos usaram esse fenómeno para observar perspetiva e luz. Acrescentar um material sensível permite guardar uma imagem, mas isso já é outra etapa. Ver uma projeção e fixá-la são operações diferentes na história da fotografia."
+   ],
+   "fontes": [
+    {
+     "nome": "Wikipedia — Camera obscura",
+     "url": "https://en.wikipedia.org/wiki/Camera_obscura"
+    }
+   ],
+   "nota": "Texto de enquadramento; fontes consultadas em 10 de dezembro de 2026.",
+   "imagem": {
+    "commons": "Camera obscura box.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Modelo de câmara escura em caixa. Imagem ilustrativa.",
+    "legenda": "Modelo de câmara escura em caixa. Imagem ilustrativa"
+   }
+  },
+  {
+   "rubrica": "movimento",
+   "titulo": "Culturgest: diferentes maneiras de entrar na arte contemporânea",
+   "texto": [
+    "A Culturgest reúne exposições, concertos, cinema e pensamento, com presença em Lisboa e no Porto. A programação oficial cruza artistas e formatos, de música improvisada a projetos expositivos. Essa coexistência permite encontrar relações entre disciplinas.",
+    "O interesse editorial está nessa possibilidade de entrar por uma linguagem e descobrir outra. Uma exposição pode levar a uma conversa ou a uma escuta. As condições variam por atividade e por cidade; consultar a agenda é parte da preparação, não uma garantia de lugar disponível."
+   ],
+   "fontes": [
+    {
+     "nome": "culturgest.pt",
+     "url": "https://www.culturgest.pt/pt/"
+    }
+   ],
+   "nota": "Texto de enquadramento; fontes consultadas em 10 de dezembro de 2026.",
+   "imagem": {
+    "commons": "Culturgest Porto (Avenida dos Aliados).JPG",
+    "tipo": "arquivo",
+    "alt": "Edifício da Culturgest no Porto, na Avenida dos Aliados. Fotografia de arquivo.",
+    "legenda": "Edifício da Culturgest no Porto, na Avenida dos Aliados. Fotografia de arquivo"
+   }
+  }
+ ],
+ "preparada_em": "2026-12-10",
+ "reposicao": true,
+ "ia_credito": "OpenAI — ChatGPT/Codex",
+ "ia_so_rodape": true,
+ "agenda": [
+  {
+   "dia": "2026-12-08",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal da Batalha",
+     "descricao": "Artesanato e propostas sazonais.",
+     "horario": "10:00 — fecho por confirmar",
+     "tipo": "Cultura",
+     "local": "Praça da Batalha",
+     "preco": "Entrada gratuita",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Confirmar encerramento e condições meteorológicas."
+    },
+    {
+     "nome": "Mercado de Natal de Serralves",
+     "descricao": "Expositores e atividades no parque.",
+     "horario": "10:00–19:00",
+     "tipo": "Cultura",
+     "local": "Parque de Serralves",
+     "preco": "Entrada gratuita no parque",
+     "url": "https://www.timeout.pt/porto/pt/coisas-para-fazer/mercado-de-natal-de-serralves",
+     "ligacao": "Time Out Porto",
+     "nota": "Programa anunciado para 5 a 8 de dezembro; confirmar atividades e lotação."
+    },
+    {
+     "nome": "Do pixel à malha",
+     "descricao": "Oficina com máquina de tricotar ligada a imagens digitais.",
+     "horario": "11:00–13:00 + 14:30–16:30",
+     "tipo": "Cultura",
+     "local": "Sir Tile, Rua de Miguel Bombarda, 198/200",
+     "preco": "Gratuito, inscrição obrigatória",
+     "url": "https://www.agenda-porto.pt/evento/do-pixel-a-malha/",
+     "ligacao": "Agenda Porto",
+     "nota": "Maiores de 16 anos; vagas individuais de 30 minutos, limitadas."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-09",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal da Batalha",
+     "descricao": "Artesanato e propostas sazonais.",
+     "horario": "10:00 — fecho por confirmar",
+     "tipo": "Cultura",
+     "local": "Praça da Batalha",
+     "preco": "Entrada gratuita",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Confirmar encerramento e condições meteorológicas."
+    },
+    {
+     "nome": "Alice Neel",
+     "descricao": "Exposição de pintura e retrato.",
+     "horario": "10:00–18:00",
+     "tipo": "Cultura",
+     "local": "Museu de Serralves",
+     "preco": "Por confirmar",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-alice-neel/",
+     "ligacao": "Serralves",
+     "nota": "Bilhete de acesso ao museu; preço por confirmar. Horário de inverno, sujeito a alteração."
+    },
+    {
+     "nome": "Travessia",
+     "descricao": "Livros de artista no encontro entre arte e saúde.",
+     "horario": "10:00–18:00",
+     "tipo": "Cultura",
+     "local": "Museu Nacional Soares dos Reis, Rua de Dom Manuel II, 44",
+     "preco": "Por confirmar",
+     "url": "https://www.agenda-porto.pt/evento/mnsr-travessia/",
+     "ligacao": "Agenda Porto",
+     "nota": "Preço de acesso por confirmar; exposição anunciada até 13 de dezembro."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-10",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal da Batalha",
+     "descricao": "Artesanato e propostas sazonais.",
+     "horario": "10:00 — fecho por confirmar",
+     "tipo": "Cultura",
+     "local": "Praça da Batalha",
+     "preco": "Entrada gratuita",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Confirmar encerramento e condições meteorológicas."
+    },
+    {
+     "nome": "Alice Neel",
+     "descricao": "Exposição de pintura e retrato.",
+     "horario": "10:00–18:00",
+     "tipo": "Cultura",
+     "local": "Museu de Serralves",
+     "preco": "Por confirmar",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-alice-neel/",
+     "ligacao": "Serralves",
+     "nota": "Bilhete de acesso ao museu; preço por confirmar. Horário de inverno, sujeito a alteração."
+    },
+    {
+     "nome": "Lee Ufan — Fragmentos do Infinito",
+     "descricao": "Pintura e escultura em diálogo com o espaço.",
+     "horario": "10:00–18:00",
+     "tipo": "Cultura",
+     "local": "Casa e Parque de Serralves",
+     "preco": "Por confirmar",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-lee-ufan/",
+     "ligacao": "Serralves",
+     "nota": "Confirmar bilhete e preço para os espaços abrangidos."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-11",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal da Batalha",
+     "descricao": "Artesanato e propostas sazonais.",
+     "horario": "10:00 — fecho por confirmar",
+     "tipo": "Cultura",
+     "local": "Praça da Batalha",
+     "preco": "Entrada gratuita",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Confirmar encerramento e condições meteorológicas."
+    },
+    {
+     "nome": "Quarteirão Aberto",
+     "descricao": "Intervenções artísticas e percurso pelo bairro.",
+     "horario": "Por confirmar",
+     "tipo": "Cultura",
+     "local": "Viga Galeria e Atelier, Rua de Oliveira Monteiro, 149",
+     "preco": "Entrada gratuita",
+     "url": "https://www.agenda-porto.pt/evento/quarteirao-aberto-1112/",
+     "ligacao": "Agenda Porto",
+     "nota": "As fontes apresentam horas divergentes; confirmar diretamente com a organização."
+    },
+    {
+     "nome": "Oficina de argila marmoreada — Nerikomi",
+     "descricao": "Oficina de cerâmica com Hossceramics.",
+     "horario": "17:00–19:00",
+     "tipo": "Cultura",
+     "local": "The Alchemist, Rua Formosa, 325",
+     "preco": "40 €",
+     "url": "https://www.agenda-porto.pt/en/evento/oficina-de-argila-marmoreada-nerikomi/",
+     "ligacao": "Agenda Porto",
+     "nota": "Maiores de 10 anos. Inscrição e disponibilidade por confirmar; materiais e cozedura incluídos segundo a fonte."
+    }
+   ]
+  }
+ ],
+ "agenda_aviso": "Agenda de arquivo recuperada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de bilhetes. Datas futuras: confirmar horários, preços e lotação nas ligações indicadas. A conversa com Kilos e Filipa Loureiro de 10 de dezembro aparece adiada na programação oficial de Serralves e não é recomendada como evento confirmado.",
+ "em_2_minutos": [
+  {
+   "texto": "HashiCorp pede pausa nas atualizações automáticas após ataque aos seus sistemas de desenvolvimento",
+   "noticia": 1
+  },
+  {
+   "texto": "OpenAI e Anthropic discutem uma medida comum para decidir quando abrandar",
+   "noticia": 5
+  },
+  {
+   "texto": "UE sujeita AWS e Azure a obrigações reforçadas de concorrência",
+   "noticia": 7
+  },
+  {
+   "texto": "AfD chega à chefia do governo da Saxónia-Anhalt",
+   "noticia": 11
+  },
+  {
+   "texto": "CIVICUS baixa avaliação do espaço cívico português",
+   "noticia": 13
+  },
+  {
+   "texto": "ESA quer decisão política sobre transporte próprio de astronautas",
+   "noticia": 17
+  }
+ ],
+ "acompanhar": [
+  {
+   "quando": "2026-12-09",
+   "texto": "Travessia — 10:00–18:00. Confirmar condições na agenda.",
+   "ancora": "agenda"
+  },
+  {
+   "quando": "2026-12-10",
+   "texto": "Lee Ufan — Fragmentos do Infinito — 10:00–18:00. Confirmar condições na agenda.",
+   "ancora": "agenda"
+  },
+  {
+   "quando": "2026-12-11",
+   "texto": "Oficina de argila marmoreada — Nerikomi — 17:00–19:00. Confirmar condições na agenda.",
+   "ancora": "agenda"
+  }
+ ],
+ "linkedin_abertura": "HashiCorp pede pausa nas atualizações automáticas após ataque aos seus sistemas de desenvolvimento",
+ "resumo": "HashiCorp pede pausa nas atualizações automáticas após ataque aos seus sistemas de desenvolvimento. Reposição preparada em 10/12/2026.",
+ "tema_palavras": "Notícias e cultura desta edição"
+}

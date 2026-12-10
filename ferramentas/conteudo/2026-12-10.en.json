@@ -1,0 +1,774 @@
+{
+ "data": "2026-12-10",
+ "numero": "048",
+ "noticias": [
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Apache fixes a critical flaw in servers using HTTP/2 and reverse DNS",
+   "data": "2026-12-10",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "Apache HTTP Server 2.4.72 fixes a flaw that can corrupt memory and potentially allow remote code execution. It requires HTTP/2 and a configuration that performs reverse DNS lookups on client addresses.",
+    "Those conditions are not enabled by default. The advisory does not mean every Apache server is exposed. The release includes 14 fixes; checking modules and configuration helps establish each installation’s urgency."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+     "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Data-centre equipment. Illustrative image; not the reported attack.",
+    "legenda": "Data-centre equipment. Illustrative image; not the reported attack"
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Ivanti attack attempt follows the release of fixes by one day",
+   "data": "2026-12-10",
+   "estado": "Report attributed to the consulted source",
+   "texto": [
+    "Previdian detected an attempt to execute code against a test system imitating Ivanti IT Service Management. The request arrived one day after fixes for a critical deserialisation vulnerability, involving reconstruction of objects from data.",
+    "An observation on a decoy does not establish a successful organisational breach. Researchers also have not confirmed that the request exploits that specific vulnerability. The episode reinforces the need to follow advisories and supported versions without confusing an attempt with compromise."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+     "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Data-centre equipment. Illustrative image; not the reported attack.",
+    "legenda": "Data-centre equipment. Illustrative image; not the reported attack"
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "EPAL confirms personal-data access while water supply remains assured",
+   "data": "2026-12-10",
+   "estado": "Report attributed to the consulted source",
+   "texto": [
+    "The attack on EPAL allowed access to workers’ and customers’ personal data, the company told Lusa, as reported by RTP. Assessment of potentially compromised information and the breach’s scope continues.",
+    "The company filed a criminal complaint and is working with cybersecurity, data-protection and criminal-investigation authorities. It maintains that water supply and quality were unaffected. This updates the 9 December report without treating third-party claims as confirmed data."
+   ],
+   "fontes": [
+    {
+     "nome": "RTP — Ataque informático à EPAL acede a dados de trabalhadores e clientes",
+     "url": "https://www.rtp.pt/noticias/pais/ataque-informatico-a-epal-acede-a-dados-de-trabalhadores-e-clientes_n1784596"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Data-centre equipment. Illustrative image; not the reported attack.",
+    "legenda": "Data-centre equipment. Illustrative image; not the reported attack"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "TIME names Dario Amodei its Person of the Year",
+   "data": "2026-12-10",
+   "estado": "Fact confirmed in the consulted source",
+   "texto": [
+    "TIME named Anthropic co-founder and chief executive Dario Amodei its 2026 Person of the Year. The choice highlights artificial intelligence’s influence and the tension between its possibilities and risks.",
+    "The editorial selection recognises influence on events rather than certifying a product’s safety or quality. Amodei’s predictions about health and other benefits remain predictions. The distinction comes during a week of debate over cryptography and model limits."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — TIME elege Dario Amodei, CEO da Anthropic, Personalidade do Ano 2026",
+     "url": "https://pt.euronews.com/2026/12/10/time-elege-dario-amodei-ceo-da-anthropic-personalidade-do-ano-2026"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Code on a monitor. Illustrative image; not documentation of the incident.",
+    "legenda": "Code on a monitor. Illustrative image; not documentation of the incident"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "French institute publishes methods for assessing AI-model risks",
+   "data": "2026-12-07",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "INESIA presented findings on AI risks to national security on 7 December. According to France’s defence and national-security secretariat, the event gathered researchers, institutions and industry and produced reports and scientific tools.",
+    "The published work covers cybersecurity, privacy and changes in model behaviour. These are tools for investigating risks; publication does not show that problems have been solved or allow every model to receive a single universal rating."
+   ],
+   "fontes": [
+    {
+     "nome": "SGDSN — Jornada de avaliação e segurança da IA, 7 dezembro",
+     "url": "https://www.sgdsn.gouv.fr/publications/journee-evaluation-et-securite-de-lia"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Code on a monitor. Illustrative image; not documentation of the incident.",
+    "legenda": "Code on a monitor. Illustrative image; not documentation of the incident"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Macron calls for European military-AI cooperation and human oversight",
+   "data": "2026-12-10",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "Emmanuel Macron called for greater European cooperation on artificial intelligence in defence. Speaking at the École de guerre, he argued for ethical safeguards in a sector where the United States and China lead the race.",
+    "The speech is a political position rather than common rules entering into force. The debate concerns decision-making, supervision and human accountability when AI enters military settings. The scope of future European commitments remains to be seen."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Macron apela à unidade europeia na IA militar e defende salvaguardas éticas",
+     "url": "https://pt.euronews.com/2026/12/10/macron-apela-a-unidade-europeia-na-ia-militar-e-defende-salvaguardas-eticas"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Code on a monitor. Illustrative image; not documentation of the incident.",
+    "legenda": "Code on a monitor. Illustrative image; not documentation of the incident"
+   }
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "EU agreement advances the digital euro, with public use targeted for 2029",
+   "data": "2026-12-10",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "EU countries and the European Parliament reached agreement on the digital euro’s framework. The ECB targets public use in 2029 and plans a pilot in the second half of 2027.",
+    "The agreement does not put a new payment application on phones today. The proposal aims to enable digital euro payments and reduce reliance on external networks. The timetable remains dependent on subsequent legislative and technical stages."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — União Europeia aprova acordo para criar versão digital do euro",
+     "url": "https://pt.euronews.com/2026/12/10/uniao-europeia-aprova-acordo-para-criar-versao-digital-do-euro"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Code on a monitor. Illustrative image; not documentation of the incident.",
+    "legenda": "Code on a monitor. Illustrative image; not documentation of the incident"
+   }
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "Google and Samsung glasses timetable points to a store launch today",
+   "data": "2026-12-10",
+   "estado": "Planned operation; subject to change",
+   "texto": [
+    "The launch timetable for Google and Samsung’s Intelligent Eyewear points to 10 December, according to PhoneArena. The first model centres on audio and Gemini assistance; the display-equipped version is a separate product.",
+    "The source identifies the United States and South Korea among initial markets, but this edition did not confirm stock or a Portuguese launch. Announced features must also be distinguished from independent test results. Unconfirmed Portuguese prices are not given."
+   ],
+   "fontes": [
+    {
+     "nome": "phonearena.com",
+     "url": "https://www.phonearena.com/google-ai-glasses-release-date-price-features-news"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Code on a monitor. Illustrative image; not documentation of the incident.",
+    "legenda": "Code on a monitor. Illustrative image; not documentation of the incident"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Gadi Eisenkot succeeds Netanyahu as Israel’s prime minister",
+   "data": "2026-12-10",
+   "estado": "Fact confirmed in the consulted source",
+   "texto": [
+    "The Knesset approved Gadi Eisenkot’s government by 58 votes to 50, according to Euronews. The former military chief becomes prime minister, ending Benjamin Netanyahu’s term.",
+    "The coalition brings together forces from different political positions and does not itself hold a majority of the 120 seats. Approval settles the investiture but guarantees neither stability nor an end to war. Early decisions and parliamentary support are the next developments to follow."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Novo governo: Gadi Eisenkot torna-se primeiro-ministro de Israel",
+     "url": "https://pt.euronews.com/2026/12/10/israel-knesset-vota-novo-governo-que-pode-substituir-netanyahu"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "manchete": true,
+   "imagem": {
+    "commons": "Gadi Eisenkot (R H 3639).jpg",
+    "tipo": "arquivo",
+    "alt": "Gadi Eisenkot in an archive photograph; not the investiture.",
+    "legenda": "Gadi Eisenkot in an archive photograph; not the investiture"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "EU budget summit postponed until January",
+   "data": "2026-12-10",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "António Costa postponed the summit intended to conclude negotiations on the European Union’s next budget. The meeting had been scheduled for 17–18 December; talks are expected to resume in January.",
+    "The decision followed Pedro Sánchez’s request citing the limits of a caretaker government in Spain. Postponement is neither approval nor rejection of the budget. It delays agreement among countries with different priorities for the coming years."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Espanha força adiamento de cimeira decisiva do orçamento da UE para janeiro",
+     "url": "https://pt.euronews.com/2026/12/10/espanha-forca-adiamento-de-cimeira-decisiva-do-orcamento-da-ue-para-janeiro"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "European Council building in Brussels. Archive image.",
+    "legenda": "European Council building in Brussels. Archive image"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Putin gives no timetable for ending the war in Ukraine",
+   "data": "2026-12-10",
+   "estado": "Report attributed to the consulted source",
+   "texto": [
+    "Vladimir Putin again gave no date for ending the war in Ukraine during his annual questions session with journalists and citizens. The Russian president reiterated the aim of controlling the whole Donetsk region.",
+    "Statements about the battlefield and economy are Kremlin positions rather than independent verification. The absence of a timetable prolongs uncertainty for communities and diplomacy as attacks and winter humanitarian needs continue."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Putin não define fim da guerra na Ucrânia e fala em economia estável",
+     "url": "https://pt.euronews.com/2026/12/10/putin-nao-define-fim-da-guerra-na-ucrania-e-fala-em-economia-estavel"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "European Council building in Brussels. Archive image.",
+    "legenda": "European Council building in Brussels. Archive image"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Water coalition aims to reach 100 million people",
+   "data": "2026-12-08",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "Water.org and the World Bank Group launched Blue Access, aiming to mobilise $10 billion over five years for safe water and sanitation. The announcement came on 8 December at the UN conference in Abu Dhabi.",
+    "The target is to reach 100 million people. This is an investment and access goal rather than an achieved result. Turning funding into lasting connections and services will be the practical measure of progress."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Matt Damon e Banco Mundial: iniciativa de €9,2 mil milhões visa água e saneamento para 100 milhões",
+     "url": "https://pt.euronews.com/2026/12/10/matt-damon-e-banco-mundial-iniciativa-de-92-mil-milhoes-visa-agua-e-saneamento-para-100-mi"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "European Council building in Brussels. Archive image.",
+    "legenda": "European Council building in Brussels. Archive image"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Police conduct 42 searches in an EU-funding fraud investigation",
+   "data": "2026-12-10",
+   "estado": "Investigation ongoing; no conviction",
+   "texto": [
+    "Portugal’s criminal-investigation police carried out 42 searches into suspected fraud in obtaining public incentives. Authorities estimate losses at around €20 million. The operation covered five districts, including Porto and Lisbon.",
+    "The investigation concerns co-financed projects implemented between 2012 and 2016. Searches seek evidence and do not amount to convictions. This edition does not name non-public individuals whose responsibility remains to be established."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — PJ fez mais de 40 buscas por suspeitas de fraude de 20 milhões com fundos europeus",
+     "url": "https://pt.euronews.com/2026/12/10/pj-fez-mais-de-40-buscas-por-suspeitas-de-fraude-de-20-milhoes-com-fundos-europeus"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Sede Polícia Judiciária, Rua Gomes Freire, Lisboa 01.jpg",
+    "tipo": "arquivo",
+    "alt": "Criminal-investigation police headquarters in Lisbon. Archive photograph; not the searches.",
+    "legenda": "Criminal-investigation police headquarters in Lisbon. Archive photograph; not the searches"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "APAV supported 2,905 immigrant victims in 2025",
+   "data": "2026-12-10",
+   "estado": "Study; findings have limitations",
+   "texto": [
+    "Portugal’s victim-support association APAV assisted 2,905 immigrant victims in 2025, the highest figure in the four years examined. The figures were released on International Human Rights Day.",
+    "The total supported between 2022 and 2025 was 9,016. These records describe people seeking or receiving support; they do not alone measure all violence in society. The association stresses access to information and protection regardless of nationality."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — APAV apoiou número recorde de vítimas imigrantes em 2025. Mais de metade eram brasileiras",
+     "url": "https://pt.euronews.com/2026/12/10/apav-apoiou-numero-recorde-de-vitimas-imigrantes-em-2025-mais-de-metade-eram-brasileiras"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisbon. Archive image; not the reported event.",
+    "legenda": "Palácio de São Bento, Lisbon. Archive image; not the reported event"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "IT failure forces INEM call centres to use paper records",
+   "data": "2026-12-09",
+   "estado": "Report attributed to the consulted source",
+   "texto": [
+    "INEM emergency call centres’ computer system was unavailable for about two hours on the evening of 9 December. A server problem triggered contingency procedures and paper records for medical emergency calls.",
+    "The institute says the system was restored around 23:30 and maintains that response was not disrupted. The technicians’ union reports waiting calls and slower handling. Both accounts are attributed to their speakers; this summary does not resolve the disagreement."
+   ],
+   "fontes": [
+    {
+     "nome": "tek.sapo.pt — Sistema informático dos CODU do INEM esteve duas horas em baixo e triagem das chamadas foi feita em papel",
+     "url": "https://tek.sapo.pt/noticias/computadores/artigos/sistema-informatico-dos-codu-do-inem-esteve-duas-horas-em-baixo-e-triagem-das-chamadas-foi-feita-em-papel/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisbon. Archive image; not the reported event.",
+    "legenda": "Palácio de São Bento, Lisbon. Archive image; not the reported event"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Government announces public-service time off on 24 and 31 December",
+   "data": "2026-12-10",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "The government announced time off on 24 and 31 December for workers in direct state administration and public institutes covered by the order, according to information from the prime minister’s office to Lusa.",
+    "The measure does not create two national public holidays or automatically cover the entire private sector. Essential services and specific arrangements depend on the order and each service’s organisation. Opening arrangements should be checked before travelling."
+   ],
+   "fontes": [
+    {
+     "nome": "ECO — É funcionário público? Governo dá tolerância de ponto em dois dias",
+     "url": "https://eco.sapo.pt/2026/12/10/e-funcionario-publico-governo-da-tolerancia-de-ponto-em-dois-dias/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisbon. Archive image; not the reported event.",
+    "legenda": "Palácio de São Bento, Lisbon. Archive image; not the reported event"
+   }
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "BepiColombo confirms separation of its two Mercury orbiters",
+   "data": "2026-12-10",
+   "estado": "Fact confirmed in the consulted source",
+   "texto": [
+    "ESA confirmed that Europe’s MPO and Japan’s Mio successfully separated around Mercury. Received signals and telemetry analysis confirmed the operation after eight years of travel.",
+    "The joint ESA–JAXA mission now has two separate spacecraft to study the planet and its magnetic environment. Further preparation remains. The science phase is scheduled for April 2027; separation is not the start of every planned observation."
+   ],
+   "fontes": [
+    {
+     "nome": "ESA — Latest updates: BepiColombo's arrival at Mercury",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "BepiColombo meets Mercury ESA23493072.png",
+    "tipo": "arquivo",
+    "alt": "Mercury photographed by BepiColombo on 1 October 2021. Archive; not the orbiters’ separation",
+    "legenda": "Mercury photographed by BepiColombo on 1 October 2021. Archive; not the orbiters’ separation"
+   }
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "Mars Odyssey ends its mission after more than 25 years in orbit",
+   "data": "2026-12-07",
+   "estado": "Fact confirmed in the consulted source",
+   "texto": [
+    "NASA ended the Mars Odyssey mission on 7 December. The spacecraft completed more than 25 years in Mars orbit and more than 100,000 circuits of the planet, according to the space agency.",
+    "The mission mapped surface elements and minerals and extended its scientific work for decades. Ending operations does not erase that archive. The data continue to support research and understanding of conditions for future exploration."
+   ],
+   "fontes": [
+    {
+     "nome": "NASA — Mars Odyssey, fim da missão",
+     "url": "https://science.nasa.gov/mission/odyssey/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "BepiColombo meets Mercury ESA23493072.png",
+    "tipo": "arquivo",
+    "alt": "Mercury photographed by BepiColombo on 1 October 2021. Archive; not the orbiters’ separation",
+    "legenda": "Mercury photographed by BepiColombo on 1 October 2021. Archive; not the orbiters’ separation"
+   }
+  }
+ ],
+ "cultura": [
+  {
+   "rubrica": "cinema",
+   "titulo": "“O Canto das Florestas”: learning to look across three generations",
+   "texto": [
+    "Vincent Munier explores the Vosges forests with his father Michel and son Simon. The documentary follows the passing on of a way of observing animals and landscapes. Cinecartaz confirms the Portuguese release on 10 December and lists Lisbon screenings.",
+    "Jorge Mourinha’s assessment in Público highlights the images’ beauty while asking for greater confidence in them. Visual strength is therefore the main invitation; the reservation concerns the over-explanation suggested by the critic. Without revealing encounters or outcomes, the proposition places attention and waiting at the centre of the experience."
+   ],
+   "fontes": [
+    {
+     "nome": "Cinecartaz / Público",
+     "url": "https://cinecartaz.publico.pt/filme/canto-florestas-415969?pageComm=1&pageCrit=1"
+    }
+   ],
+   "nota": "Spoiler-free analysis based on the identified reviews, without personal viewing. The release is listed by Portuguese sources; a screening at every cinema on this date was not confirmed. Check the exhibitor’s programme.",
+   "imagem": {
+    "commons": "Les Vosges (236151343).jpeg",
+    "tipo": "ilustrativa",
+    "alt": "Vosges landscape. Illustrative image; not a documentary still.",
+    "legenda": "Vosges landscape. Illustrative image; not a documentary still"
+   },
+   "ficha": {
+    "Director": "Vincent Munier",
+    "Portuguese release": "10 December 2026"
+   }
+  },
+  {
+   "rubrica": "artista",
+   "titulo": "Gustav Klimt: the surface becomes part of the story",
+   "texto": [
+    "Gustav Klimt was born in 1862 and became a figure of the Vienna Secession, a movement seeking space for other forms of art. “The Kiss” and “Portrait of Adele Bloch-Bauer I” show his combination of figures, ornament and golden surfaces.",
+    "He also painted landscapes, in which patterns and framing play decisive roles. Reducing Klimt to gold leaves that work out. His painting invites the eye to alternate between the depicted person and the almost abstract arrangement of surrounding shapes."
+   ],
+   "fontes": [
+    {
+     "nome": "Wikipedia — Gustav Klimt",
+     "url": "https://en.wikipedia.org/wiki/Gustav_Klimt"
+    }
+   ],
+   "nota": "Background article; sources consulted on 10 December 2026.",
+   "imagem": {
+    "commons": "Gustav Klimt - Bildnis der Elisabeth Lederer (1914-1916).jpg",
+    "tipo": "obra",
+    "alt": "Portrait of Elisabeth Lederer by Gustav Klimt, 1914–1916. Artwork reproduction.",
+    "legenda": "Portrait of Elisabeth Lederer by Gustav Klimt, 1914–1916. Artwork reproduction"
+   }
+  },
+  {
+   "rubrica": "sabias",
+   "titulo": "Did you know the rule of thirds is a suggestion rather than a law?",
+   "texto": [
+    "Two horizontal and two vertical lines divide an image into nine parts. Placing a subject near a line or intersection can create balance and tension. The rule of thirds is a composition tool used in photography and other arts.",
+    "A strong image can also place its subject centrally or outside that grid. Its value lies in comparing choices: what changes when the horizon rises, falls or bisects the picture? The rule helps frame that question rather than providing a universal answer."
+   ],
+   "fontes": [
+    {
+     "nome": "Wikipedia — Rule of thirds",
+     "url": "https://en.wikipedia.org/wiki/Rule_of_thirds"
+    }
+   ],
+   "nota": "Background article; sources consulted on 10 December 2026.",
+   "imagem": {
+    "commons": "Rule of Thirds (8184201686).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Photographic example associated with the rule of thirds. Illustrative image.",
+    "legenda": "Photographic example associated with the rule of thirds. Illustrative image"
+   }
+  },
+  {
+   "rubrica": "movimento",
+   "titulo": "Clube de Desenho: learning to observe together",
+   "texto": [
+    "Clube de Desenho began in Porto in 2010 through artists’ and teachers’ wish to think about practice together. Sofia Barreira, Marco Mendes, Nuno Sousa and Carlos Pinheiro founded the project. Training, creation and exhibition meet in a space open to different experiences.",
+    "December’s programme includes Isabel Baraona’s “A Feliz Invenção das Mulheres Velhas”, opened on 5 December and announced until 23 January. It offers an opportunity to discover the space beyond courses. Visiting hours are listed in Agenda Porto; check before travelling."
+   ],
+   "fontes": [
+    {
+     "nome": "Agenda Porto — Clube de Desenho",
+     "url": "https://www.agenda-porto.pt/media/codigo-postal-clube-desenho/"
+    },
+    {
+     "nome": "Agenda Porto — dezembro 2026, p. 34",
+     "url": "https://cdn.bndlyr.com/snmlouf5g8jmtqva/_assets/agenda-porto-dez26.pdf#page=34"
+    }
+   ],
+   "nota": "Background article; sources consulted on 10 December 2026.",
+   "imagem": {
+    "commons": "Sergey A. Demidov - Sketchbook Yenot - 2020 - Drawing 1.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Drawing from Sergey A. Demidov’s sketchbook, 2020. Subject illustration; not work exhibited at Clube de Desenho.",
+    "legenda": "Drawing from Sergey A. Demidov’s sketchbook, 2020. Subject illustration; not work exhibited at Clube de Desenho"
+   }
+  }
+ ],
+ "preparada_em": "2026-12-10",
+ "reposicao": false,
+ "ia_credito": "OpenAI — ChatGPT/Codex",
+ "ia_so_rodape": true,
+ "agenda": [
+  {
+   "dia": "2026-12-10",
+   "eventos": [
+    {
+     "nome": "Batalha Christmas Market",
+     "descricao": "Crafts and seasonal offerings.",
+     "horario": "10:00 — closing time to be confirmed",
+     "tipo": "Culture",
+     "local": "Praça da Batalha",
+     "preco": "Free entry",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Check closing time and weather conditions."
+    },
+    {
+     "nome": "Alice Neel",
+     "descricao": "Painting and portrait exhibition.",
+     "horario": "10:00–18:00",
+     "tipo": "Culture",
+     "local": "Museu de Serralves",
+     "preco": "To be confirmed",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-alice-neel/",
+     "ligacao": "Serralves",
+     "nota": "Museum admission ticket; price to be confirmed. Winter opening hours, subject to change."
+    },
+    {
+     "nome": "Lee Ufan — Fragmentos do Infinito",
+     "descricao": "Painting and sculpture in dialogue with space.",
+     "horario": "10:00–18:00",
+     "tipo": "Culture",
+     "local": "Casa e Parque de Serralves",
+     "preco": "To be confirmed",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-lee-ufan/",
+     "ligacao": "Serralves",
+     "nota": "Check the ticket and price covering these spaces."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-11",
+   "eventos": [
+    {
+     "nome": "Batalha Christmas Market",
+     "descricao": "Crafts and seasonal offerings.",
+     "horario": "10:00 — closing time to be confirmed",
+     "tipo": "Culture",
+     "local": "Praça da Batalha",
+     "preco": "Free entry",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Check closing time and weather conditions."
+    },
+    {
+     "nome": "Quarteirão Aberto",
+     "descricao": "Artistic interventions and a neighbourhood route.",
+     "horario": "To be confirmed",
+     "tipo": "Culture",
+     "local": "Viga Galeria e Atelier, Rua de Oliveira Monteiro, 149",
+     "preco": "Free entry",
+     "url": "https://www.agenda-porto.pt/evento/quarteirao-aberto-1112/",
+     "ligacao": "Agenda Porto",
+     "nota": "Sources give conflicting times; confirm directly with the organiser."
+    },
+    {
+     "nome": "Marbling clay workshop — Nerikomi",
+     "descricao": "Ceramics workshop with Hossceramics.",
+     "horario": "17:00–19:00",
+     "tipo": "Culture",
+     "local": "The Alchemist, Rua Formosa, 325",
+     "preco": "€40",
+     "url": "https://www.agenda-porto.pt/en/evento/oficina-de-argila-marmoreada-nerikomi/",
+     "ligacao": "Agenda Porto",
+     "nota": "Ages 10+. Registration and availability to be confirmed; materials and firing included according to the source."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-12",
+   "eventos": [
+    {
+     "nome": "Batalha Christmas Market",
+     "descricao": "Crafts and seasonal offerings.",
+     "horario": "10:00 — closing time to be confirmed",
+     "tipo": "Culture",
+     "local": "Praça da Batalha",
+     "preco": "Free entry",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Check closing time and weather conditions."
+    },
+    {
+     "nome": "Marbling clay workshop — Nerikomi",
+     "descricao": "Ceramics workshop with Hossceramics.",
+     "horario": "15:00–17:00",
+     "tipo": "Culture",
+     "local": "The Alchemist, Rua Formosa, 325",
+     "preco": "€40",
+     "url": "https://www.agenda-porto.pt/en/evento/oficina-de-argila-marmoreada-nerikomi/",
+     "ligacao": "Agenda Porto",
+     "nota": "Ages 10+. Registration and availability to be confirmed; materials and firing included according to the source."
+    },
+    {
+     "nome": "Espelho Meu, Espelho Teu",
+     "descricao": "Performance-workshop for babies, children and families.",
+     "horario": "15:00 + 17:00",
+     "tipo": "Culture",
+     "local": "O LUGAR da Palmilha Dentada, Travessa das Águas, 125",
+     "preco": "Free entry",
+     "url": "https://www.agenda-porto.pt/evento/espelho-meu-espelho-teu-1212/",
+     "ligacao": "Agenda Porto",
+     "nota": "Check reservations and capacity."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-13",
+   "eventos": [
+    {
+     "nome": "Batalha Christmas Market",
+     "descricao": "Crafts and seasonal offerings.",
+     "horario": "10:00 — closing time to be confirmed",
+     "tipo": "Culture",
+     "local": "Praça da Batalha",
+     "preco": "Free entry",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Check closing time and weather conditions."
+    },
+    {
+     "nome": "Alice Neel",
+     "descricao": "Painting and portrait exhibition.",
+     "horario": "10:00–19:00",
+     "tipo": "Culture",
+     "local": "Museu de Serralves",
+     "preco": "To be confirmed",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-alice-neel/",
+     "ligacao": "Serralves",
+     "nota": "Museum admission ticket; price to be confirmed. Winter opening hours, subject to change."
+    },
+    {
+     "nome": "Simetrias Ocultas em Muros de Vidro",
+     "descricao": "Guided tour of the diatom exhibition.",
+     "horario": "11:00",
+     "tipo": "Culture",
+     "local": "Serralves; encontro na bilheteira exterior",
+     "preco": "€12 Portugal resident / €15 non-resident; children up to 12 free",
+     "url": "https://www.serralves.pt/atividades-serralves/1312-visita-guiada-a-exposicao-simetrias-ocultas-em-muros-de-vidro/",
+     "ligacao": "Serralves",
+     "nota": "Other discounts on the source page; check booking."
+    }
+   ]
+  }
+ ],
+ "agenda_aviso": "Programme consulted on 10 December 2026. Times, prices and capacity may change: check the listed sources. Today’s Kilos and Filipa Loureiro talk is marked postponed in Serralves’s official programme.",
+ "em_2_minutos": [
+  {
+   "texto": "Gadi Eisenkot succeeds Netanyahu as Israel’s prime minister",
+   "noticia": 9
+  },
+  {
+   "texto": "Apache fixes a critical flaw in servers using HTTP/2 and reverse DNS",
+   "noticia": 1
+  },
+  {
+   "texto": "EPAL confirms personal-data access while water supply remains assured",
+   "noticia": 3
+  },
+  {
+   "texto": "EU agreement advances the digital euro, with public use targeted for 2029",
+   "noticia": 7
+  },
+  {
+   "texto": "Police conduct 42 searches in an EU-funding fraud investigation",
+   "noticia": 13
+  },
+  {
+   "texto": "BepiColombo confirms separation of its two Mercury orbiters",
+   "noticia": 17
+  }
+ ],
+ "acompanhar": [
+  {
+   "quando": "2026-12-11",
+   "texto": "Marbling clay workshop — Nerikomi — 17:00–19:00. Check arrangements in the events section.",
+   "ancora": "agenda"
+  },
+  {
+   "quando": "2026-12-12",
+   "texto": "Espelho Meu, Espelho Teu — 15:00 + 17:00. Check arrangements in the events section.",
+   "ancora": "agenda"
+  },
+  {
+   "quando": "2026-12-13",
+   "texto": "Simetrias Ocultas em Muros de Vidro — 11:00. Check arrangements in the events section.",
+   "ancora": "agenda"
+  }
+ ],
+ "linkedin_abertura": "Gadi Eisenkot succeeds Netanyahu as Israel’s prime minister",
+ "resumo": "Gadi Eisenkot succeeds Netanyahu as Israel’s prime minister. EU agreement advances the digital euro, with public use targeted for 2029.",
+ "tema_palavras": "News and culture from this edition"
+}

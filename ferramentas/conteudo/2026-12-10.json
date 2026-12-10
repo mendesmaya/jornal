@@ -1,0 +1,774 @@
+{
+ "data": "2026-12-10",
+ "numero": "048",
+ "noticias": [
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Apache corrige falha crítica em servidores com HTTP/2 e consultas DNS inversas",
+   "data": "2026-12-10",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "A versão 2.4.72 do Apache HTTP Server corrige uma falha que pode provocar corrupção de memória e permitir executar código à distância. O problema exige HTTP/2 ativo e uma configuração que faça consultas DNS inversas ao endereço do cliente.",
+    "Essas condições não estão ativas por defeito. O aviso não significa que todos os servidores Apache estejam expostos. A atualização reúne 14 correções; confirmar os módulos e a configuração ajuda a perceber a urgência em cada instalação."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+     "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido.",
+    "legenda": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido"
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Tentativa contra Ivanti surge um dia depois da divulgação de correções",
+   "data": "2026-12-10",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "A Previdian detetou uma tentativa de executar código num sistema de teste que imita o Ivanti IT Service Management. O pedido surgiu um dia depois da disponibilização de correções para uma vulnerabilidade crítica de desserialização, processo que reconstrói objetos a partir de dados.",
+    "A observação num sistema-isca não confirma uma intrusão bem-sucedida numa organização. Os investigadores também não confirmam que o pedido explore precisamente essa vulnerabilidade. O episódio reforça a importância de acompanhar avisos e versões suportadas sem confundir tentativa com compromisso."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+     "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido.",
+    "legenda": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido"
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "EPAL confirma acesso a dados pessoais; abastecimento continua assegurado",
+   "data": "2026-12-10",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "O ataque à EPAL permitiu acesso a dados pessoais de trabalhadores e clientes, confirmou a empresa à Lusa, citada pela RTP. A análise à informação potencialmente comprometida e à extensão da violação continua.",
+    "A empresa apresentou queixa e trabalha com as autoridades de cibersegurança, proteção de dados e investigação criminal. Mantém que o abastecimento e a qualidade da água não foram afetados. Esta atualização acrescenta informação à notícia de 9 de dezembro, sem converter alegações de terceiros em dados confirmados."
+   ],
+   "fontes": [
+    {
+     "nome": "RTP — Ataque informático à EPAL acede a dados de trabalhadores e clientes",
+     "url": "https://www.rtp.pt/noticias/pais/ataque-informatico-a-epal-acede-a-dados-de-trabalhadores-e-clientes_n1784596"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido.",
+    "legenda": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "TIME escolhe Dario Amodei como Personalidade do Ano",
+   "data": "2026-12-10",
+   "estado": "Facto confirmado na fonte consultada",
+   "texto": [
+    "A revista TIME escolheu Dario Amodei, cofundador e presidente executivo da Anthropic, como Personalidade do Ano de 2026. A decisão destaca a influência da inteligência artificial e a tensão entre as suas possibilidades e os riscos.",
+    "A escolha editorial reconhece impacto nos acontecimentos, não certifica segurança ou qualidade de um produto. As previsões de Amodei sobre saúde e outros benefícios continuam a ser previsões. A distinção chega numa semana marcada pelo debate sobre criptografia e limites dos modelos."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — TIME elege Dario Amodei, CEO da Anthropic, Personalidade do Ano 2026",
+     "url": "https://pt.euronews.com/2026/12/10/time-elege-dario-amodei-ceo-da-anthropic-personalidade-do-ano-2026"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Instituto francês publica métodos para avaliar riscos dos modelos de IA",
+   "data": "2026-12-07",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "O INESIA apresentou em 7 de dezembro resultados de avaliações dos riscos da IA para a segurança nacional. Segundo o secretariado francês de defesa e segurança, a jornada reuniu investigadores, instituições e indústria e deu origem a relatórios e ferramentas científicas.",
+    "Os trabalhos publicados abrangem cibersegurança, privacidade e mudanças no comportamento dos modelos. São instrumentos para investigar riscos; a sua divulgação não demonstra que os problemas tenham sido resolvidos nem permite classificar todos os modelos com uma única nota."
+   ],
+   "fontes": [
+    {
+     "nome": "SGDSN — Jornada de avaliação e segurança da IA, 7 dezembro",
+     "url": "https://www.sgdsn.gouv.fr/publications/journee-evaluation-et-securite-de-lia"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Macron pede cooperação europeia na IA militar e controlo humano",
+   "data": "2026-12-10",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "Emmanuel Macron apelou a maior cooperação europeia na inteligência artificial aplicada à defesa. Num discurso na École de guerre, defendeu salvaguardas éticas num setor em que Estados Unidos e China lideram a corrida.",
+    "O discurso é uma posição política, não a entrada em vigor de regras comuns. A discussão envolve a capacidade de decidir, supervisionar e responsabilizar pessoas quando sistemas de IA entram em contextos militares. O alcance de futuros compromissos europeus continua por conhecer."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Macron apela à unidade europeia na IA militar e defende salvaguardas éticas",
+     "url": "https://pt.euronews.com/2026/12/10/macron-apela-a-unidade-europeia-na-ia-militar-e-defende-salvaguardas-eticas"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "Acordo europeu abre caminho ao euro digital; utilização pública apontada a 2029",
+   "data": "2026-12-10",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "Os países da União Europeia e o Parlamento Europeu chegaram a acordo sobre o enquadramento do euro digital. O BCE aponta para utilização pelo público em 2029 e prevê testar o sistema num programa-piloto no segundo semestre de 2027.",
+    "O acordo não coloca uma nova aplicação de pagamento já disponível no telemóvel. A proposta pretende permitir pagamentos digitais em euros e reduzir a dependência de redes externas. O calendário continua dependente das etapas legislativas e técnicas seguintes."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — União Europeia aprova acordo para criar versão digital do euro",
+     "url": "https://pt.euronews.com/2026/12/10/uniao-europeia-aprova-acordo-para-criar-versao-digital-do-euro"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "Calendário dos óculos Google e Samsung aponta chegada às lojas hoje",
+   "data": "2026-12-10",
+   "estado": "Operação prevista; sujeita a alteração",
+   "texto": [
+    "O calendário de lançamento dos Intelligent Eyewear da Google e da Samsung aponta para 10 de dezembro, segundo a PhoneArena. O primeiro modelo é centrado em áudio e assistência pelo Gemini; a versão com ecrã é um produto distinto.",
+    "A fonte identifica Estados Unidos e Coreia do Sul entre os mercados iniciais, mas esta edição não confirmou stock nem lançamento em Portugal. As funções anunciadas também devem ser distinguidas de resultados de testes independentes. Não se indicam preços portugueses por confirmar."
+   ],
+   "fontes": [
+    {
+     "nome": "phonearena.com",
+     "url": "https://www.phonearena.com/google-ai-glasses-release-date-price-features-news"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Gadi Eisenkot sucede a Netanyahu à frente do Governo de Israel",
+   "data": "2026-12-10",
+   "estado": "Facto confirmado na fonte consultada",
+   "texto": [
+    "O Knesset aprovou o Governo liderado por Gadi Eisenkot por 58 votos a favor e 50 contra, segundo a Euronews. O antigo chefe militar torna-se primeiro-ministro e termina o mandato de Benjamin Netanyahu.",
+    "A nova coligação reúne forças de diferentes posições políticas e não detém, por si só, a maioria dos 120 lugares. A aprovação resolve a investidura, mas não garante estabilidade nem o fim da guerra. O seguimento passa pelas primeiras decisões e pelos apoios parlamentares."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Novo governo: Gadi Eisenkot torna-se primeiro-ministro de Israel",
+     "url": "https://pt.euronews.com/2026/12/10/israel-knesset-vota-novo-governo-que-pode-substituir-netanyahu"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "manchete": true,
+   "imagem": {
+    "commons": "Gadi Eisenkot (R H 3639).jpg",
+    "tipo": "arquivo",
+    "alt": "Gadi Eisenkot numa fotografia de arquivo; não é da investidura.",
+    "legenda": "Gadi Eisenkot numa fotografia de arquivo; não é da investidura"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Cimeira sobre o orçamento europeu adiada para janeiro",
+   "data": "2026-12-10",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "António Costa adiou a cimeira que deveria fechar as negociações do próximo orçamento da União Europeia. A reunião estava prevista para 17 e 18 de dezembro; as conversações deverão retomar em janeiro.",
+    "A decisão seguiu-se a um pedido de Pedro Sánchez, que invocou os limites de um governo de gestão em Espanha. O adiamento não é a aprovação nem a rejeição do orçamento. Adia o compromisso entre países com prioridades diferentes para os próximos anos."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Espanha força adiamento de cimeira decisiva do orçamento da UE para janeiro",
+     "url": "https://pt.euronews.com/2026/12/10/espanha-forca-adiamento-de-cimeira-decisiva-do-orcamento-da-ue-para-janeiro"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo.",
+    "legenda": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Putin não fixa prazo para o fim da guerra na Ucrânia",
+   "data": "2026-12-10",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "Vladimir Putin voltou a não indicar quando terminará a guerra na Ucrânia durante a sua conferência anual com perguntas de jornalistas e cidadãos. O presidente russo reiterou o objetivo de controlar toda a região de Donetsk.",
+    "As afirmações sobre o campo de batalha e a economia são posições do Kremlin, não uma verificação independente. A ausência de um calendário mantém a incerteza para as populações e para a diplomacia, enquanto continuam os ataques e as necessidades humanitárias no inverno."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Putin não define fim da guerra na Ucrânia e fala em economia estável",
+     "url": "https://pt.euronews.com/2026/12/10/putin-nao-define-fim-da-guerra-na-ucrania-e-fala-em-economia-estavel"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo.",
+    "legenda": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Coligação para a água pretende chegar a 100 milhões de pessoas",
+   "data": "2026-12-08",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "O Grupo Water.org e o Banco Mundial lançaram a Blue Access, iniciativa que pretende mobilizar dez mil milhões de dólares em cinco anos para água segura e saneamento. O anúncio foi feito em 8 de dezembro, na conferência da ONU em Abu Dhabi.",
+    "A meta é chegar a 100 milhões de pessoas. Trata-se de um objetivo de investimento e acesso, não de resultados já alcançados. Transformar financiamento em ligações e serviços duradouros será a medida concreta do avanço da iniciativa."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Matt Damon e Banco Mundial: iniciativa de €9,2 mil milhões visa água e saneamento para 100 milhões",
+     "url": "https://pt.euronews.com/2026/12/10/matt-damon-e-banco-mundial-iniciativa-de-92-mil-milhoes-visa-agua-e-saneamento-para-100-mi"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo.",
+    "legenda": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "PJ faz 42 buscas por suspeitas de fraude com fundos europeus",
+   "data": "2026-12-10",
+   "estado": "Investigação em curso; sem condenação",
+   "texto": [
+    "A Polícia Judiciária realizou 42 buscas numa investigação sobre alegada fraude na obtenção de incentivos públicos. O prejuízo estimado pelas autoridades ronda os 20 milhões de euros. A operação decorreu em cinco distritos, incluindo Porto e Lisboa.",
+    "Estão em causa projetos cofinanciados executados entre 2012 e 2016. As diligências procuram recolher prova e não equivalem a condenações. Esta edição não identifica pessoas que não sejam figuras públicas e cuja responsabilidade continua por apurar."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — PJ fez mais de 40 buscas por suspeitas de fraude de 20 milhões com fundos europeus",
+     "url": "https://pt.euronews.com/2026/12/10/pj-fez-mais-de-40-buscas-por-suspeitas-de-fraude-de-20-milhoes-com-fundos-europeus"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Sede Polícia Judiciária, Rua Gomes Freire, Lisboa 01.jpg",
+    "tipo": "arquivo",
+    "alt": "Sede da Polícia Judiciária em Lisboa. Fotografia de arquivo; não mostra as buscas.",
+    "legenda": "Sede da Polícia Judiciária em Lisboa. Fotografia de arquivo; não mostra as buscas"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "APAV apoiou 2.905 pessoas imigrantes em 2025",
+   "data": "2026-12-10",
+   "estado": "Estudo; conclusões com limites",
+   "texto": [
+    "A Associação Portuguesa de Apoio à Vítima acompanhou 2.905 pessoas imigrantes em 2025, o valor mais elevado dos quatro anos analisados. Os dados foram divulgados no Dia Internacional dos Direitos Humanos.",
+    "O total de pessoas apoiadas entre 2022 e 2025 foi 9.016. Os registos descrevem quem procurou ou recebeu apoio; não medem, por si só, toda a violência que existe na sociedade. A associação reforça a importância do acesso à informação e proteção independentemente da nacionalidade."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — APAV apoiou número recorde de vítimas imigrantes em 2025. Mais de metade eram brasileiras",
+     "url": "https://pt.euronews.com/2026/12/10/apav-apoiou-numero-recorde-de-vitimas-imigrantes-em-2025-mais-de-metade-eram-brasileiras"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento.",
+    "legenda": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Falha informática obriga centrais do INEM a registar chamadas em papel",
+   "data": "2026-12-09",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "O sistema informático das centrais do INEM esteve indisponível cerca de duas horas na noite de 9 de dezembro. Um problema num dos servidores obrigou a ativar o plano de contingência e a registar em papel as chamadas de emergência médica.",
+    "O instituto diz que o sistema foi reposto perto das 23h30 e garante que não houve dificuldades na resposta. O sindicato dos técnicos relata chamadas em espera e maior demora. As duas versões são atribuídas aos respetivos intervenientes; a síntese não resolve a divergência."
+   ],
+   "fontes": [
+    {
+     "nome": "tek.sapo.pt — Sistema informático dos CODU do INEM esteve duas horas em baixo e triagem das chamadas foi feita em papel",
+     "url": "https://tek.sapo.pt/noticias/computadores/artigos/sistema-informatico-dos-codu-do-inem-esteve-duas-horas-em-baixo-e-triagem-das-chamadas-foi-feita-em-papel/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento.",
+    "legenda": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Governo anuncia tolerância de ponto em 24 e 31 de dezembro",
+   "data": "2026-12-10",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "O Governo anunciou tolerância de ponto em 24 e 31 de dezembro para trabalhadores dos serviços da administração direta do Estado e de institutos públicos abrangidos pelo despacho, segundo informação do gabinete do primeiro-ministro à Lusa.",
+    "A medida não cria dois feriados nacionais nem se aplica automaticamente a todo o setor privado. Os serviços essenciais e as condições concretas dependem do despacho e da organização de cada serviço. Convém confirmar o funcionamento antes de uma deslocação."
+   ],
+   "fontes": [
+    {
+     "nome": "ECO — É funcionário público? Governo dá tolerância de ponto em dois dias",
+     "url": "https://eco.sapo.pt/2026/12/10/e-funcionario-publico-governo-da-tolerancia-de-ponto-em-dois-dias/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento.",
+    "legenda": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento"
+   }
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "BepiColombo confirma separação dos dois orbitadores em Mercúrio",
+   "data": "2026-12-10",
+   "estado": "Facto confirmado na fonte consultada",
+   "texto": [
+    "A ESA confirmou que os orbitadores MPO, europeu, e Mio, japonês, se separaram com sucesso em torno de Mercúrio. Os sinais recebidos e a análise da telemetria permitiram confirmar a operação depois de oito anos de viagem.",
+    "A missão conjunta da ESA e da JAXA passa a ter dois veículos separados para estudar o planeta e o seu ambiente magnético. Ainda há operações de preparação pela frente. A fase científica está prevista para abril de 2027; a separação não equivale ao início de todas as observações planeadas."
+   ],
+   "fontes": [
+    {
+     "nome": "ESA — Latest updates: BepiColombo's arrival at Mercury",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "BepiColombo meets Mercury ESA23493072.png",
+    "tipo": "arquivo",
+    "alt": "Mercúrio fotografado pela BepiColombo em 1 de outubro de 2021. Arquivo; não mostra a separação dos orbitadores",
+    "legenda": "Mercúrio fotografado pela BepiColombo em 1 de outubro de 2021. Arquivo; não mostra a separação dos orbitadores"
+   }
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "Mars Odyssey termina missão após mais de 25 anos em órbita",
+   "data": "2026-12-07",
+   "estado": "Facto confirmado na fonte consultada",
+   "texto": [
+    "A NASA encerrou em 7 de dezembro a missão Mars Odyssey. A sonda completou mais de 25 anos em órbita de Marte e mais de 100 mil voltas ao planeta, segundo a agência espacial.",
+    "A missão cartografou elementos e minerais da superfície e prolongou durante décadas o seu trabalho científico. O fim das operações não apaga esse arquivo. Os dados continuam a servir a investigação e a compreender as condições de futuras explorações."
+   ],
+   "fontes": [
+    {
+     "nome": "NASA — Mars Odyssey, fim da missão",
+     "url": "https://science.nasa.gov/mission/odyssey/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "BepiColombo meets Mercury ESA23493072.png",
+    "tipo": "arquivo",
+    "alt": "Mercúrio fotografado pela BepiColombo em 1 de outubro de 2021. Arquivo; não mostra a separação dos orbitadores",
+    "legenda": "Mercúrio fotografado pela BepiColombo em 1 de outubro de 2021. Arquivo; não mostra a separação dos orbitadores"
+   }
+  }
+ ],
+ "cultura": [
+  {
+   "rubrica": "cinema",
+   "titulo": "«O Canto das Florestas»: aprender a olhar com três gerações",
+   "texto": [
+    "Vincent Munier percorre as florestas dos Vosgos com o pai, Michel, e o filho, Simon. O documentário acompanha a transmissão de uma maneira de observar animais e paisagens. O Cinecartaz confirma a estreia portuguesa em 10 de dezembro e apresenta sessões em Lisboa.",
+    "A apreciação de Jorge Mourinha no Público destaca a beleza das imagens, mas pede maior confiança nelas. A força visual é, assim, o principal convite; a reserva está no excesso de explicação sugerido pelo crítico. Sem antecipar encontros ou desfechos, a proposta põe a atenção e a espera no centro da experiência."
+   ],
+   "fontes": [
+    {
+     "nome": "Cinecartaz / Público",
+     "url": "https://cinecartaz.publico.pt/filme/canto-florestas-415969?pageComm=1&pageCrit=1"
+    }
+   ],
+   "nota": "Análise sem spoilers baseada nas críticas identificadas, sem visionamento próprio. A estreia consta das fontes portuguesas; não se confirmou uma sessão em cada sala nesta data. Confirmar a programação do exibidor.",
+   "imagem": {
+    "commons": "Les Vosges (236151343).jpeg",
+    "tipo": "ilustrativa",
+    "alt": "Paisagem dos Vosgos. Imagem ilustrativa; não é um fotograma do documentário.",
+    "legenda": "Paisagem dos Vosgos. Imagem ilustrativa; não é um fotograma do documentário"
+   },
+   "ficha": {
+    "Realização": "Vincent Munier",
+    "Estreia em Portugal": "10 dezembro 2026"
+   }
+  },
+  {
+   "rubrica": "artista",
+   "titulo": "Gustav Klimt: a superfície torna-se parte da história",
+   "texto": [
+    "Gustav Klimt nasceu em 1862 e foi uma figura da Secessão de Viena, movimento que procurou abrir espaço a outras formas de arte. «O Beijo» e «Retrato de Adele Bloch-Bauer I» são exemplos da sua aproximação entre figura, ornamento e superfícies douradas.",
+    "O pintor também realizou paisagens, onde padrões e enquadramentos têm um papel decisivo. Reduzir Klimt ao dourado deixa de fora esse trabalho. A sua pintura convida a alternar o olhar entre a pessoa representada e a organização quase abstrata de formas à sua volta."
+   ],
+   "fontes": [
+    {
+     "nome": "Wikipedia — Gustav Klimt",
+     "url": "https://en.wikipedia.org/wiki/Gustav_Klimt"
+    }
+   ],
+   "nota": "Texto de enquadramento; fontes consultadas em 10 de dezembro de 2026.",
+   "imagem": {
+    "commons": "Gustav Klimt - Bildnis der Elisabeth Lederer (1914-1916).jpg",
+    "tipo": "obra",
+    "alt": "Retrato de Elisabeth Lederer, de Gustav Klimt, 1914–1916. Reprodução da obra.",
+    "legenda": "Retrato de Elisabeth Lederer, de Gustav Klimt, 1914–1916. Reprodução da obra"
+   }
+  },
+  {
+   "rubrica": "sabias",
+   "titulo": "Sabias que a regra dos terços é uma sugestão, não uma lei?",
+   "texto": [
+    "Duas linhas horizontais e duas verticais dividem a imagem em nove partes. Colocar um assunto perto de uma linha ou de um cruzamento pode criar equilíbrio e tensão. A chamada regra dos terços é uma ferramenta de composição usada em fotografia e noutras artes.",
+    "Também é possível obter uma imagem forte com o motivo ao centro ou fora dessa grelha. A utilidade está em comparar escolhas: o que muda quando o horizonte sobe, desce ou corta a imagem ao meio? A regra ajuda a formular essa pergunta; não dá uma resposta universal."
+   ],
+   "fontes": [
+    {
+     "nome": "Wikipedia — Rule of thirds",
+     "url": "https://en.wikipedia.org/wiki/Rule_of_thirds"
+    }
+   ],
+   "nota": "Texto de enquadramento; fontes consultadas em 10 de dezembro de 2026.",
+   "imagem": {
+    "commons": "Rule of Thirds (8184201686).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Exemplo fotográfico associado à regra dos terços. Imagem ilustrativa.",
+    "legenda": "Exemplo fotográfico associado à regra dos terços. Imagem ilustrativa"
+   }
+  },
+  {
+   "rubrica": "movimento",
+   "titulo": "Clube de Desenho: aprender a observar em conjunto",
+   "texto": [
+    "O Clube de Desenho nasceu no Porto em 2010, da vontade de artistas e professores pensarem a prática em conjunto. Sofia Barreira, Marco Mendes, Nuno Sousa e Carlos Pinheiro estão na origem do projeto. Formação, criação e exposição cruzam-se num espaço aberto a diferentes percursos.",
+    "A programação de dezembro inclui «A Feliz Invenção das Mulheres Velhas», de Isabel Baraona, inaugurada em 5 de dezembro e anunciada até 23 de janeiro. É uma oportunidade para conhecer o espaço além dos cursos. Os horários de visita constam da Agenda Porto; confirmar antes da deslocação."
+   ],
+   "fontes": [
+    {
+     "nome": "Agenda Porto — Clube de Desenho",
+     "url": "https://www.agenda-porto.pt/media/codigo-postal-clube-desenho/"
+    },
+    {
+     "nome": "Agenda Porto — dezembro 2026, p. 34",
+     "url": "https://cdn.bndlyr.com/snmlouf5g8jmtqva/_assets/agenda-porto-dez26.pdf#page=34"
+    }
+   ],
+   "nota": "Texto de enquadramento; fontes consultadas em 10 de dezembro de 2026.",
+   "imagem": {
+    "commons": "Sergey A. Demidov - Sketchbook Yenot - 2020 - Drawing 1.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Desenho de um caderno de Sergey A. Demidov, 2020. Ilustração do tema; não é uma obra exposta no Clube de Desenho.",
+    "legenda": "Desenho de um caderno de Sergey A. Demidov, 2020. Ilustração do tema; não é uma obra exposta no Clube de Desenho"
+   }
+  }
+ ],
+ "preparada_em": "2026-12-10",
+ "reposicao": false,
+ "ia_credito": "OpenAI — ChatGPT/Codex",
+ "ia_so_rodape": true,
+ "agenda": [
+  {
+   "dia": "2026-12-10",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal da Batalha",
+     "descricao": "Artesanato e propostas sazonais.",
+     "horario": "10:00 — fecho por confirmar",
+     "tipo": "Cultura",
+     "local": "Praça da Batalha",
+     "preco": "Entrada gratuita",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Confirmar encerramento e condições meteorológicas."
+    },
+    {
+     "nome": "Alice Neel",
+     "descricao": "Exposição de pintura e retrato.",
+     "horario": "10:00–18:00",
+     "tipo": "Cultura",
+     "local": "Museu de Serralves",
+     "preco": "Por confirmar",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-alice-neel/",
+     "ligacao": "Serralves",
+     "nota": "Bilhete de acesso ao museu; preço por confirmar. Horário de inverno, sujeito a alteração."
+    },
+    {
+     "nome": "Lee Ufan — Fragmentos do Infinito",
+     "descricao": "Pintura e escultura em diálogo com o espaço.",
+     "horario": "10:00–18:00",
+     "tipo": "Cultura",
+     "local": "Casa e Parque de Serralves",
+     "preco": "Por confirmar",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-lee-ufan/",
+     "ligacao": "Serralves",
+     "nota": "Confirmar bilhete e preço para os espaços abrangidos."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-11",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal da Batalha",
+     "descricao": "Artesanato e propostas sazonais.",
+     "horario": "10:00 — fecho por confirmar",
+     "tipo": "Cultura",
+     "local": "Praça da Batalha",
+     "preco": "Entrada gratuita",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Confirmar encerramento e condições meteorológicas."
+    },
+    {
+     "nome": "Quarteirão Aberto",
+     "descricao": "Intervenções artísticas e percurso pelo bairro.",
+     "horario": "Por confirmar",
+     "tipo": "Cultura",
+     "local": "Viga Galeria e Atelier, Rua de Oliveira Monteiro, 149",
+     "preco": "Entrada gratuita",
+     "url": "https://www.agenda-porto.pt/evento/quarteirao-aberto-1112/",
+     "ligacao": "Agenda Porto",
+     "nota": "As fontes apresentam horas divergentes; confirmar diretamente com a organização."
+    },
+    {
+     "nome": "Oficina de argila marmoreada — Nerikomi",
+     "descricao": "Oficina de cerâmica com Hossceramics.",
+     "horario": "17:00–19:00",
+     "tipo": "Cultura",
+     "local": "The Alchemist, Rua Formosa, 325",
+     "preco": "40 €",
+     "url": "https://www.agenda-porto.pt/en/evento/oficina-de-argila-marmoreada-nerikomi/",
+     "ligacao": "Agenda Porto",
+     "nota": "Maiores de 10 anos. Inscrição e disponibilidade por confirmar; materiais e cozedura incluídos segundo a fonte."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-12",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal da Batalha",
+     "descricao": "Artesanato e propostas sazonais.",
+     "horario": "10:00 — fecho por confirmar",
+     "tipo": "Cultura",
+     "local": "Praça da Batalha",
+     "preco": "Entrada gratuita",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Confirmar encerramento e condições meteorológicas."
+    },
+    {
+     "nome": "Oficina de argila marmoreada — Nerikomi",
+     "descricao": "Oficina de cerâmica com Hossceramics.",
+     "horario": "15:00–17:00",
+     "tipo": "Cultura",
+     "local": "The Alchemist, Rua Formosa, 325",
+     "preco": "40 €",
+     "url": "https://www.agenda-porto.pt/en/evento/oficina-de-argila-marmoreada-nerikomi/",
+     "ligacao": "Agenda Porto",
+     "nota": "Maiores de 10 anos. Inscrição e disponibilidade por confirmar; materiais e cozedura incluídos segundo a fonte."
+    },
+    {
+     "nome": "Espelho Meu, Espelho Teu",
+     "descricao": "Espetáculo-atelier para bebés, crianças e famílias.",
+     "horario": "15:00 + 17:00",
+     "tipo": "Cultura",
+     "local": "O LUGAR da Palmilha Dentada, Travessa das Águas, 125",
+     "preco": "Entrada gratuita",
+     "url": "https://www.agenda-porto.pt/evento/espelho-meu-espelho-teu-1212/",
+     "ligacao": "Agenda Porto",
+     "nota": "Confirmar reservas e lotação."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-13",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal da Batalha",
+     "descricao": "Artesanato e propostas sazonais.",
+     "horario": "10:00 — fecho por confirmar",
+     "tipo": "Cultura",
+     "local": "Praça da Batalha",
+     "preco": "Entrada gratuita",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Confirmar encerramento e condições meteorológicas."
+    },
+    {
+     "nome": "Alice Neel",
+     "descricao": "Exposição de pintura e retrato.",
+     "horario": "10:00–19:00",
+     "tipo": "Cultura",
+     "local": "Museu de Serralves",
+     "preco": "Por confirmar",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-alice-neel/",
+     "ligacao": "Serralves",
+     "nota": "Bilhete de acesso ao museu; preço por confirmar. Horário de inverno, sujeito a alteração."
+    },
+    {
+     "nome": "Simetrias Ocultas em Muros de Vidro",
+     "descricao": "Visita guiada à exposição sobre diatomáceas.",
+     "horario": "11:00",
+     "tipo": "Cultura",
+     "local": "Serralves; encontro na bilheteira exterior",
+     "preco": "12 € residente em Portugal / 15 € não residente; crianças até 12 anos grátis",
+     "url": "https://www.serralves.pt/atividades-serralves/1312-visita-guiada-a-exposicao-simetrias-ocultas-em-muros-de-vidro/",
+     "ligacao": "Serralves",
+     "nota": "Outros descontos na fonte; confirmar reserva."
+    }
+   ]
+  }
+ ],
+ "agenda_aviso": "Programação consultada em 10/12/2026. Horários, preços e lotação podem mudar: confirmar nas fontes indicadas. A conversa com Kilos e Filipa Loureiro desta data aparece adiada na programação oficial de Serralves.",
+ "em_2_minutos": [
+  {
+   "texto": "Gadi Eisenkot sucede a Netanyahu à frente do Governo de Israel",
+   "noticia": 9
+  },
+  {
+   "texto": "Apache corrige falha crítica em servidores com HTTP/2 e consultas DNS inversas",
+   "noticia": 1
+  },
+  {
+   "texto": "EPAL confirma acesso a dados pessoais; abastecimento continua assegurado",
+   "noticia": 3
+  },
+  {
+   "texto": "Acordo europeu abre caminho ao euro digital; utilização pública apontada a 2029",
+   "noticia": 7
+  },
+  {
+   "texto": "PJ faz 42 buscas por suspeitas de fraude com fundos europeus",
+   "noticia": 13
+  },
+  {
+   "texto": "BepiColombo confirma separação dos dois orbitadores em Mercúrio",
+   "noticia": 17
+  }
+ ],
+ "acompanhar": [
+  {
+   "quando": "2026-12-11",
+   "texto": "Oficina de argila marmoreada — Nerikomi — 17:00–19:00. Confirmar condições na agenda.",
+   "ancora": "agenda"
+  },
+  {
+   "quando": "2026-12-12",
+   "texto": "Espelho Meu, Espelho Teu — 15:00 + 17:00. Confirmar condições na agenda.",
+   "ancora": "agenda"
+  },
+  {
+   "quando": "2026-12-13",
+   "texto": "Simetrias Ocultas em Muros de Vidro — 11:00. Confirmar condições na agenda.",
+   "ancora": "agenda"
+  }
+ ],
+ "linkedin_abertura": "Gadi Eisenkot sucede a Netanyahu à frente do Governo de Israel",
+ "resumo": "Gadi Eisenkot sucede a Netanyahu à frente do Governo de Israel. Acordo europeu abre caminho ao euro digital; utilização pública apontada a 2029.",
+ "tema_palavras": "Notícias e cultura desta edição"
+}

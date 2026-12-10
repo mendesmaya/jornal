@@ -1,0 +1,65 @@
+[
+ {
+  "id": 1,
+  "ficheiro": "img/01-nasa-earth-america-2002.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NASA_Earth_America_2002.jpg?width=1000",
+  "commons": "NASA Earth America 2002.jpg",
+  "reserva": "assets/reserva-espaco.svg"
+ },
+ {
+  "id": 2,
+  "ficheiro": "img/02-datacenter-server-racks-22370909788.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Datacenter_Server_Racks_%2822370909788%29.jpg?width=1000",
+  "commons": "Datacenter Server Racks (22370909788).jpg",
+  "reserva": "assets/reserva-ciberseguranca.svg"
+ },
+ {
+  "id": 3,
+  "ficheiro": "img/03-lagarde-christine-official-portrait-2011.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lagarde%2C_Christine_%28official_portrait_2011%29.jpg?width=1000",
+  "commons": "Lagarde, Christine (official portrait 2011).jpg",
+  "reserva": "assets/reserva-mundo.svg"
+ },
+ {
+  "id": 4,
+  "ficheiro": "img/04-assembleia-da-rep-blica-portugal-pal-cio-de-s-o-bento-lisboa.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Assembleia_da_Rep%C3%BAblica_%28Portugal%29_Pal%C3%A1cio_de_S%C3%A3o_Bento%2C_Lisboa.JPG?width=1000",
+  "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+  "reserva": "assets/reserva-portugal.svg"
+ },
+ {
+  "id": 5,
+  "ficheiro": "img/05-bepicolombo-meets-mercury-esa23493072.png",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BepiColombo_meets_Mercury_ESA23493072.png?width=1000",
+  "commons": "BepiColombo meets Mercury ESA23493072.png",
+  "reserva": "assets/reserva-espaco.svg"
+ },
+ {
+  "id": 6,
+  "ficheiro": "img/06-35mm-cinema-projectors.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/35mm_cinema_projectors.jpg?width=1000",
+  "commons": "35mm cinema projectors.jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ },
+ {
+  "id": 7,
+  "ficheiro": "img/07-henri-matisse-1913-photograph-by-alvin-langdon-coburn.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri_Matisse%2C_1913%2C_photograph_by_Alvin_Langdon_Coburn.jpg?width=1000",
+  "commons": "Henri Matisse, 1913, photograph by Alvin Langdon Coburn.jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ },
+ {
+  "id": 8,
+  "ficheiro": "img/08-foley-room-at-the-sound-design-campus.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Foley_Room_at_the_Sound_Design_Campus.jpg?width=1000",
+  "commons": "Foley Room at the Sound Design Campus.jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ },
+ {
+  "id": 9,
+  "ficheiro": "img/09-turntables-and-mixer.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Turntables_and_mixer.jpg?width=1000",
+  "commons": "Turntables and mixer.jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ }
+]

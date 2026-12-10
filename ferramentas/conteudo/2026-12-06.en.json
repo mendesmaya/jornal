@@ -1,0 +1,508 @@
+{
+ "data": "2026-12-06",
+ "numero": "044",
+ "tipo": "semanal",
+ "destaques": [
+  {
+   "seccao": "ia",
+   "titulo": "OpenAI and Anthropic confirm mathematical findings behind encryption warnings",
+   "data": "2026-12-05",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "OpenAI and Anthropic said they separately found weaknesses in the mathematics behind some encryption systems while testing unreleased models. They say there is no immediate threat to the public and NIST’s post-quantum standards are unaffected.",
+    "The methods have not been disclosed. Both companies are bringing forward their migration to the first half of 2027. The statement identifies the discoverers, but does not establish that all internet security has stopped working."
+   ],
+   "fontes": [
+    {
+     "nome": "OpenAI e Anthropic — Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+    },
+    {
+     "nome": "The Hacker News — OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+     "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "edicao": "2026-12-05",
+   "noticia": 4,
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Code on a monitor. Illustrative image; not documentation of the incident.",
+    "legenda": "Code on a monitor. Illustrative image; not documentation of the incident"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Flash floods on São Miguel inundate homes and displace dozens",
+   "data": "2026-12-05",
+   "estado": "Report attributed to the consulted source",
+   "texto": [
+    "Intense rain on São Miguel flooded homes and swept away vehicles, particularly in Lagoa. RTP’s Saturday coverage reports injuries, dozens of displaced residents and rescue operations in several communities.",
+    "Totals changed throughout the day, so a provisional figure is not presented here as final. Authorities urged people to avoid unnecessary journeys. Housing recovery and damage assessment become the next steps."
+   ],
+   "fontes": [
+    {
+     "nome": "RTP — Mau tempo nos Açores. Mais de 120 ocorrências, 17 feridos e quase uma centena de desalojados",
+     "url": "https://www.rtp.pt/noticias/pais/mau-tempo-causa-destruicao-nos-acores-prolongado-aviso-amarelo-de-chuva-para-sao-miguel-e-santa-maria_e1783539"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "edicao": "2026-12-05",
+   "noticia": 13,
+   "imagem": {
+    "commons": "Ponta Delgada (vista geral).jpg",
+    "tipo": "arquivo",
+    "alt": "View of Ponta Delgada, São Miguel. Archive photograph; not the flooding.",
+    "legenda": "View of Ponta Delgada, São Miguel. Archive photograph; not the flooding"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Eisenkot promises to present a new Israeli government the following week",
+   "data": "2026-12-04",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "Gadi Eisenkot said he intends to present a new Israeli government the following week after rejecting Benjamin Netanyahu’s unity proposal. He is still seeking a broader coalition.",
+    "The announcement is not parliamentary approval of a government. Eisenkot said he could put forward an emergency administration and widen it later, or return to voters if support proves insufficient. Its composition and confidence vote remain unresolved."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Israel: Eisenkot promete formar novo governo na próxima semana sem Netanyahu",
+     "url": "https://pt.euronews.com/2026/12/04/israel-eisenkot-promete-formar-novo-governo-na-proxima-semana-sem-netanyahu"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "edicao": "2026-12-04",
+   "noticia": 10,
+   "imagem": {
+    "commons": "Gadi Eisenkot (R H 3639).jpg",
+    "tipo": "arquivo",
+    "alt": "Gadi Eisenkot in an archive photograph; not the investiture.",
+    "legenda": "Gadi Eisenkot in an archive photograph; not the investiture"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "data": "2026-11-30",
+   "estado": "Provisional results; agreement still to be negotiated",
+   "edicao": "2026-11-30",
+   "noticia": 9,
+   "titulo": "PP victory opens negotiations on Spain’s next government",
+   "texto": [
+    "Alberto Núñez Feijóo’s Partido Popular won Spain’s election without an absolute majority. Provisional results cited in Monday’s edition gave PP and Vox enough seats for a joint majority.",
+    "Forming a government depends on negotiations. This restored weekly edition did not confirm a concluded agreement by 6 December. Provisional counts must be distinguished from final results and investiture."
+   ],
+   "fontes": [
+    {
+     "nome": "ABC News (Australia) – «Spanish election may bring far-right party into government for first time since Franco» (30 Nov)",
+     "url": "https://www.abc.net.au/news/2026-11-30/spain-election-results-may-bring-far-right-party-into-coalition/107441758"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Summary of the 30 November record and its identified source; no new agreement was confirmed by this edition’s date."
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Qwen4 arrives with open weights and text, image and video input",
+   "data": "2026-12-04",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "Alibaba’s Qwen4-35B-A3B was made available on Hugging Face under the Apache 2.0 licence. It accepts text, images and video and provides a context window of around one million tokens.",
+    "Open weights let other teams study and run the system, subject to hardware requirements. Availability does not establish equal performance across every task. Promotional comparisons are not repeated here without an equivalent independent assessment."
+   ],
+   "fontes": [
+    {
+     "nome": "Qwen / Hugging Face — Qwen / Qwen4-35B-A3B Like 7.9k Follow Qwen 127k Qwen4-35B-A3B Citation",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+     "nome": "raw.githubusercontent.com",
+     "url": "https://raw.githubusercontent.com/huggingface/blog/main/qwen4.md"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "edicao": "2026-12-04",
+   "noticia": 4
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "Portugal and Finland sign a memorandum for four satellites",
+   "data": "2026-12-04",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "Portugal and Finland signed a memorandum to acquire and produce four satellites, with an announced €88 million investment through the SAFE programme. Three are expected to be built in Portugal.",
+    "The memorandum sets out an intention and industrial cooperation; it does not mean the satellites are complete or launched. Production and operational dates remain stages to follow, with relevance to Portugal’s space capabilities."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Portugal e Finlândia assinam acordo de 88 milhões de euros para aquisição e produção de quatro satélites",
+     "url": "https://pt.euronews.com/2026/12/04/portugal-e-finlandia-assinam-acordo-de-88-milhoes-de-euros-para-aquisicao-e-producao-de-qu"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "edicao": "2026-12-04",
+   "noticia": 17
+  },
+  {
+   "seccao": "portugal",
+   "data": "2026-12-02",
+   "estado": "REN figures; annual forecast unconfirmed",
+   "edicao": "2026-12-03",
+   "noticia": 16,
+   "titulo": "Renewables supplied 66% of November electricity consumption",
+   "texto": [
+    "Renewable sources supplied 66% of electricity consumed in Portugal in November, according to REN figures released on 2 December. Water and wind supported the result.",
+    "The forecast of record annual consumption still depends on December. Renewable generation and energy independence are not equivalent: imports continue to contribute to supply."
+   ],
+   "fontes": [
+    {
+     "nome": "Jornal de Negócios – «Consumo de eletricidade caminha para novo recorde em 2026» (Electricity consumption heading for a new record in 2026) (2 Dec)",
+     "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/consumo-de-eletricidade-caminha-para-novo-recorde-em-2026"
+    },
+    {
+     "nome": "executivedigest.sapo.pt",
+     "url": "https://executivedigest.sapo.pt/consumo-de-eletricidade-sobe-28-ate-novembro-e-ano-pode-ser-de-recorde/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Figures attributed to REN by the named sources; the annual forecast is not a completed result."
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "UK announces ransom-payment ban for public services and critical infrastructure",
+   "data": "2026-12-04",
+   "estado": "Proposal; implementation not yet confirmed",
+   "texto": [
+    "The UK government announced plans to prevent hospitals, schools, councils and critical infrastructure operators from paying ransomware gangs, which lock systems or threaten to disclose data.",
+    "The plan also provides for incident-reporting duties. It aims to remove criminal revenue, but the announcement does not mean every obligation is already in force. Implementation and legal deadlines still need to be followed."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+     "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "edicao": "2026-12-04",
+   "noticia": 1
+  }
+ ],
+ "quiz": [
+  {
+   "pergunta": "What do the companies say about the discoveries’ immediate cryptographic risk?",
+   "opcoes": [
+    "No immediate widespread threat is confirmed",
+    "All payments have stopped working",
+    "Encryption has been abolished"
+   ],
+   "certa": 0,
+   "explicacao": "The discoveries do not mean every system has been broken.",
+   "destaque": 1
+  },
+  {
+   "pergunta": "Which Azorean island is central to the flooding report?",
+   "opcoes": [
+    "Porto Santo",
+    "São Miguel",
+    "Madeira"
+   ],
+   "certa": 1,
+   "explicacao": "The report follows flooding on São Miguel.",
+   "destaque": 2
+  },
+  {
+   "pergunta": "Who promised to present a new Israeli government?",
+   "opcoes": [
+    "Mark Carney",
+    "Alberto Núñez Feijóo",
+    "Gadi Eisenkot"
+   ],
+   "certa": 2,
+   "explicacao": "Eisenkot announced the intention; the 4 December edition did not describe an already completed investiture.",
+   "destaque": 3
+  },
+  {
+   "pergunta": "Which party won the Spanish election discussed in the summary?",
+   "opcoes": [
+    "Partido Popular",
+    "PSOE",
+    "Vox"
+   ],
+   "certa": 0,
+   "explicacao": "PP won without an absolute majority.",
+   "destaque": 4
+  },
+  {
+   "pergunta": "What distinguishes the Qwen4 release discussed here?",
+   "opcoes": [
+    "It accepts no text",
+    "Open weights",
+    "It exists only on paper"
+   ],
+   "certa": 1,
+   "explicacao": "The edition describes an open-weights release.",
+   "destaque": 5
+  },
+  {
+   "pergunta": "How many satellites does the Portugal–Finland memorandum envisage?",
+   "opcoes": [
+    "Two",
+    "Twelve",
+    "Four"
+   ],
+   "certa": 2,
+   "explicacao": "The memorandum concerns four satellites; the announcement is not an orbital delivery.",
+   "destaque": 6
+  },
+  {
+   "pergunta": "What share of November electricity consumption came from renewables?",
+   "opcoes": [
+    "66%",
+    "16%",
+    "100%"
+   ],
+   "certa": 0,
+   "explicacao": "The share attributed to REN figures is 66%.",
+   "destaque": 7
+  },
+  {
+   "pergunta": "Which country announced a ban on certain ransom payments?",
+   "opcoes": [
+    "Canada",
+    "United Kingdom",
+    "Portugal"
+   ],
+   "certa": 1,
+   "explicacao": "The British proposal covers public services and critical infrastructure, not all countries.",
+   "destaque": 8
+  }
+ ],
+ "resumo": "Cryptography and AI, the Azores storm, political negotiations and space missions shaped the week. Restored on 10 December with reference to information known by the 6th.",
+ "em_2_minutos": [
+  {
+   "texto": "OpenAI and Anthropic confirm mathematical findings behind encryption warnings",
+   "destaque": 1
+  },
+  {
+   "texto": "Flash floods on São Miguel inundate homes and displace dozens",
+   "destaque": 2
+  },
+  {
+   "texto": "Eisenkot promises to present a new Israeli government the following week",
+   "destaque": 3
+  },
+  {
+   "texto": "Qwen4 arrives with open weights and text, image and video input",
+   "destaque": 5
+  },
+  {
+   "texto": "Portugal and Finland sign a memorandum for four satellites",
+   "destaque": 6
+  },
+  {
+   "texto": "Renewables supplied 66% of November electricity consumption",
+   "destaque": 7
+  }
+ ],
+ "semana_que_vem": [
+  {
+   "quando": "7 December",
+   "texto": "Final days of the Serralves Christmas Market, announced until 8 December."
+  },
+  {
+   "quando": "8 December",
+   "texto": "“Do pixel à malha” workshop in Porto, with registration required."
+  },
+  {
+   "quando": "9–10 December",
+   "texto": "Planned BepiColombo orbiter separation, subject to ESA’s operational confirmation."
+  },
+  {
+   "quando": "12 December",
+   "texto": "“Espelho Meu, Espelho Teu”, a performance-workshop for families in Porto."
+  }
+ ],
+ "linkedin_abertura": "The week brought fresh AI and cryptography warnings, political negotiations and the Azores storm.",
+ "preparada_em": "2026-12-10",
+ "reposicao": true,
+ "ia_credito": "OpenAI — ChatGPT/Codex",
+ "ia_so_rodape": true,
+ "agenda": [
+  {
+   "dia": "2026-12-06",
+   "eventos": [
+    {
+     "nome": "Serralves Christmas Market (and free museum entry on the first Sunday of the month)",
+     "descricao": "Second day of the market in Serralves park, with design, decorations, children's items, gourmet products and street food, concerts, theatre and workshops; as it is the first Sunday of the month, entry to the Museum of Contemporary Art is also free.",
+     "horario": "10:00–19:00",
+     "tipo": "Christmas / Market and exhibitions (free)",
+     "local": "Parque de Serralves, Rua D. João de Castro, 210, 4150-417 Porto",
+     "preco": "Free entry",
+     "url": "https://www.timeout.pt/porto/pt/coisas-para-fazer/mercado-de-natal-de-serralves",
+     "ligacao": "Time Out Porto",
+     "nota": "Record restored from the archive and page consulted again on 10 December 2026. Past seat availability was not retrospectively confirmed; check arrangements with the source."
+    },
+    {
+     "nome": "«Um Lugar Desconhecido» (An Unknown Place), by Teatro Pé de Vento",
+     "descricao": "A show for families about love, with a hedgehog, a mouse and the Moon in the Mata dos Medos (Forest of Fears), designed for children of various ages, with or without special needs.",
+     "horario": "11:00",
+     "tipo": "Christmas / Theatre and family (free)",
+     "local": "Largo do Amor de Perdição (Campo dos Mártires da Pátria), Porto",
+     "preco": "Free entry",
+     "url": "https://www.agenda-porto.pt/en/evento/0612-um-lugar-desconhecido/",
+     "ligacao": "Agenda Porto",
+     "nota": "Record restored from the archive and page consulted again on 10 December 2026. Past seat availability was not retrospectively confirmed; check arrangements with the source."
+    },
+    {
+     "nome": "«Auto da Barca do Inferno» (The Boat to Hell), by Gil Vicente, directed by Marta Pazos",
+     "descricao": "Now dead, the characters arrive at a quay where an Angel and a Devil decide who goes on to Paradise and who goes to Hell; Gil Vicente's play returns to the stage in a colourful version, between theatre, dance and visual arts, co-produced with the Centro Dramático Galego (Galician Drama Centre).",
+     "horario": "16:00",
+     "tipo": "Theatre",
+     "local": "Teatro Nacional São João, Praça da Batalha, 4000-101 Porto",
+     "preco": "€7 to €16.80 (according to Time Out Porto; to be confirmed with the TNSJ)",
+     "url": "https://www.timeout.pt/porto/pt/teatro/auto-da-barca-do-inferno-1",
+     "ligacao": "Time Out Porto",
+     "nota": "Record restored from the archive and page consulted again on 10 December 2026. Past seat availability was not retrospectively confirmed; check arrangements with the source."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-07",
+   "eventos": [
+    {
+     "nome": "Batalha Christmas Market",
+     "descricao": "Crafts and seasonal offerings.",
+     "horario": "10:00 — closing time to be confirmed",
+     "tipo": "Culture",
+     "local": "Praça da Batalha",
+     "preco": "Free entry",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Check closing time and weather conditions."
+    },
+    {
+     "nome": "Serralves Christmas Market",
+     "descricao": "Stalls and activities in the park.",
+     "horario": "10:00–19:00",
+     "tipo": "Culture",
+     "local": "Parque de Serralves",
+     "preco": "Free park entry",
+     "url": "https://www.timeout.pt/porto/pt/coisas-para-fazer/mercado-de-natal-de-serralves",
+     "ligacao": "Time Out Porto",
+     "nota": "Programme announced for 5–8 December; check activities and capacity."
+    },
+    {
+     "nome": "Alice Neel",
+     "descricao": "Painting and portrait exhibition.",
+     "horario": "10:00–18:00",
+     "tipo": "Culture",
+     "local": "Museu de Serralves",
+     "preco": "To be confirmed",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-alice-neel/",
+     "ligacao": "Serralves",
+     "nota": "Museum admission ticket; price to be confirmed. Winter opening hours, subject to change."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-08",
+   "eventos": [
+    {
+     "nome": "Batalha Christmas Market",
+     "descricao": "Crafts and seasonal offerings.",
+     "horario": "10:00 — closing time to be confirmed",
+     "tipo": "Culture",
+     "local": "Praça da Batalha",
+     "preco": "Free entry",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Check closing time and weather conditions."
+    },
+    {
+     "nome": "Serralves Christmas Market",
+     "descricao": "Stalls and activities in the park.",
+     "horario": "10:00–19:00",
+     "tipo": "Culture",
+     "local": "Parque de Serralves",
+     "preco": "Free park entry",
+     "url": "https://www.timeout.pt/porto/pt/coisas-para-fazer/mercado-de-natal-de-serralves",
+     "ligacao": "Time Out Porto",
+     "nota": "Programme announced for 5–8 December; check activities and capacity."
+    },
+    {
+     "nome": "Do pixel à malha",
+     "descricao": "Workshop connecting a knitting machine with digital images.",
+     "horario": "11:00–13:00 + 14:30–16:30",
+     "tipo": "Culture",
+     "local": "Sir Tile, Rua de Miguel Bombarda, 198/200",
+     "preco": "Free, registration required",
+     "url": "https://www.agenda-porto.pt/evento/do-pixel-a-malha/",
+     "ligacao": "Agenda Porto",
+     "nota": "Ages 16+; limited individual 30-minute slots."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-09",
+   "eventos": [
+    {
+     "nome": "Batalha Christmas Market",
+     "descricao": "Crafts and seasonal offerings.",
+     "horario": "10:00 — closing time to be confirmed",
+     "tipo": "Culture",
+     "local": "Praça da Batalha",
+     "preco": "Free entry",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Check closing time and weather conditions."
+    },
+    {
+     "nome": "Alice Neel",
+     "descricao": "Painting and portrait exhibition.",
+     "horario": "10:00–18:00",
+     "tipo": "Culture",
+     "local": "Museu de Serralves",
+     "preco": "To be confirmed",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-alice-neel/",
+     "ligacao": "Serralves",
+     "nota": "Museum admission ticket; price to be confirmed. Winter opening hours, subject to change."
+    },
+    {
+     "nome": "Travessia",
+     "descricao": "Artists’ books at the intersection of art and health.",
+     "horario": "10:00–18:00",
+     "tipo": "Culture",
+     "local": "Museu Nacional Soares dos Reis, Rua de Dom Manuel II, 44",
+     "preco": "To be confirmed",
+     "url": "https://www.agenda-porto.pt/evento/mnsr-travessia/",
+     "ligacao": "Agenda Porto",
+     "nota": "Admission price to be confirmed; exhibition announced until 13 December."
+    }
+   ]
+  }
+ ],
+ "agenda_aviso": "Archive listings restored on 10 December 2026. Past ticket availability was not retrospectively confirmed. For future dates, check times, prices and capacity using the supplied links. The 10 December Kilos and Filipa Loureiro talk is marked postponed by Serralves and is not recommended as a confirmed event."
+}

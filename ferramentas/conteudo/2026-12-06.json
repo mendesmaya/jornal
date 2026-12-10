@@ -1,0 +1,508 @@
+{
+ "data": "2026-12-06",
+ "numero": "044",
+ "tipo": "semanal",
+ "destaques": [
+  {
+   "seccao": "ia",
+   "titulo": "OpenAI e Anthropic confirmam descobertas matemáticas na origem dos alertas de encriptação",
+   "data": "2026-12-05",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "A OpenAI e a Anthropic afirmaram ter encontrado, separadamente, fragilidades na matemática de alguns sistemas de encriptação ao testar modelos ainda não lançados. As empresas dizem que não há ameaça imediata ao público e que as normas pós-quânticas do NIST não são afetadas.",
+    "Os métodos não foram divulgados. As duas empresas antecipam a migração dos seus sistemas para a primeira metade de 2027. A declaração esclarece quem fez as descobertas, mas não permite concluir que toda a segurança da internet deixou de funcionar."
+   ],
+   "fontes": [
+    {
+     "nome": "OpenAI e Anthropic — Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+    },
+    {
+     "nome": "The Hacker News — OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+     "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "edicao": "2026-12-05",
+   "noticia": 4,
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Enxurradas em São Miguel deixam casas inundadas e dezenas de desalojados",
+   "data": "2026-12-05",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "A chuva intensa em São Miguel inundou habitações e arrastou viaturas, com particular impacto na Lagoa. A cobertura da RTP ao longo de sábado refere feridos, dezenas de desalojados e operações de socorro em várias localidades.",
+    "Os balanços foram sendo atualizados durante o dia, pelo que não se fixa aqui como definitivo um número provisório. As autoridades pediram que fossem evitadas deslocações desnecessárias. A recuperação das casas e a avaliação dos danos tornam-se os passos seguintes."
+   ],
+   "fontes": [
+    {
+     "nome": "RTP — Mau tempo nos Açores. Mais de 120 ocorrências, 17 feridos e quase uma centena de desalojados",
+     "url": "https://www.rtp.pt/noticias/pais/mau-tempo-causa-destruicao-nos-acores-prolongado-aviso-amarelo-de-chuva-para-sao-miguel-e-santa-maria_e1783539"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "edicao": "2026-12-05",
+   "noticia": 13,
+   "imagem": {
+    "commons": "Ponta Delgada (vista geral).jpg",
+    "tipo": "arquivo",
+    "alt": "Vista de Ponta Delgada, São Miguel. Fotografia de arquivo; não mostra as enxurradas.",
+    "legenda": "Vista de Ponta Delgada, São Miguel. Fotografia de arquivo; não mostra as enxurradas"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Eisenkot promete apresentar novo governo israelita na semana seguinte",
+   "data": "2026-12-04",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "Gadi Eisenkot anunciou que pretende apresentar um novo governo de Israel na semana seguinte, depois de rejeitar uma proposta de unidade de Benjamin Netanyahu. Continua a procurar uma coligação mais ampla.",
+    "O anúncio não equivale à aprovação parlamentar de um executivo. Eisenkot admitiu avançar com um governo de emergência e tentar alargá-lo depois, ou regressar às urnas se não conseguir apoio suficiente. A composição e a votação continuam por confirmar."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Israel: Eisenkot promete formar novo governo na próxima semana sem Netanyahu",
+     "url": "https://pt.euronews.com/2026/12/04/israel-eisenkot-promete-formar-novo-governo-na-proxima-semana-sem-netanyahu"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "edicao": "2026-12-04",
+   "noticia": 10,
+   "imagem": {
+    "commons": "Gadi Eisenkot (R H 3639).jpg",
+    "tipo": "arquivo",
+    "alt": "Gadi Eisenkot numa fotografia de arquivo; não é da investidura.",
+    "legenda": "Gadi Eisenkot numa fotografia de arquivo; não é da investidura"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "data": "2026-11-30",
+   "estado": "Resultados provisórios; acordo por negociar",
+   "edicao": "2026-11-30",
+   "noticia": 9,
+   "titulo": "Vitória do PP abre negociações para o próximo Governo espanhol",
+   "texto": [
+    "O Partido Popular de Alberto Núñez Feijóo ganhou as eleições espanholas sem maioria absoluta. Os resultados provisórios citados na edição de segunda-feira davam a PP e Vox lugares suficientes para uma maioria conjunta.",
+    "A possibilidade de governar depende de negociações. Na reposição desta semana não foi confirmada a conclusão de um acordo até 6 de dezembro. As contagens provisórias devem distinguir-se dos resultados finais e da investidura."
+   ],
+   "fontes": [
+    {
+     "nome": "ABC News (Austrália) – «Spanish election may bring far-right party into government for first time since Franco» (30 nov.)",
+     "url": "https://www.abc.net.au/news/2026-11-30/spain-election-results-may-bring-far-right-party-into-coalition/107441758"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese do registo de 30 de novembro e da fonte nele identificada; não se confirmou novo acordo até à data da edição."
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Qwen4 chega com pesos abertos e leitura de texto, imagens e vídeo",
+   "data": "2026-12-04",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "O Qwen4-35B-A3B, da Alibaba, foi disponibilizado no Hugging Face com licença Apache 2.0. O modelo recebe texto, imagens e vídeo e dispõe de uma janela de contexto de cerca de um milhão de tokens.",
+    "Os pesos abertos permitem que outras equipas estudem e executem o sistema, sujeito aos requisitos de equipamento. A disponibilidade não comprova desempenho igual em todas as tarefas. Não se reproduzem aqui comparações promocionais sem uma avaliação independente equivalente."
+   ],
+   "fontes": [
+    {
+     "nome": "Qwen / Hugging Face — Qwen / Qwen4-35B-A3B Like 7.9k Follow Qwen 127k Qwen4-35B-A3B Citation",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+     "nome": "raw.githubusercontent.com",
+     "url": "https://raw.githubusercontent.com/huggingface/blog/main/qwen4.md"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "edicao": "2026-12-04",
+   "noticia": 4
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "Portugal e Finlândia assinam memorando para quatro satélites",
+   "data": "2026-12-04",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "Portugal e Finlândia assinaram um memorando para adquirir e produzir quatro satélites, num investimento anunciado de 88 milhões de euros pelo programa SAFE. Três equipamentos deverão ser construídos em Portugal.",
+    "O memorando estabelece uma intenção e uma cooperação industrial; não significa que os satélites estejam concluídos ou lançados. O calendário de produção e a entrada em operação são etapas a acompanhar, com interesse para a capacidade espacial portuguesa."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Portugal e Finlândia assinam acordo de 88 milhões de euros para aquisição e produção de quatro satélites",
+     "url": "https://pt.euronews.com/2026/12/04/portugal-e-finlandia-assinam-acordo-de-88-milhoes-de-euros-para-aquisicao-e-producao-de-qu"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "edicao": "2026-12-04",
+   "noticia": 17
+  },
+  {
+   "seccao": "portugal",
+   "data": "2026-12-02",
+   "estado": "Dados da REN; previsão anual por confirmar",
+   "edicao": "2026-12-03",
+   "noticia": 16,
+   "titulo": "Renováveis abasteceram 66% do consumo elétrico em novembro",
+   "texto": [
+    "As fontes renováveis garantiram 66% da eletricidade consumida em Portugal em novembro, segundo dados da REN divulgados em 2 de dezembro. O resultado beneficiou da água e do vento.",
+    "A previsão de um recorde anual de consumo ainda depende de dezembro. Produção renovável e autonomia energética também não são equivalentes: as importações continuam a ter peso no abastecimento."
+   ],
+   "fontes": [
+    {
+     "nome": "Jornal de Negócios – «Consumo de eletricidade caminha para novo recorde em 2026» (2 dez.)",
+     "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/consumo-de-eletricidade-caminha-para-novo-recorde-em-2026"
+    },
+    {
+     "nome": "Executive Digest (Lusa) – «Consumo de eletricidade sobe 2,8% até novembro e ano pode ser de recorde» (2 dez.)",
+     "url": "https://executivedigest.sapo.pt/consumo-de-eletricidade-sobe-28-ate-novembro-e-ano-pode-ser-de-recorde/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Dados atribuídos à REN pelas fontes identificadas; a previsão anual não é um resultado fechado."
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Reino Unido anuncia proibição de resgates para serviços públicos e infraestruturas críticas",
+   "data": "2026-12-04",
+   "estado": "Proposta; ainda sem aplicação confirmada",
+   "texto": [
+    "O Governo britânico anunciou um plano para impedir hospitais, escolas, autarquias e operadores de infraestruturas críticas de pagar resgates a grupos de ransomware, que bloqueiam sistemas ou ameaçam divulgar dados.",
+    "O plano prevê também deveres de comunicação dos incidentes. O anúncio procura retirar rendimento ao crime, mas não significa que todas as obrigações já estejam em vigor. A aplicação e os prazos legais terão de ser acompanhados."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+     "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "edicao": "2026-12-04",
+   "noticia": 1
+  }
+ ],
+ "quiz": [
+  {
+   "pergunta": "O que dizem as empresas sobre o risco imediato das descobertas em criptografia?",
+   "opcoes": [
+    "Não há uma ameaça imediata e generalizada confirmada",
+    "Todos os pagamentos deixaram de funcionar",
+    "A encriptação foi abolida"
+   ],
+   "certa": 0,
+   "explicacao": "As descobertas não significam que todos os sistemas tenham sido quebrados.",
+   "destaque": 1
+  },
+  {
+   "pergunta": "Que ilha açoriana está no centro da notícia sobre as enxurradas?",
+   "opcoes": [
+    "Porto Santo",
+    "São Miguel",
+    "Madeira"
+   ],
+   "certa": 1,
+   "explicacao": "A notícia acompanha as inundações em São Miguel.",
+   "destaque": 2
+  },
+  {
+   "pergunta": "Quem prometeu apresentar um novo Governo israelita?",
+   "opcoes": [
+    "Mark Carney",
+    "Alberto Núñez Feijóo",
+    "Gadi Eisenkot"
+   ],
+   "certa": 2,
+   "explicacao": "Eisenkot anunciou a intenção; a edição de 4 de dezembro não descrevia uma investidura já concluída.",
+   "destaque": 3
+  },
+  {
+   "pergunta": "Que partido ganhou as eleições espanholas referidas no resumo?",
+   "opcoes": [
+    "Partido Popular",
+    "PSOE",
+    "Vox"
+   ],
+   "certa": 0,
+   "explicacao": "O PP ganhou sem maioria absoluta.",
+   "destaque": 4
+  },
+  {
+   "pergunta": "O que distingue a disponibilização do Qwen4 referida na edição?",
+   "opcoes": [
+    "Não aceita qualquer texto",
+    "Pesos abertos",
+    "Só existe em papel"
+   ],
+   "certa": 1,
+   "explicacao": "A edição descreve a disponibilização de pesos abertos.",
+   "destaque": 5
+  },
+  {
+   "pergunta": "Quantos satélites prevê o memorando entre Portugal e a Finlândia?",
+   "opcoes": [
+    "Dois",
+    "Doze",
+    "Quatro"
+   ],
+   "certa": 2,
+   "explicacao": "O memorando refere quatro satélites; o anúncio não equivale à entrega em órbita.",
+   "destaque": 6
+  },
+  {
+   "pergunta": "Que percentagem do consumo elétrico de novembro veio de renováveis?",
+   "opcoes": [
+    "66%",
+    "16%",
+    "100%"
+   ],
+   "certa": 0,
+   "explicacao": "A percentagem atribuída aos dados da REN é 66%.",
+   "destaque": 7
+  },
+  {
+   "pergunta": "Em que país foi anunciada a proibição de determinados pagamentos de resgates?",
+   "opcoes": [
+    "Canadá",
+    "Reino Unido",
+    "Portugal"
+   ],
+   "certa": 1,
+   "explicacao": "A proposta britânica abrange serviços públicos e infraestruturas críticas, não todos os países.",
+   "destaque": 8
+  }
+ ],
+ "resumo": "Criptografia e IA, temporal nos Açores, negociações políticas e novas missões espaciais marcaram a semana. Reposição preparada em 10 de dezembro, com referência ao que se conhecia até dia 6.",
+ "em_2_minutos": [
+  {
+   "texto": "OpenAI e Anthropic confirmam descobertas matemáticas na origem dos alertas de encriptação",
+   "destaque": 1
+  },
+  {
+   "texto": "Enxurradas em São Miguel deixam casas inundadas e dezenas de desalojados",
+   "destaque": 2
+  },
+  {
+   "texto": "Eisenkot promete apresentar novo governo israelita na semana seguinte",
+   "destaque": 3
+  },
+  {
+   "texto": "Qwen4 chega com pesos abertos e leitura de texto, imagens e vídeo",
+   "destaque": 5
+  },
+  {
+   "texto": "Portugal e Finlândia assinam memorando para quatro satélites",
+   "destaque": 6
+  },
+  {
+   "texto": "Renováveis abasteceram 66% do consumo elétrico em novembro",
+   "destaque": 7
+  }
+ ],
+ "semana_que_vem": [
+  {
+   "quando": "7 dez.",
+   "texto": "Últimos dias do Mercado de Natal de Serralves, anunciado até 8 de dezembro."
+  },
+  {
+   "quando": "8 dez.",
+   "texto": "Oficina «Do pixel à malha», no Porto, com inscrição obrigatória."
+  },
+  {
+   "quando": "9–10 dez.",
+   "texto": "Separação prevista dos orbitadores da BepiColombo, sujeita à confirmação operacional da ESA."
+  },
+  {
+   "quando": "12 dez.",
+   "texto": "«Espelho Meu, Espelho Teu», espetáculo-atelier para famílias no Porto."
+  }
+ ],
+ "linkedin_abertura": "A semana juntou novos alertas sobre IA e criptografia, negociações políticas e o temporal nos Açores.",
+ "preparada_em": "2026-12-10",
+ "reposicao": true,
+ "ia_credito": "OpenAI — ChatGPT/Codex",
+ "ia_so_rodape": true,
+ "agenda": [
+  {
+   "dia": "2026-12-06",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal de Serralves (e museu gratuito no primeiro domingo do mês)",
+     "descricao": "Segundo dia do mercado no parque de Serralves, com design, decoração, artigos para crianças, produtos gourmet e comida de rua, concertos, teatro e oficinas; sendo o primeiro domingo do mês, também a entrada no Museu de Arte Contemporânea é gratuita.",
+     "horario": "10:00–19:00",
+     "tipo": "Natal / Mercado e exposições (gratuito)",
+     "local": "Parque de Serralves, Rua D. João de Castro, 210, 4150-417 Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.timeout.pt/porto/pt/coisas-para-fazer/mercado-de-natal-de-serralves",
+     "ligacao": "Time Out Porto",
+     "nota": "Registo recuperado do arquivo e página novamente consultada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de lugares; confirmar condições na fonte."
+    },
+    {
+     "nome": "«Um Lugar Desconhecido», pelo Teatro Pé de Vento",
+     "descricao": "Espetáculo para famílias sobre o amor, com um ouriço, um rato e a Lua na Mata dos Medos, pensado para crianças de várias idades, com ou sem necessidades específicas.",
+     "horario": "11:00",
+     "tipo": "Natal / Teatro e família (gratuito)",
+     "local": "Largo do Amor de Perdição (Campo dos Mártires da Pátria), Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.agenda-porto.pt/en/evento/0612-um-lugar-desconhecido/",
+     "ligacao": "Agenda Porto",
+     "nota": "Registo recuperado do arquivo e página novamente consultada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de lugares; confirmar condições na fonte."
+    },
+    {
+     "nome": "«Auto da Barca do Inferno», de Gil Vicente, encenação de Marta Pazos",
+     "descricao": "Mortas, as personagens chegam a um cais onde um Anjo e um Diabo decidem quem segue para o Paraíso e quem vai para o Inferno; a peça de Gil Vicente volta ao palco numa versão colorida, entre teatro, dança e artes visuais, em coprodução com o Centro Dramático Galego.",
+     "horario": "16:00",
+     "tipo": "Teatro",
+     "local": "Teatro Nacional São João, Praça da Batalha, 4000-101 Porto",
+     "preco": "7 € a 16,80 € (segundo a Time Out Porto; por confirmar no TNSJ)",
+     "url": "https://www.timeout.pt/porto/pt/teatro/auto-da-barca-do-inferno-1",
+     "ligacao": "Time Out Porto",
+     "nota": "Registo recuperado do arquivo e página novamente consultada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de lugares; confirmar condições na fonte."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-07",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal da Batalha",
+     "descricao": "Artesanato e propostas sazonais.",
+     "horario": "10:00 — fecho por confirmar",
+     "tipo": "Cultura",
+     "local": "Praça da Batalha",
+     "preco": "Entrada gratuita",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Confirmar encerramento e condições meteorológicas."
+    },
+    {
+     "nome": "Mercado de Natal de Serralves",
+     "descricao": "Expositores e atividades no parque.",
+     "horario": "10:00–19:00",
+     "tipo": "Cultura",
+     "local": "Parque de Serralves",
+     "preco": "Entrada gratuita no parque",
+     "url": "https://www.timeout.pt/porto/pt/coisas-para-fazer/mercado-de-natal-de-serralves",
+     "ligacao": "Time Out Porto",
+     "nota": "Programa anunciado para 5 a 8 de dezembro; confirmar atividades e lotação."
+    },
+    {
+     "nome": "Alice Neel",
+     "descricao": "Exposição de pintura e retrato.",
+     "horario": "10:00–18:00",
+     "tipo": "Cultura",
+     "local": "Museu de Serralves",
+     "preco": "Por confirmar",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-alice-neel/",
+     "ligacao": "Serralves",
+     "nota": "Bilhete de acesso ao museu; preço por confirmar. Horário de inverno, sujeito a alteração."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-08",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal da Batalha",
+     "descricao": "Artesanato e propostas sazonais.",
+     "horario": "10:00 — fecho por confirmar",
+     "tipo": "Cultura",
+     "local": "Praça da Batalha",
+     "preco": "Entrada gratuita",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Confirmar encerramento e condições meteorológicas."
+    },
+    {
+     "nome": "Mercado de Natal de Serralves",
+     "descricao": "Expositores e atividades no parque.",
+     "horario": "10:00–19:00",
+     "tipo": "Cultura",
+     "local": "Parque de Serralves",
+     "preco": "Entrada gratuita no parque",
+     "url": "https://www.timeout.pt/porto/pt/coisas-para-fazer/mercado-de-natal-de-serralves",
+     "ligacao": "Time Out Porto",
+     "nota": "Programa anunciado para 5 a 8 de dezembro; confirmar atividades e lotação."
+    },
+    {
+     "nome": "Do pixel à malha",
+     "descricao": "Oficina com máquina de tricotar ligada a imagens digitais.",
+     "horario": "11:00–13:00 + 14:30–16:30",
+     "tipo": "Cultura",
+     "local": "Sir Tile, Rua de Miguel Bombarda, 198/200",
+     "preco": "Gratuito, inscrição obrigatória",
+     "url": "https://www.agenda-porto.pt/evento/do-pixel-a-malha/",
+     "ligacao": "Agenda Porto",
+     "nota": "Maiores de 16 anos; vagas individuais de 30 minutos, limitadas."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-09",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal da Batalha",
+     "descricao": "Artesanato e propostas sazonais.",
+     "horario": "10:00 — fecho por confirmar",
+     "tipo": "Cultura",
+     "local": "Praça da Batalha",
+     "preco": "Entrada gratuita",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Confirmar encerramento e condições meteorológicas."
+    },
+    {
+     "nome": "Alice Neel",
+     "descricao": "Exposição de pintura e retrato.",
+     "horario": "10:00–18:00",
+     "tipo": "Cultura",
+     "local": "Museu de Serralves",
+     "preco": "Por confirmar",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-alice-neel/",
+     "ligacao": "Serralves",
+     "nota": "Bilhete de acesso ao museu; preço por confirmar. Horário de inverno, sujeito a alteração."
+    },
+    {
+     "nome": "Travessia",
+     "descricao": "Livros de artista no encontro entre arte e saúde.",
+     "horario": "10:00–18:00",
+     "tipo": "Cultura",
+     "local": "Museu Nacional Soares dos Reis, Rua de Dom Manuel II, 44",
+     "preco": "Por confirmar",
+     "url": "https://www.agenda-porto.pt/evento/mnsr-travessia/",
+     "ligacao": "Agenda Porto",
+     "nota": "Preço de acesso por confirmar; exposição anunciada até 13 de dezembro."
+    }
+   ]
+  }
+ ],
+ "agenda_aviso": "Agenda de arquivo recuperada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de bilhetes. Datas futuras: confirmar horários, preços e lotação nas ligações indicadas. A conversa com Kilos e Filipa Loureiro de 10 de dezembro aparece adiada na programação oficial de Serralves e não é recomendada como evento confirmado."
+}

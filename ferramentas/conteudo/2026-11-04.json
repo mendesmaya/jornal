@@ -1,0 +1,677 @@
+{
+ "data": "2026-11-04",
+ "numero": "012-A",
+ "noticias": [
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Ciberataque chega às câmaras frigoríficas do serviço francês de sangue",
+   "data": "2026-11-04",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "Um prestador do serviço francês de transfusão de sangue foi atingido por um ataque na noite de 1 para 2 de novembro. Segundo a informação divulgada a 4 de novembro, foram alteradas remotamente configurações de câmaras que guardavam produtos sanguíneos.",
+    "Não foram detetados danos nos produtos, de acordo com o relato consultado. O caso mostra como a segurança digital também depende dos equipamentos físicos e dos fornecedores ligados às redes de uma instituição."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Ciberataque atinge câmaras frigoríficas do serviço público francês de sangue",
+     "url": "https://pt.euronews.com/2026/11/04/ciberataque-atinge-camaras-frigorificas-do-servico-publico-frances-de-sangue"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Vacutainer blood bottles.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Tubos de recolha de sangue. Ilustração; não são as instalações atacadas.",
+    "legenda": "Tubos de recolha de sangue. Ilustração; não são as instalações atacadas"
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Supermercados italianos investigam alterações remotas na refrigeração",
+   "data": "2026-11-04",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "Quatro lojas Coop na Sicília foram atingidas por alterações nos sistemas de refrigeração, segundo os responsáveis locais citados pela Euronews. O incidente obrigou a descartar alimentos que tinham aquecido.",
+    "As autoridades investigavam a origem e possíveis ligações a ocorrências noutros países europeus. A existência de episódios semelhantes não basta, por si só, para provar que tiveram o mesmo autor. O prejuízo continuava em avaliação."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Itália: onda de ataques informáticos a supermercados atinge lojas Coop na Sicília",
+     "url": "https://pt.euronews.com/2026/11/04/italia-onda-de-ataques-informaticos-a-supermercados-atinge-lojas-coop-na-sicilia"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido.",
+    "legenda": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido"
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Crédit Mutuel Arkéa confirma ataque; valor do alegado roubo fica por confirmar",
+   "data": "2026-11-04",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "O banco francês Crédit Mutuel Arkéa confirmou um ciberataque, mas não confirmou o valor de 118 milhões de euros noticiado pelo Le Télégramme. A instituição garantiu que os clientes não seriam prejudicados.",
+    "É essa diferença que importa conservar: o ataque está confirmado pela instituição; a quantia divulgada é uma informação de imprensa. A investigação e o apuramento dos montantes ainda não permitiam tratar todas as alegações como factos fechados."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — França: Crédit Mutuel Arkéa alvo de um ciberataque: terão sido roubados 118 milhões de euros",
+     "url": "https://pt.euronews.com/2026/11/04/franca-credit-mutuel-arkea-denuncia-ciberataque-le-telegramme-relata-roubo-de-118-m"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido.",
+    "legenda": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Apple começa a testar a sua IA na China com a Alibaba",
+   "data": "2026-11-04",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "A Apple abriu a programadores chineses um teste das suas ferramentas de inteligência artificial. A solução recorre ao Qwen, da Alibaba, num mercado onde os serviços usados pela empresa noutras regiões enfrentam restrições.",
+    "O acesso público estava anunciado para dezembro. Trata-se de um teste limitado, e não de disponibilidade geral já concluída. A parceria ilustra como as regras locais e a escolha dos fornecedores moldam os mesmos produtos em países diferentes."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — China: Apple inicia teste de ferramentas de IA com apoio da Alibaba",
+     "url": "https://pt.euronews.com/2026/11/04/china-apple-inicia-teste-de-ferramentas-de-ia-com-apoio-da-alibaba"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Estudo pede atenção a agentes de IA que continuam a agir",
+   "data": "2026-11-04",
+   "estado": "Estudo; conclusões com limites",
+   "texto": [
+    "Uma análise divulgada pela Euronews chama a atenção para sistemas de IA capazes de manter objetivos e executar tarefas por longos períodos. O risco discutido é o de agentes que continuem a agir para lá do controlo inicialmente previsto.",
+    "O texto apresenta cenários e preocupações de investigação, não a prova de uma perda geral de controlo. Para avaliar estes sistemas, importa distinguir capacidades demonstradas, hipóteses sobre o futuro e limites concretos de acesso a ferramentas e recursos."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Estados Unidos preparam-se para ameaça de agentes de IA soberanos",
+     "url": "https://pt.euronews.com/2026/11/04/estados-unidos-preparam-se-para-ameaca-de-agentes-de-ia-soberanos"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Semana de IA do Serpro põe a soberania tecnológica em debate",
+   "data": "2026-11-04",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "O Serpro, empresa pública brasileira de tecnologia, anunciou uma semana de debates sobre inteligência artificial soberana, de 4 a 6 de novembro, em Brasília e online. O programa inclui controlo dos dados e capacidade de decisão do Estado.",
+    "A programação oficial permite confirmar as sessões anunciadas, mas não demonstra resultados ou decisões decorrentes do encontro. A discussão liga uma questão técnica a uma escolha pública: quem desenvolve, aloja e governa as ferramentas usadas nos serviços do Estado."
+   ],
+   "fontes": [
+    {
+     "nome": "serpro.gov.br — Semana de IA Serpro",
+     "url": "https://www.serpro.gov.br/menu/quem-somos/eventos/semana-de-ia-serpro-v2/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "Aliança liderada pela Indra quer vigiar infraestruturas submarinas",
+   "data": "2026-11-04",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "Um projeto espanhol liderado pela Indra propõe combinar sensores, veículos não tripulados e inteligência artificial na proteção das infraestruturas submarinas europeias. A vigilância prevista cobre a superfície e o fundo do mar.",
+    "O anúncio aponta para maior integração de dados e capacidade de deteção. Não equivale à conclusão de uma rede operacional. Cabos e outras ligações submersas são uma parte pouco visível das comunicações e da energia, tornando a sua proteção uma preocupação estratégica."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Espanha protege infraestruturas submarinas da Europa com aliança liderada pela Indra",
+     "url": "https://pt.euronews.com/2026/11/04/espanha-protege-infraestruturas-submarinas-da-europa-com-alianca-liderada-pela-indra"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "BMW comunica quebra dos lucros e admite prejuízo na divisão automóvel",
+   "data": "2026-11-04",
+   "estado": "Operação prevista; sujeita a alteração",
+   "texto": [
+    "A BMW apresentou uma redução dos lucros e alertou para a possibilidade de a divisão automóvel terminar o ano com prejuízo. O aviso surge num setor pressionado pela concorrência chinesa e pela mudança tecnológica.",
+    "Uma previsão empresarial não é um resultado anual já apurado. O balanço ajuda a enquadrar a disputa pelos veículos elétricos: além das baterias e do software, contam os preços, a procura e os custos de produção."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — BMW vê lucros cair e avisa para possível prejuízo anual na divisão automóvel",
+     "url": "https://pt.euronews.com/2026/11/04/bmw-ve-lucros-cair-e-avisa-para-possivel-prejuizo-anual-na-divisao-automovel"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Democratas conquistam o Senado e são apontados à maioria na Câmara",
+   "data": "2026-11-04",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "O Partido Democrata conquistou o Senado nas eleições intercalares dos Estados Unidos e era apontado à maioria na Câmara dos Representantes. O resultado da votação de 3 de novembro reduz a margem política do presidente Donald Trump no Congresso.",
+    "A nova composição só assume funções em janeiro. Até lá, importa acompanhar a conclusão das contagens e distinguir projeções de resultados certificados. O controlo parlamentar permite influenciar leis, financiamento e investigações, sem transferir automaticamente os poderes do presidente para a oposição."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Democratas assumem o controlo do Congresso dos EUA após uma longa noite para o Partido Republicano",
+     "url": "https://pt.euronews.com/2026/11/04/estados-unidos-democratas-prestes-a-assumir-controlo-do-congresso"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "US Capitol west side.JPG",
+    "tipo": "arquivo",
+    "alt": "Capitólio dos Estados Unidos. Fotografia de arquivo; não mostra uma votação desta edição.",
+    "legenda": "Capitólio dos Estados Unidos. Fotografia de arquivo; não mostra uma votação desta edição"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Comissão eleitoral israelita diz não ter encontrado prova de fraude",
+   "data": "2026-11-04",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "A comissão eleitoral de Israel afirmou não ter encontrado irregularidades que comprometessem o resultado das eleições da semana anterior. A revisão contraria as acusações de fraude feitas por Benjamin Netanyahu e pelos seus apoiantes.",
+    "Segundo o comunicado citado pela Euronews, as queixas foram analisadas individualmente. As alegações políticas não devem ser apresentadas como fraude demonstrada. O resultado mantém aberta a negociação de uma nova maioria parlamentar, um processo distinto da verificação das urnas."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Comissão eleitoral de Israel afasta fraude nas eleições da semana passada",
+     "url": "https://pt.euronews.com/2026/11/04/comissao-eleitoral-de-israel-afasta-fraude-nas-eleicoes-da-semana-passada"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo.",
+    "legenda": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Carlos Cuerpo assume interinamente os Transportes em Espanha",
+   "data": "2026-11-04",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "Pedro Sánchez entregou a Carlos Cuerpo a pasta dos Transportes depois da demissão de Óscar Puente, na sequência da tragédia ferroviária de Urda. A solução foi apresentada como interina.",
+    "A gestão do ministério fica assim ligada a duas tarefas: responder às consequências do acidente e assegurar a continuidade administrativa antes das eleições de 29 de novembro. A mudança política não substitui a investigação às causas da colisão nem permite antecipar as suas conclusões."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Espanha: Sánchez nomeia Carlos Cuerpo ministro dos Transportes após demissão de Puente",
+     "url": "https://pt.euronews.com/2026/11/04/espanha-sanchez-nomeia-carlos-cuerpo-ministro-dos-transportes-apos-demissao-de-puente"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo.",
+    "legenda": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "OMS aponta medidas climáticas com benefícios para a saúde",
+   "data": "2026-11-04",
+   "estado": "Estudo; conclusões com limites",
+   "texto": [
+    "A Organização Mundial da Saúde pediu aos governos que reforcem seis linhas de ação climática com impacto na saúde. A estimativa divulgada aponta para a possibilidade de evitar cerca de 1,6 milhões de mortes por ano.",
+    "O número é uma projeção associada à aplicação das medidas, não uma redução já observada. A ligação entre clima e saúde inclui a qualidade do ar, os transportes e a capacidade de proteger as populações de riscos ambientais."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — OMS aponta seis ações climáticas que podem salvar 1,6 milhões de vidas por ano",
+     "url": "https://pt.euronews.com/2026/11/04/oms-aponta-seis-acoes-climaticas-que-podem-salvar-16-milhoes-de-vidas-por-ano"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo.",
+    "legenda": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Desemprego fixa-se em 5,5% no terceiro trimestre",
+   "data": "2026-11-04",
+   "estado": "Facto confirmado na fonte consultada",
+   "texto": [
+    "A taxa de desemprego em Portugal situou-se em 5,5% no terceiro trimestre de 2026, segundo os dados do INE noticiados pelo ECO. O indicador descreve a população ativa e não a totalidade dos residentes.",
+    "A taxa trimestral deve ser lida juntamente com o emprego e a duração da procura de trabalho. Uma alteração do valor global pode esconder situações muito diferentes entre pessoas que encontram rapidamente nova ocupação e quem permanece afastado do mercado por mais tempo."
+   ],
+   "fontes": [
+    {
+     "nome": "ECO — Desemprego sobe para 5,5% no terceiro trimestre",
+     "url": "https://eco.sapo.pt/2026/11/04/desemprego-sobe-para-55-no-terceiro-trimestre/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento.",
+    "legenda": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Publicado diploma que reduz as taxas dos primeiros seis escalões do IRS",
+   "data": "2026-11-04",
+   "estado": "Facto confirmado na fonte consultada",
+   "texto": [
+    "O Decreto-Lei n.º 212/2026, de 4 de novembro, altera o Código do IRS e reduz as taxas gerais dos primeiros seis escalões de rendimento coletável. A publicação foi identificada nas notícias técnicas da Ordem dos Contabilistas Certificados.",
+    "A publicação de uma taxa não permite calcular, por si só, o efeito em cada agregado. Retenções mensais e imposto final são coisas diferentes. Esta notícia regista o diploma, sem substituir a consulta das regras aplicáveis à situação de cada contribuinte."
+   ],
+   "fontes": [
+    {
+     "nome": "portal.occ.pt",
+     "url": "https://portal.occ.pt/pt-pt/noticias/noticias-tecnicas-4-de-novembro-2026"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento.",
+    "legenda": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Inquérito: 52% dos potenciais compradores ponderam elétrico ou híbrido",
+   "data": "2026-11-04",
+   "estado": "Estudo; conclusões com limites",
+   "texto": [
+    "Mais de metade dos portugueses que tencionam comprar automóvel nos próximos 12 meses pensa escolher um elétrico ou híbrido. O valor de 52% consta de um estudo do Observador Cetelem Automóvel, divulgado a 4 de novembro.",
+    "É uma intenção declarada num inquérito, não uma quota de vendas já realizada. O estudo também regista cortes nas deslocações não essenciais perante os custos dos combustíveis. A pressão no orçamento ajuda a explicar escolhas que não dependem apenas da marca ou da tecnologia."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Metade dos portugueses que querem comprar carro vão optar por um elétrico ou híbrido, diz estudo",
+     "url": "https://pt.euronews.com/2026/11/04/metade-dos-portugueses-que-querem-comprar-carro-vao-optar-por-um-eletrico-ou-hibrido-diz-e"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento.",
+    "legenda": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Manifestantes pela habitação regressam ao Rossio após decisão judicial",
+   "data": "2026-11-04",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "Manifestantes pelo direito à habitação voltaram a montar tendas no Rossio, em Lisboa, depois de uma decisão judicial. A mobilização mantém a pressão pública sobre as respostas à dificuldade de pagar casa.",
+    "As imagens divulgadas pela Euronews documentam o regresso à praça. A presença de tendas, a atuação das autoridades e as propostas para o arrendamento são dimensões diferentes do conflito e exigem fontes próprias; esta síntese limita-se ao que o registo do dia permite confirmar."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Manifestantes pela habitação regressam ao Rossio (4 nov.)",
+     "url": "https://pt.euronews.com/video/2026/11/04/portugal-manifestantes-pela-habitacao-voltam-ao-rossio-apos-decisao-judicial"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento.",
+    "legenda": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento"
+   }
+  }
+ ],
+ "cultura": [
+  {
+   "rubrica": "cinema",
+   "titulo": "«Sensibilidade e Bom Senso»: duas irmãs entre emoção e convenções",
+   "texto": [
+    "Georgia Oakley volta ao romance de Jane Austen. Depois de perderem a casa e a segurança financeira, Elinor e Marianne Dashwood tentam encontrar o seu lugar numa sociedade em que o dinheiro condiciona os afetos. Daisy Edgar-Jones e Esmé Creed-Miles interpretam as irmãs.",
+    "A fidelidade ao universo de Austen e o trabalho de Fiona Shaw são os pontos de entrada. O Observador valoriza a energia da atriz, mas considera a adaptação demasiado morna e menos expressiva do que a versão de Ang Lee. É uma porta de acesso ao clássico, com reservas quanto à força desta nova leitura."
+   ],
+   "fontes": [
+    {
+     "nome": "Cinecartaz / Público",
+     "url": "https://cinecartaz.publico.pt/filme/sensibilidade-bom-senso-416036"
+    },
+    {
+     "nome": "Observador",
+     "url": "https://observador.pt/2026/10/29/sensibilidade-e-bom-senso-uma-adaptacao-demasiado-deslavada-e-morna-do-romance-de-jane-austen/"
+    }
+   ],
+   "nota": "Análise sem spoilers baseada nas críticas identificadas, sem visionamento próprio. A estreia consta das fontes portuguesas; não se confirmou uma sessão em cada sala nesta data. Confirmar a programação do exibidor.",
+   "imagem": {
+    "commons": "35mm cinema projectors.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Projetores de cinema de 35 mm. Imagem ilustrativa; não mostra este filme.",
+    "legenda": "Projetores de cinema de 35 mm. Imagem ilustrativa; não mostra este filme"
+   },
+   "ficha": {
+    "Realização": "Georgia Oakley",
+    "Estreia em Portugal": "29 outubro 2026"
+   }
+  },
+  {
+   "rubrica": "artista",
+   "titulo": "Picasso: mudar de linguagem para continuar a ver",
+   "texto": [
+    "Pablo Picasso nasceu em Málaga em 1881 e fez grande parte da carreira em França. Da fase azul ao cubismo, a sua pintura mudou repetidamente. Com Georges Braque, desmontou a ideia de representar cada objeto a partir de um único ponto de vista.",
+    "«Les Demoiselles d’Avignon» e «Guernica» mostram momentos diferentes dessa procura. Também trabalhou escultura, gravura e cerâmica. Conhecer as datas e os contextos ajuda a evitar a imagem de um artista com um único estilo: a mudança foi uma das suas constantes."
+   ],
+   "fontes": [
+    {
+     "nome": "Wikipedia — Pablo Picasso",
+     "url": "https://en.wikipedia.org/wiki/Pablo_Picasso"
+    }
+   ],
+   "nota": "Texto de enquadramento; fontes consultadas em 10 de dezembro de 2026.",
+   "imagem": {
+    "commons": "Pablo Picasso in his Montmartre studio, 1908.jpg",
+    "tipo": "arquivo",
+    "alt": "Picasso no seu estúdio em Montmartre, em 1908. Fotografia de arquivo.",
+    "legenda": "Picasso no seu estúdio em Montmartre, em 1908. Fotografia de arquivo"
+   }
+  },
+  {
+   "rubrica": "sabias",
+   "titulo": "Sabias que uma fotografia pode nascer azul sem tinta de impressora?",
+   "texto": [
+    "Na cianotipia, compostos de ferro sensíveis à luz criam uma imagem azul depois da exposição e lavagem. Objetos pousados sobre o papel podem deixar silhuetas claras. Não é necessário usar uma câmara para produzir um fotograma.",
+    "Anna Atkins aplicou o processo ao registo de algas no século XIX. O interesse não é apenas a cor: a técnica aproxima observação científica e composição visual. Para experimentar, são necessários materiais próprios e as instruções de segurança do fabricante."
+   ],
+   "fontes": [
+    {
+     "nome": "Wikipedia — Cyanotype",
+     "url": "https://en.wikipedia.org/wiki/Cyanotype"
+    }
+   ],
+   "nota": "Texto de enquadramento; fontes consultadas em 10 de dezembro de 2026.",
+   "imagem": {
+    "commons": "Anna Atkins algae cyanotype.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Cianotipia de algas de Anna Atkins. Reprodução histórica.",
+    "legenda": "Cianotipia de algas de Anna Atkins. Reprodução histórica"
+   }
+  },
+  {
+   "rubrica": "movimento",
+   "titulo": "Materiais Diversos: criar ligações fora dos centros habituais",
+   "texto": [
+    "A Materiais Diversos trabalha na criação e circulação artística, com presença em Minde e Alcanena. O sítio oficial apresenta artistas como Marga Alfeirão, Gaya de Medeiros e Piny, além de projetos de investigação e criação. A diversidade de linguagens faz parte da proposta.",
+    "O interesse desta iniciativa está na ligação entre trabalho continuado, artistas e território. A programação deve ser consultada antes de uma visita: a existência de um projeto ativo não significa que haja espetáculo todos os dias. Esta apresentação não anuncia uma sessão sem data confirmada."
+   ],
+   "fontes": [
+    {
+     "nome": "materiaisdiversos.com — RadioAtiva DRIFT – Dance and Research In the Future Time Matéria Viva Euphoric Youth Marga Alfeirão Gaya de Medeiros Piny",
+     "url": "https://materiaisdiversos.com/"
+    }
+   ],
+   "nota": "Texto de enquadramento; fontes consultadas em 10 de dezembro de 2026.",
+   "imagem": {
+    "commons": "Teatro Académico Gil Vicente.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Teatro Académico Gil Vicente, em Coimbra. Imagem ilustrativa das artes de palco; não é uma instalação da Materiais Diversos.",
+    "legenda": "Teatro Académico Gil Vicente, em Coimbra. Imagem ilustrativa das artes de palco; não é uma instalação da Materiais Diversos"
+   }
+  }
+ ],
+ "preparada_em": "2026-12-10",
+ "reposicao": true,
+ "ia_credito": "OpenAI — ChatGPT/Codex",
+ "ia_so_rodape": true,
+ "agenda": [
+  {
+   "dia": "2026-11-04",
+   "eventos": [
+    {
+     "nome": "Alice Neel",
+     "descricao": "Exposição de pintura e retrato.",
+     "horario": "10:00–18:00",
+     "tipo": "Cultura",
+     "local": "Museu de Serralves",
+     "preco": "Por confirmar",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-alice-neel/",
+     "ligacao": "Serralves",
+     "nota": "Bilhete de acesso ao museu; preço por confirmar. Horário de inverno, sujeito a alteração."
+    },
+    {
+     "nome": "Lee Ufan — Fragmentos do Infinito",
+     "descricao": "Pintura e escultura em diálogo com o espaço.",
+     "horario": "10:00–18:00",
+     "tipo": "Cultura",
+     "local": "Casa e Parque de Serralves",
+     "preco": "Por confirmar",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-lee-ufan/",
+     "ligacao": "Serralves",
+     "nota": "Confirmar bilhete e preço para os espaços abrangidos."
+    },
+    {
+     "nome": "Miguel Gomes",
+     "descricao": "Exposição sobre métodos de trabalho do realizador.",
+     "horario": "10:00–18:00",
+     "tipo": "Cultura",
+     "local": "Casa do Cinema Manoel de Oliveira, Serralves",
+     "preco": "Por confirmar",
+     "url": "https://www.serralves.pt/agenda-serralves/",
+     "ligacao": "Serralves",
+     "nota": "Confirmar modalidade de bilhete. A exposição e a retrospetiva de filmes têm programas distintos."
+    }
+   ]
+  },
+  {
+   "dia": "2026-11-05",
+   "eventos": [
+    {
+     "nome": "Alice Neel",
+     "descricao": "Exposição de pintura e retrato.",
+     "horario": "10:00–18:00",
+     "tipo": "Cultura",
+     "local": "Museu de Serralves",
+     "preco": "Por confirmar",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-alice-neel/",
+     "ligacao": "Serralves",
+     "nota": "Bilhete de acesso ao museu; preço por confirmar. Horário de inverno, sujeito a alteração."
+    },
+    {
+     "nome": "Lee Ufan — Fragmentos do Infinito",
+     "descricao": "Pintura e escultura em diálogo com o espaço.",
+     "horario": "10:00–18:00",
+     "tipo": "Cultura",
+     "local": "Casa e Parque de Serralves",
+     "preco": "Por confirmar",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-lee-ufan/",
+     "ligacao": "Serralves",
+     "nota": "Confirmar bilhete e preço para os espaços abrangidos."
+    },
+    {
+     "nome": "Visita curatorial — Alice Neel",
+     "descricao": "Percurso com a curadora Inês Grosso.",
+     "horario": "17:00",
+     "tipo": "Cultura",
+     "local": "Museu de Serralves, Ala Álvaro Siza",
+     "preco": "Incluída no bilhete de acesso geral",
+     "url": "https://www.serralves.pt/en/atividades-serralves/0511-visita-curatorial-alice-neel/",
+     "ligacao": "Serralves"
+    }
+   ]
+  },
+  {
+   "dia": "2026-11-06",
+   "eventos": [
+    {
+     "nome": "Ensaio aberto: A Terceira de Rachmaninoff",
+     "descricao": "A Orquestra Sinfónica do Porto abre ao público o ensaio do programa deste fim de semana.",
+     "horario": "10:00",
+     "tipo": "Música",
+     "local": "Casa da Música, Sala Suggia",
+     "preco": "Entrada livre, sem marcação",
+     "url": "https://casadamusica.com/event/ensaio-aberto-%c2%b7-a-terceira-de-rachmaninoff-2/?selected_session=58048",
+     "ligacao": "Casa da Música",
+     "nota": "Registo recuperado do arquivo e página novamente consultada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de lugares; confirmar condições na fonte."
+    },
+    {
+     "nome": "Kutin + Nerve",
+     "descricao": "Concerto de música experimental no espaço da associação Sonoscopia.",
+     "horario": "Por confirmar",
+     "tipo": "Música",
+     "local": "Sonoscopia",
+     "preco": "Por confirmar",
+     "url": "https://www.agenda-porto.pt/en/evento/kutin-nerve/",
+     "ligacao": "Agenda Porto",
+     "nota": "Registo recuperado do arquivo e página novamente consultada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de lugares; confirmar condições na fonte."
+    },
+    {
+     "nome": "Canções de Granito — 25 anos",
+     "descricao": "Concerto comemorativo dos 25 anos do projeto.",
+     "horario": "Por confirmar",
+     "tipo": "Música",
+     "local": "Coliseu Porto Ageas",
+     "preco": "Por confirmar",
+     "url": "https://www.agenda-porto.pt/en/evento/coliseu-cancoes-de-granito/",
+     "ligacao": "Agenda Porto",
+     "nota": "Registo recuperado do arquivo e página novamente consultada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de lugares; confirmar condições na fonte."
+    }
+   ]
+  },
+  {
+   "dia": "2026-11-07",
+   "eventos": [
+    {
+     "nome": "Feira da Vandoma",
+     "descricao": "Feira de velharias, antiguidades e artigos em segunda mão, aos sábados durante novembro.",
+     "horario": "Manhã (hora por confirmar)",
+     "tipo": "Feira (sábados até 28 nov.)",
+     "local": "Praça da Vandoma",
+     "preco": "Entrada livre",
+     "url": "https://www.agenda-porto.pt/en/evento/feira-vandoma-nov26/",
+     "ligacao": "Agenda Porto",
+     "nota": "Registo recuperado do arquivo e página novamente consultada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de lugares; confirmar condições na fonte."
+    },
+    {
+     "nome": "Porto Vinyl Market",
+     "descricao": "Feira de discos em vinil com vendedores e colecionadores.",
+     "horario": "Por confirmar",
+     "tipo": "Feira",
+     "local": "Maus Hábitos",
+     "preco": "Entrada livre",
+     "url": "https://www.agenda-porto.pt/en/evento/261107-vinyl-market/",
+     "ligacao": "Agenda Porto",
+     "nota": "Registo recuperado do arquivo e página novamente consultada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de lugares; confirmar condições na fonte."
+    },
+    {
+     "nome": "A Terceira de Rachmaninoff",
+     "descricao": "Concerto da Orquestra Sinfónica do Porto com obra de Rachmaninoff no programa.",
+     "horario": "18:00",
+     "tipo": "Música",
+     "local": "Casa da Música, Sala Suggia",
+     "preco": "26 € a 30 €",
+     "url": "https://casadamusica.com/event/a-terceira-de-rachmaninoff/?selected_session=44124",
+     "ligacao": "Bilheteira",
+     "nota": "Registo recuperado do arquivo e página novamente consultada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de lugares; confirmar condições na fonte."
+    }
+   ]
+  }
+ ],
+ "agenda_aviso": "Agenda de arquivo recuperada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de bilhetes. Datas futuras: confirmar horários, preços e lotação nas ligações indicadas. A conversa com Kilos e Filipa Loureiro de 10 de dezembro aparece adiada na programação oficial de Serralves e não é recomendada como evento confirmado.",
+ "linkedin_abertura": "Democratas conquistam o Senado e são apontados à maioria na Câmara",
+ "resumo": "Democratas conquistam o Senado e são apontados à maioria na Câmara. Reposição preparada em 10/12/2026.",
+ "tema_palavras": "Notícias e cultura desta edição"
+}

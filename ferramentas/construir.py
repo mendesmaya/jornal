@@ -96,6 +96,23 @@ addEventListener('afterprint',function(){document.querySelectorAll('details[data
 AVISO_IA = ("Feito com inteligência artificial (Claude), a partir de regras editoriais definidas e supervisionadas pela autora. "
             "Pode conter erros: confirma sempre nas fontes indicadas em cada notícia.")
 AVISO_IA_HTML = f'<p class="aviso-ia"><span aria-hidden="true">🤖</span> {AVISO_IA} <a href="../#correcoes">Correções</a></p>'
+
+
+def aviso_ia_edicao(c):
+    return AVISO_IA.replace('(Claude)', '(' + e(c.get('ia_credito', 'Claude')) + ')')
+
+
+def nota_preparacao(c, en=False):
+    if not c.get('preparada_em'):
+        return ''
+    data = c['preparada_em']
+    if c.get('reposicao'):
+        texto = (f'Restored on {data}: this edition was prepared retrospectively from sources referring to its date. It was not published on the original date. Past events are retained as an archive; retrospective ticket availability was not confirmed.' if en else
+                 f'Reposição preparada em {data}: edição reconstruída a partir de fontes referentes à sua data. Não foi publicada na data original. Os eventos passados ficam como registo de arquivo; não se confirmou retroativamente a disponibilidade de bilhetes.')
+    else:
+        texto = (f'Prepared on {data}. Sources and programme details checked on this date; limitations are identified beside the relevant item.' if en else
+                 f'Preparada em {data}. Fontes e programação consultadas nesta data; as limitações são indicadas junto de cada conteúdo.')
+    return '<p class="game-note reposicao">' + e(texto) + '</p>'
 BOTAO_TEMA = '<button type="button" class="tema" id="tema" aria-pressed="false">Modo escuro</button>'
 
 OG_IMG = URL_SITE + "og-tinta.png"  # mudar o nome do ficheiro obriga o LinkedIn a ir buscar a imagem nova
@@ -578,11 +595,11 @@ def _construir(data, en):
 <div class="top"><span>Edição n.º {e(c.get("numero", ""))} · {dia.day:02d} {mes_curto(dia)} {dia.year}</span><span class="top-dir"><span class="lema">Portugal · Leitura independente</span>{ligacao_lingua(data, en)}{BOTAO_TEMA}</span></div>
 <h1 class="masthead">{titulo_html("../")}</h1>
 <p class="deck">{e(cap(data_pt(data)))} · {total_noticias} notícias e 4 artigos culturais · Agenda Porto · {e(descricao_jogos(jogos))}</p>
-{aviso_en(data) if en else ""}<nav aria-label="Secções"><a href="../">Arquivo</a>{nav_resumo}<a href="#tecnologia"><span class="longo">Tecnologia, IA e Cibersegurança</span><span class="curto">Digital</span></a><a href="#mundo">Mundo</a><a href="#portugal">Portugal</a>{nav_espaco}<a href="#cultura">Cultura</a><a href="#agenda"><span class="longo">Agenda Porto</span><span class="curto">Agenda</span></a><a href="#jogos">Jogos</a></nav>
-{resumo_linha}{briefing}{caixa_correcoes(data)}<span id="manchete"></span>{manchete_html}
+{aviso_en(data) if en and not c.get('ia_so_rodape') else ""}<nav aria-label="Secções"><a href="../">Arquivo</a>{nav_resumo}<a href="#tecnologia"><span class="longo">Tecnologia, IA e Cibersegurança</span><span class="curto">Digital</span></a><a href="#mundo">Mundo</a><a href="#portugal">Portugal</a>{nav_espaco}<a href="#cultura">Cultura</a><a href="#agenda"><span class="longo">Agenda Porto</span><span class="curto">Agenda</span></a><a href="#jogos">Jogos</a></nav>
+{nota_preparacao(c, en)}{resumo_linha}{briefing}{caixa_correcoes(data)}<span id="manchete"></span>{manchete_html}
 {digital}{resto}{cultura}{agenda}{jogos_html}
 <footer><p>Cada notícia indica o estado da informação (facto confirmado, declaração, proposta, previsão ou anúncio), a data e as fontes consultadas. Procuramos confirmação em duas fontes independentes; quando só há uma, isso fica assinalado. Os textos são sínteses originais. As imagens têm autoria e licença identificadas; imagens de arquivo e ilustrativas estão marcadas como tal.</p>
-<p><strong>Sobre este jornal:</strong> {AVISO_IA} Projeto pessoal, sem publicidade e sem fins comerciais. Os erros detetados são corrigidos e registados na <a href="../#correcoes">lista de correções</a>.</p>
+<p><strong>Sobre este jornal:</strong> {aviso_ia_edicao(c)} Projeto pessoal, sem publicidade e sem fins comerciais. Os erros detetados são corrigidos e registados na <a href="../#correcoes">lista de correções</a>.</p>
 <p>Edição publicada em <a href="{URL_SITE}{data}/">{URL_SITE}{data}/</a> · <a href="../">Ver todas as edições</a></p></footer></main>
 <a class="topo" href="#inicio" aria-label="Voltar ao topo">↑</a>
 <script type="application/json" id="dados-jogos">{json.dumps(jogos, ensure_ascii=False)}</script><script>{js}</script><script>{UI_JS}</script></body></html>"""
@@ -733,10 +750,10 @@ def construir_semanal(data, c, jogos, pasta, assets, manifest, en=False):
 <h1 class="masthead">{titulo_html("../")}</h1>
 <p class="kicker">A semana em perspetiva</p>
 <p class="deck">{e(cap(data_pt(data)))} · resumo de {e(dia_curto(inicio))} a {e(dia_curto(ontem))} · {len(D)} notícias da semana · Agenda Porto · Quiz</p>
-{aviso_en(data) if en else ""}<nav aria-label="Secções"><a href="../">Arquivo</a><a href="#resumo"><span class="longo">A semana em 2 minutos</span><span class="curto">Resumo</span></a><a href="#semana"><span class="longo">Notícias da semana</span><span class="curto">Notícias</span></a><a href="#semana-que-vem"><span class="longo">A semana que vem</span><span class="curto">Próxima semana</span></a><a href="#cultura">Cultura</a><a href="#edicoes">Edições</a><a href="#agenda"><span class="longo">Agenda Porto</span><span class="curto">Agenda</span></a><a href="#jogos">Quiz</a></nav>
-{briefing}{caixa_correcoes(data)}{semana}{cultura}{agenda}{jogos_html}
+{aviso_en(data) if en and not c.get('ia_so_rodape') else ""}<nav aria-label="Secções"><a href="../">Arquivo</a><a href="#resumo"><span class="longo">A semana em 2 minutos</span><span class="curto">Resumo</span></a><a href="#semana"><span class="longo">Notícias da semana</span><span class="curto">Notícias</span></a><a href="#semana-que-vem"><span class="longo">A semana que vem</span><span class="curto">Próxima semana</span></a><a href="#cultura">Cultura</a><a href="#edicoes">Edições</a><a href="#agenda"><span class="longo">Agenda Porto</span><span class="curto">Agenda</span></a><a href="#jogos">Quiz</a></nav>
+{nota_preparacao(c, en)}{briefing}{caixa_correcoes(data)}{semana}{cultura}{agenda}{jogos_html}
 <footer><p>Edição de domingo: seleção editorial das notícias mais importantes e com mais cobertura e seguimento ao longo da semana, atualizadas com o que mudou desde então. Não usamos dados de comentários nem de audiências. Cada notícia indica o estado da informação, a data e as fontes consultadas; procuramos confirmação em duas fontes independentes e assinalamos quando só há uma. Os textos são sínteses originais.</p>
-<p><strong>Sobre este jornal:</strong> {AVISO_IA} Projeto pessoal, sem publicidade e sem fins comerciais. Os erros detetados são corrigidos e registados na <a href="../#correcoes">lista de correções</a>.</p>
+<p><strong>Sobre este jornal:</strong> {aviso_ia_edicao(c)} Projeto pessoal, sem publicidade e sem fins comerciais. Os erros detetados são corrigidos e registados na <a href="../#correcoes">lista de correções</a>.</p>
 <p>Edição publicada em <a href="{URL_SITE}{data}/">{URL_SITE}{data}/</a> · <a href="../">Ver todas as edições</a></p></footer></main>
 <a class="topo" href="#inicio" aria-label="Voltar ao topo">↑</a>
 <script type="application/json" id="dados-jogos">{json.dumps(jogos, ensure_ascii=False)}</script><script>{js}</script><script>{UI_JS}</script></body></html>"""

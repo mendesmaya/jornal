@@ -1,0 +1,778 @@
+{
+ "data": "2026-12-05",
+ "numero": "043",
+ "noticias": [
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Chrome prepara fim da confiança em chaves P-256 de autoridades certificadoras",
+   "data": "2026-12-05",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "A Google anunciou que o Chrome deixará de confiar em cadeias de certificados com chaves ECDSA P-256 de autoridades certificadoras a partir de 15 de março de 2027. A alteração pode fazer aparecer avisos de segurança nos sites afetados.",
+    "O ponto decisivo é a chave da autoridade na cadeia, não qualquer certificado de um site que use P-256. A mudança integra a aceleração do trabalho pós-quântico. O anúncio não prova que todas as comunicações protegidas por esta tecnologia já tenham sido quebradas."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+     "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido.",
+    "legenda": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido"
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Autoridades alertam para ataques a falhas já corrigidas em Veeam e OpenEMR",
+   "data": "2026-12-05",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "O centro canadiano de cibersegurança alertou para exploração de duas falhas do Veeam Service Provider Console corrigidas em agosto. O The Hacker News relata também tentativas contra oito vulnerabilidades do OpenEMR, software usado na gestão de informação clínica.",
+    "Os investigadores observaram ataques em sistemas de monitorização. Isso não permite contar automaticamente organizações comprometidas. O caso sublinha o intervalo entre existir uma atualização e ela estar instalada, sobretudo em ferramentas que guardam cópias de segurança ou dados sensíveis."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido.",
+    "legenda": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido"
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Investigadores dizem que aplicação espiã passou seis meses na App Store",
+   "data": "2026-12-05",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "O grupo italiano Osservatorio Nessuno identificou uma aplicação de espionagem chamada UltraMob, apresentada na App Store como MySupport. Segundo a investigação, permaneceu disponível durante cerca de seis meses e visava utilizadores de iPhone em Itália.",
+    "A aplicação já não estava ativa na loja. A atribuição à empresa Robco e a descrição do funcionamento são conclusões dos investigadores, não uma decisão judicial. A presença numa loja oficial não elimina a necessidade de avaliar as permissões e a finalidade de uma aplicação."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+     "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido.",
+    "legenda": "Bastidores de um centro de dados. Imagem ilustrativa; não mostra o ataque referido"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "OpenAI e Anthropic confirmam descobertas matemáticas na origem dos alertas de encriptação",
+   "data": "2026-12-05",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "A OpenAI e a Anthropic afirmaram ter encontrado, separadamente, fragilidades na matemática de alguns sistemas de encriptação ao testar modelos ainda não lançados. As empresas dizem que não há ameaça imediata ao público e que as normas pós-quânticas do NIST não são afetadas.",
+    "Os métodos não foram divulgados. As duas empresas antecipam a migração dos seus sistemas para a primeira metade de 2027. A declaração esclarece quem fez as descobertas, mas não permite concluir que toda a segurança da internet deixou de funcionar."
+   ],
+   "fontes": [
+    {
+     "nome": "OpenAI e Anthropic — Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+    },
+    {
+     "nome": "The Hacker News — OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+     "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Crashtral: Mistral apresenta IA para estudar colisões de automóveis",
+   "data": "2026-12-03",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "A Mistral apresentou o Crashtral, um modelo de física que procura prever a deformação de estruturas de automóveis em colisões frontais. A empresa disponibiliza uma antevisão e anunciou a publicação dos pesos para janeiro de 2027.",
+    "A promessa é explorar alternativas de engenharia mais depressa antes de recorrer a simulações exigentes e protótipos. São resultados e intenções apresentados pelo fabricante. A ferramenta complementa os testes físicos e a validação, sem substituir a certificação de segurança dos veículos."
+   ],
+   "fontes": [
+    {
+     "nome": "Mistral AI — Introducing Mistral Crash Dynamics.",
+     "url": "https://mistral.ai/news/mistral-crash-dynamics/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Muse Charm leva o agente de IA da Meta para um pequeno dispositivo",
+   "data": "2026-12-05",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "A Meta lançou nos Estados Unidos o Muse Charm, um pequeno aparelho portátil para falar com o agente Muse sem abrir uma aplicação no telemóvel. A reportagem do ECO descreve-o como um novo ponto de acesso ao assistente.",
+    "O agente pode planear tarefas e trabalhar com aplicações e páginas na internet. As capacidades anunciadas não demonstram uma autonomia infalível. A notícia também não confirma venda em Portugal: o mercado referido para este lançamento é o norte-americano."
+   ],
+   "fontes": [
+    {
+     "nome": "ECO — O ‘tamagotchi de IA’ da Meta que quer competir com o smartphone",
+     "url": "https://eco.sapo.pt/2026/12/05/o-tamagotchi-de-ia-da-meta-que-quer-competir-com-o-smartphone/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "Aplicação com sensores mostra benefício limitado contra enxaquecas num ensaio",
+   "data": "2026-12-05",
+   "estado": "Estudo; conclusões com limites",
+   "texto": [
+    "Um ensaio norueguês com 279 adultos associou treino por aplicação e sensores a quase um dia de enxaqueca a menos por mês, em média, face ao grupo de comparação, após 12 semanas. O exercício usava sinais do corpo para orientar respiração e relaxamento.",
+    "O estudo foi publicado na Cephalalgia e incidiu em enxaqueca episódica. A diferença média não garante o mesmo efeito em cada pessoa, nem transforma uma aplicação em substituto de acompanhamento clínico. A investigação procura tornar uma técnica existente mais acessível."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Noruega: treino com smartphone pode reduzir dias de enxaqueca",
+     "url": "https://pt.euronews.com/2026/12/05/noruega-treino-com-smartphone-pode-reduzir-dias-de-enxaqueca"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "Hospitais de Roma testam transporte de sangue e órgãos por drone",
+   "data": "2026-12-04",
+   "estado": "Estudo; conclusões com limites",
+   "texto": [
+    "Três voos de demonstração ligaram dois hospitais de Roma com transporte de material médico por drone, segundo a reportagem publicada a 4 de dezembro. O projeto explora ligações aéreas para situações em que o tempo de transporte importa.",
+    "A demonstração não confirma que um serviço regular esteja disponível para todos os hospitais. Autorizações, segurança e capacidade de operação são etapas próprias. O interesse tecnológico está em perceber se estas ligações podem complementar o transporte terrestre em percursos concretos."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Itália: drones transportam pela primeira vez sangue e órgãos entre hospitais de Roma",
+     "url": "https://pt.euronews.com/2026/12/04/italia-drones-transportam-pela-primeira-vez-sangue-e-orgaos-entre-hospitais-de-roma"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Código num monitor. Imagem ilustrativa; não documenta o incidente.",
+    "legenda": "Código num monitor. Imagem ilustrativa; não documenta o incidente"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "UE diz que ataques russos a civis na Ucrânia podem constituir crimes de guerra",
+   "data": "2026-12-05",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "A União Europeia condenou os recentes ataques russos contra zonas residenciais e infraestruturas civis na Ucrânia. O presidente Volodymyr Zelensky referiu pelo menos quatro mortos no ataque da noite de sexta-feira para sábado.",
+    "A UE considera que estes atos podem configurar crimes de guerra. Essa avaliação deve ser distinguida de uma condenação judicial sobre cada ataque. Prosseguem pedidos de reforço da defesa aérea, enquanto as equipas locais respondem aos danos e às vítimas."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — UE diz que recentes ataques russos na Ucrânia podem ser crimes de guerra",
+     "url": "https://pt.euronews.com/2026/12/05/ue-diz-que-recentes-ataques-russos-na-ucrania-podem-ser-crimes-de-guerra"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo.",
+    "legenda": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Incêndio num túnel rodoviário chinês mata pelo menos 26 pessoas",
+   "data": "2026-12-05",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "Um incêndio no túnel de Jikeng, na autoestrada Shenyang-Haikou, matou pelo menos 26 pessoas, segundo as autoridades citadas pela televisão estatal chinesa. Vários veículos ficaram presos no fumo e nas chamas.",
+    "Uma investigação preliminar aponta para um fogo num camião que se propagou à carga. As causas e responsabilidades continuam a ser apuradas. As detenções de condutores no âmbito da investigação não devem ser apresentadas como prova de culpa."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Incêndio em túnel de autoestrada na China mata pelo menos 26 pessoas",
+     "url": "https://pt.euronews.com/2026/12/05/incendio-em-tunel-de-autoestrada-na-china-mata-pelo-menos-26-pessoas"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo.",
+    "legenda": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Mark Carney é escolhido para o Prémio Carlos Magno",
+   "data": "2026-12-05",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "O primeiro-ministro canadiano Mark Carney foi escolhido para receber o Prémio Carlos Magno pelo reforço dos laços com a União Europeia. A distinção reconhece contributos para a cooperação e a unidade europeias.",
+    "A entrega está prevista para maio. O anúncio acompanha a aproximação entre Canadá e UE em áreas como minerais críticos, ajuda à Ucrânia e inteligência artificial. Não equivale à aprovação de uma nova categoria formal de adesão do Canadá ao bloco."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Primeiro-ministro canadiano Mark Carney vai receber Prémio Carlos Magno por reforçar laços com a UE",
+     "url": "https://pt.euronews.com/2026/12/05/primeiro-ministro-canadiano-mark-carney-vai-receber-premio-carlos-magno-por-reforcar-lacos"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo.",
+    "legenda": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Qatar diz que crise em Ormuz atrasa projetos de gás",
+   "data": "2026-12-05",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "O ministro da Energia do Qatar, Saad al-Kaabi, afirmou que as perturbações no estreito de Ormuz causaram perdas e atrasos em projetos de gás natural liquefeito. Equipamentos essenciais ficaram impedidos de chegar ao país.",
+    "O responsável mantém a previsão de entrada do North Field East em operação na primeira metade de 2027. São declarações e calendários do ministro, sujeitos à evolução da crise. O gás liga assim a segurança marítima às receitas e aos investimentos energéticos."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Qatar enfrenta perdas de “milhares de milhões” em 2026, lamenta ministro da Energia",
+     "url": "https://pt.euronews.com/2026/12/05/qatar-enfrenta-perdas-de-milhares-de-milhoes-em-2026-lamenta-ministro-da-energia"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo.",
+    "legenda": "Edifício do Conselho Europeu em Bruxelas. Imagem de arquivo"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Enxurradas em São Miguel deixam casas inundadas e dezenas de desalojados",
+   "data": "2026-12-05",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "A chuva intensa em São Miguel inundou habitações e arrastou viaturas, com particular impacto na Lagoa. A cobertura da RTP ao longo de sábado refere feridos, dezenas de desalojados e operações de socorro em várias localidades.",
+    "Os balanços foram sendo atualizados durante o dia, pelo que não se fixa aqui como definitivo um número provisório. As autoridades pediram que fossem evitadas deslocações desnecessárias. A recuperação das casas e a avaliação dos danos tornam-se os passos seguintes."
+   ],
+   "fontes": [
+    {
+     "nome": "RTP — Mau tempo nos Açores. Mais de 120 ocorrências, 17 feridos e quase uma centena de desalojados",
+     "url": "https://www.rtp.pt/noticias/pais/mau-tempo-causa-destruicao-nos-acores-prolongado-aviso-amarelo-de-chuva-para-sao-miguel-e-santa-maria_e1783539"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "manchete": true,
+   "imagem": {
+    "commons": "Ponta Delgada (vista geral).jpg",
+    "tipo": "arquivo",
+    "alt": "Vista de Ponta Delgada, São Miguel. Fotografia de arquivo; não mostra as enxurradas.",
+    "legenda": "Vista de Ponta Delgada, São Miguel. Fotografia de arquivo; não mostra as enxurradas"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Contabilistas pedem esclarecimento sobre IRS reduzido das rendas",
+   "data": "2026-12-05",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "A bastonária dos Contabilistas Certificados, Paula Franco, entende que o Orçamento para 2027 revoga a taxa de IRS de 10% para novos contratos de rendas moderadas. Pede uma orientação pública da Autoridade Tributária perante interpretações divergentes.",
+    "A posição contrasta com a leitura apresentada pelo Governo. Também fica por esclarecer a proteção de contratos que já beneficiam da taxa. A notícia descreve uma controvérsia jurídica em aberto, sem apresentar uma interpretação profissional como decisão fiscal definitiva."
+   ],
+   "fontes": [
+    {
+     "nome": "jornaldenegocios.pt — Contabilistas entendem que IRS de 10% sobre rendas acaba e pedem esclarecimento ao Fisco",
+     "url": "https://www.jornaldenegocios.pt/economia/financas-publicas/orcamento-do-estado/amp/contabilistas-entendem-que-irs-de-10-sobre-rendas-acaba-e-pedem-esclarecimento-ao-fisco"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento.",
+    "legenda": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Évora terá de abrir novo concurso para a radioterapia",
+   "data": "2026-12-05",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "O hospital de Évora terá de lançar um novo concurso para o serviço de radioterapia, depois de o Tribunal de Contas ter recusado a solução de gestão anteriormente proposta. A atualização foi noticiada pela RTP na manhã de sábado.",
+    "A reportagem refere cerca de 400 doentes obrigados a fazer longas deslocações para tratamento. O novo concurso é uma etapa administrativa; não permite anunciar uma data de reabertura que a fonte consultada não confirma."
+   ],
+   "fontes": [
+    {
+     "nome": "RTP — Hospital de Évora abre concurso para serviço de radioterapia",
+     "url": "https://www.rtp.pt/noticias/pais/hospital-de-evora-abre-concurso-para-servico-de-radioterapia_v1783461"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento.",
+    "legenda": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Monção assinala voluntariado com 60 participantes ativos",
+   "data": "2026-12-05",
+   "estado": "Facto confirmado na fonte consultada",
+   "texto": [
+    "O Banco Local de Voluntariado de Monção assinalou 5 de dezembro com 60 voluntários envolvidos nos programas em curso. Segundo os dados divulgados, perto de metade tem entre 15 e 24 anos.",
+    "As iniciativas abrangem educação, cultura, apoio social e cidadania, juntando diferentes gerações. O número refere-se aos participantes ativos nesse banco local, não a todos os voluntários do concelho. A formação faz parte do trabalho de apoio às equipas."
+   ],
+   "fontes": [
+    {
+     "nome": "altominho.tv — Monção regista 60 voluntários ativos e destaca adesão dos jovens",
+     "url": "https://www.altominho.tv/site/2026/12/05/moncao-regista-60-voluntarios-ativos-e-destaca-adesao-dos-jovens/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento.",
+    "legenda": "Palácio de São Bento, Lisboa. Imagem de arquivo; não mostra o acontecimento"
+   }
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "China anuncia primeira recolha de amostras de um asteroide pela Tianwen-2",
+   "data": "2026-12-05",
+   "estado": "Anúncio; execução por acompanhar",
+   "texto": [
+    "A agência espacial chinesa anunciou que a Tianwen-2 recolheu amostras do asteroide 2016 HO3, também conhecido como Kamoʻoalewa, a 5 de dezembro. É a primeira recolha chinesa num asteroide.",
+    "A quantidade de material não foi confirmada na informação consultada. A agência prevê continuar observações e novas recolhas antes do regresso. A origem do pequeno corpo continua a ser uma pergunta científica; as amostras poderão ajudar a testá-la."
+   ],
+   "fontes": [
+    {
+     "nome": "CNSA — Primeira recolha de amostras da Tianwen-2 (5 dez.)",
+     "url": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c10820726/content.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "NASA Earth America 2002.jpg",
+    "tipo": "ilustrativa",
+    "alt": "A Terra vista do espaço numa composição da NASA de 2002. Ilustração do tema; não mostra os satélites anunciados.",
+    "legenda": "A Terra vista do espaço numa composição da NASA de 2002. Ilustração do tema; não mostra os satélites anunciados"
+   }
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "Fabricante europeu de satélites alerta para dependência da SpaceX",
+   "data": "2026-12-05",
+   "estado": "Relato atribuído à fonte consultada",
+   "texto": [
+    "Grzegorz Brona, responsável pela fabricante polaca Creotech, defendeu maior capacidade europeia de lançamento para evitar que satélites fiquem em terra. A entrevista à Euronews aponta para o peso da SpaceX no acesso europeu à órbita.",
+    "As percentagens e previsões apresentadas são avaliações do executivo, não uma demonstração de que futuros lançamentos serão cancelados. O debate liga autonomia industrial a disponibilidade e preço de transporte espacial, incluindo para constelações de comunicações."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Europa arrisca ficar com satélites por lançar devido à dependência da SpaceX",
+     "url": "https://pt.euronews.com/2026/12/05/europa-arrisca-ficar-com-satelites-por-lancar-devido-a-dependencia-da-spacex"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Síntese original da fonte indicada, consultada em 10 de dezembro de 2026. Não se obteve uma segunda confirmação independente para todos os pormenores."
+   },
+   "imagem": {
+    "commons": "BepiColombo meets Mercury ESA23493072.png",
+    "tipo": "arquivo",
+    "alt": "Mercúrio fotografado pela BepiColombo em 1 de outubro de 2021. Arquivo; não mostra a separação dos orbitadores",
+    "legenda": "Mercúrio fotografado pela BepiColombo em 1 de outubro de 2021. Arquivo; não mostra a separação dos orbitadores"
+   }
+  }
+ ],
+ "cultura": [
+  {
+   "rubrica": "cinema",
+   "titulo": "«The Loneliest Man in Town»: o blues de uma casa ameaçada",
+   "texto": [
+    "Al Cook é um músico de blues que vive rodeado de memórias. A ameaça de demolição da sua casa obriga-o a olhar para o que ainda deseja fazer. Tizza Covi e Rainer Frimmel cruzam a personalidade real do músico com uma construção de ficção, num filme estreado em Portugal em 3 de dezembro.",
+    "As críticas reunidas no Rotten Tomatoes encontram força nessa fronteira entre biografia e narrativa. A Slant destaca a riqueza dos temas; o Hollywood Reporter vê pouco conflito dramático no minimalismo. A proposta parece adequada a quem aprecia presença e observação, menos a quem procura uma intriga com avanços constantes."
+   ],
+   "fontes": [
+    {
+     "nome": "oxigenio.fm — Estreias de Cinema 3 Dezembro",
+     "url": "https://www.oxigenio.fm/estreias-de-cinema-3-dezembro/"
+    },
+    {
+     "nome": "rottentomatoes.com — The Loneliest Man in Town",
+     "url": "https://www.rottentomatoes.com/m/the_loneliest_man_in_town"
+    }
+   ],
+   "nota": "Análise sem spoilers baseada nas críticas identificadas, sem visionamento próprio. A estreia consta das fontes portuguesas; não se confirmou uma sessão em cada sala nesta data. Confirmar a programação do exibidor.",
+   "imagem": {
+    "commons": "35mm cinema projectors.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Projetores de cinema de 35 mm. Imagem ilustrativa; não mostra este filme.",
+    "legenda": "Projetores de cinema de 35 mm. Imagem ilustrativa; não mostra este filme"
+   },
+   "ficha": {
+    "Realização": "Tizza Covi e Rainer Frimmel",
+    "Estreia em Portugal": "3 dezembro 2026"
+   }
+  },
+  {
+   "rubrica": "artista",
+   "titulo": "Edvard Munch: uma paisagem também pode ser uma emoção",
+   "texto": [
+    "O norueguês Edvard Munch, nascido em 1863, trabalhou sentimentos de ansiedade, perda e desejo. «O Grito» não procura apenas descrever uma paisagem: linhas e cores tornam visível uma experiência interior. Existem várias versões da composição.",
+    "Em «Madonna» e no conjunto «O Friso da Vida», o corpo e as relações surgem como temas recorrentes. A obra de Munch atravessa pintura e gravura. Olhar para essas variações ajuda a perceber que uma imagem famosa não esgota um percurso de várias décadas."
+   ],
+   "fontes": [
+    {
+     "nome": "Wikipedia — Edvard Munch",
+     "url": "https://en.wikipedia.org/wiki/Edvard_Munch"
+    }
+   ],
+   "nota": "Texto de enquadramento; fontes consultadas em 10 de dezembro de 2026.",
+   "imagem": {
+    "commons": "Edvard Munch, 1893, The Scream, oil, tempera and pastel on cardboard, 91 x 73 cm, National Gallery of Norway.jpg",
+    "tipo": "obra",
+    "alt": "«O Grito», de Edvard Munch, 1893, na National Gallery da Noruega. Reprodução da obra.",
+    "legenda": "«O Grito», de Edvard Munch, 1893, na National Gallery da Noruega. Reprodução da obra"
+   }
+  },
+  {
+   "rubrica": "sabias",
+   "titulo": "Sabias que um disco de vinil guarda movimento?",
+   "texto": [
+    "A agulha segue as variações de um sulco contínuo. Esse movimento é convertido num sinal elétrico e depois amplificado. O disco não guarda uma sequência de ficheiros: a forma física do sulco participa na reprodução do som.",
+    "Poeira, desgaste e ajustes da leitura podem alterar o resultado. A capa protege, mas não substitui o cuidado com a superfície. A forma visível do objeto recorda que ouvir música também depende de materiais e de mecanismos."
+   ],
+   "fontes": [
+    {
+     "nome": "Wikipedia — Phonograph record",
+     "url": "https://en.wikipedia.org/wiki/Phonograph_record"
+    }
+   ],
+   "nota": "Texto de enquadramento; fontes consultadas em 10 de dezembro de 2026.",
+   "imagem": {
+    "commons": "Vinyl groove macro.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Pormenor de sulcos de um disco de vinil. Imagem ilustrativa.",
+    "legenda": "Pormenor de sulcos de um disco de vinil. Imagem ilustrativa"
+   }
+  },
+  {
+   "rubrica": "movimento",
+   "titulo": "Teatro Viriato: uma casa de criação em Viseu",
+   "texto": [
+    "Reaberto em 1999, o Teatro Viriato é gerido pelo Centro de Artes do Espetáculo de Viseu. Apresenta programação regular e apoia artistas através de coproduções e residências. O edifício é municipal, mas o projeto tem gestão associativa.",
+    "Essa combinação ajuda a compreender a descentralização cultural como trabalho continuado. A relação com o público não termina no espetáculo: inclui descoberta, aprendizagem e discussão. O sítio oficial permite seguir a programação e confirmar cada atividade, sem presumir que o teatro esteja sempre aberto para visitas."
+   ],
+   "fontes": [
+    {
+     "nome": "teatroviriato.com",
+     "url": "https://teatroviriato.com/pt/o-teatro/sobre-nos"
+    }
+   ],
+   "nota": "Texto de enquadramento; fontes consultadas em 10 de dezembro de 2026.",
+   "imagem": {
+    "commons": "Teatro Viriato, Viseu 01.jpg",
+    "tipo": "arquivo",
+    "alt": "Teatro Viriato, Viseu. Fotografia de arquivo.",
+    "legenda": "Teatro Viriato, Viseu. Fotografia de arquivo"
+   }
+  }
+ ],
+ "preparada_em": "2026-12-10",
+ "reposicao": true,
+ "ia_credito": "OpenAI — ChatGPT/Codex",
+ "ia_so_rodape": true,
+ "agenda": [
+  {
+   "dia": "2026-12-05",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal de Serralves",
+     "descricao": "O parque de Serralves enche-se de bancas de design, decoração, acessórios, artigos para crianças, ilustração, produtos gourmet e biológicos e comida de rua, com concertos, teatro e oficinas para famílias.",
+     "horario": "10:00–19:00",
+     "tipo": "Natal / Mercado e família (gratuito)",
+     "local": "Parque de Serralves, Rua D. João de Castro, 210, 4150-417 Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.timeout.pt/porto/pt/coisas-para-fazer/mercado-de-natal-de-serralves",
+     "ligacao": "Time Out Porto",
+     "nota": "Registo recuperado do arquivo e página novamente consultada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de lugares; confirmar condições na fonte."
+    },
+    {
+     "nome": "«Roda-Viva (a Menina e o Círculo)»",
+     "descricao": "Circo, dança, desenho e música contam a história de Carolina, uma colecionadora que tenta apanhar e guardar o que acha mais belo e importante no mundo: os sonhos. Em palco, uma bailarina, uma ilustradora e um músico.",
+     "horario": "11:00",
+     "tipo": "Teatro / Família",
+     "local": "Teatro Carlos Alberto, Rua das Oliveiras, 43, 4050-449 Porto",
+     "preco": "12 €",
+     "url": "https://www.timeout.pt/porto/pt/teatro/roda-viva-a-menina-e-o-circulo",
+     "ligacao": "Time Out Porto",
+     "nota": "Registo recuperado do arquivo e página novamente consultada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de lugares; confirmar condições na fonte."
+    },
+    {
+     "nome": "«A Carrinha», de Eloy Calvo – sessão especial para famílias",
+     "descricao": "Oso, 45 anos, acabado de se divorciar, vive numa carrinha em Barcelona com a filha de seis anos enquanto tenta refazer a vida; um filme entre imagem real e animação, adaptado de uma banda desenhada, sobre a vida nas margens, os laços de família e as segundas oportunidades.",
+     "horario": "15:15",
+     "tipo": "Cinema / Família",
+     "local": "Batalha Centro de Cinema, Praça da Batalha, 47, 4000-101 Porto",
+     "preco": "Por confirmar (sessões para famílias do Batalha: 2,50 €, segundo a página da bilheteira)",
+     "url": "https://www.batalhacentrodecinema.pt/en/program/a-carrinha-1784286974829/",
+     "ligacao": "Batalha Centro de Cinema",
+     "nota": "Registo recuperado do arquivo e página novamente consultada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de lugares; confirmar condições na fonte."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-06",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal de Serralves (e museu gratuito no primeiro domingo do mês)",
+     "descricao": "Segundo dia do mercado no parque de Serralves, com design, decoração, artigos para crianças, produtos gourmet e comida de rua, concertos, teatro e oficinas; sendo o primeiro domingo do mês, também a entrada no Museu de Arte Contemporânea é gratuita.",
+     "horario": "10:00–19:00",
+     "tipo": "Natal / Mercado e exposições (gratuito)",
+     "local": "Parque de Serralves, Rua D. João de Castro, 210, 4150-417 Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.timeout.pt/porto/pt/coisas-para-fazer/mercado-de-natal-de-serralves",
+     "ligacao": "Time Out Porto",
+     "nota": "Registo recuperado do arquivo e página novamente consultada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de lugares; confirmar condições na fonte."
+    },
+    {
+     "nome": "«Um Lugar Desconhecido», pelo Teatro Pé de Vento",
+     "descricao": "Espetáculo para famílias sobre o amor, com um ouriço, um rato e a Lua na Mata dos Medos, pensado para crianças de várias idades, com ou sem necessidades específicas.",
+     "horario": "11:00",
+     "tipo": "Natal / Teatro e família (gratuito)",
+     "local": "Largo do Amor de Perdição (Campo dos Mártires da Pátria), Porto",
+     "preco": "Entrada gratuita",
+     "url": "https://www.agenda-porto.pt/en/evento/0612-um-lugar-desconhecido/",
+     "ligacao": "Agenda Porto",
+     "nota": "Registo recuperado do arquivo e página novamente consultada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de lugares; confirmar condições na fonte."
+    },
+    {
+     "nome": "«Auto da Barca do Inferno», de Gil Vicente, encenação de Marta Pazos",
+     "descricao": "Mortas, as personagens chegam a um cais onde um Anjo e um Diabo decidem quem segue para o Paraíso e quem vai para o Inferno; a peça de Gil Vicente volta ao palco numa versão colorida, entre teatro, dança e artes visuais, em coprodução com o Centro Dramático Galego.",
+     "horario": "16:00",
+     "tipo": "Teatro",
+     "local": "Teatro Nacional São João, Praça da Batalha, 4000-101 Porto",
+     "preco": "7 € a 16,80 € (segundo a Time Out Porto; por confirmar no TNSJ)",
+     "url": "https://www.timeout.pt/porto/pt/teatro/auto-da-barca-do-inferno-1",
+     "ligacao": "Time Out Porto",
+     "nota": "Registo recuperado do arquivo e página novamente consultada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de lugares; confirmar condições na fonte."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-07",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal da Batalha",
+     "descricao": "Artesanato e propostas sazonais.",
+     "horario": "10:00 — fecho por confirmar",
+     "tipo": "Cultura",
+     "local": "Praça da Batalha",
+     "preco": "Entrada gratuita",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Confirmar encerramento e condições meteorológicas."
+    },
+    {
+     "nome": "Mercado de Natal de Serralves",
+     "descricao": "Expositores e atividades no parque.",
+     "horario": "10:00–19:00",
+     "tipo": "Cultura",
+     "local": "Parque de Serralves",
+     "preco": "Entrada gratuita no parque",
+     "url": "https://www.timeout.pt/porto/pt/coisas-para-fazer/mercado-de-natal-de-serralves",
+     "ligacao": "Time Out Porto",
+     "nota": "Programa anunciado para 5 a 8 de dezembro; confirmar atividades e lotação."
+    },
+    {
+     "nome": "Alice Neel",
+     "descricao": "Exposição de pintura e retrato.",
+     "horario": "10:00–18:00",
+     "tipo": "Cultura",
+     "local": "Museu de Serralves",
+     "preco": "Por confirmar",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-alice-neel/",
+     "ligacao": "Serralves",
+     "nota": "Bilhete de acesso ao museu; preço por confirmar. Horário de inverno, sujeito a alteração."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-08",
+   "eventos": [
+    {
+     "nome": "Mercado de Natal da Batalha",
+     "descricao": "Artesanato e propostas sazonais.",
+     "horario": "10:00 — fecho por confirmar",
+     "tipo": "Cultura",
+     "local": "Praça da Batalha",
+     "preco": "Entrada gratuita",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Confirmar encerramento e condições meteorológicas."
+    },
+    {
+     "nome": "Mercado de Natal de Serralves",
+     "descricao": "Expositores e atividades no parque.",
+     "horario": "10:00–19:00",
+     "tipo": "Cultura",
+     "local": "Parque de Serralves",
+     "preco": "Entrada gratuita no parque",
+     "url": "https://www.timeout.pt/porto/pt/coisas-para-fazer/mercado-de-natal-de-serralves",
+     "ligacao": "Time Out Porto",
+     "nota": "Programa anunciado para 5 a 8 de dezembro; confirmar atividades e lotação."
+    },
+    {
+     "nome": "Do pixel à malha",
+     "descricao": "Oficina com máquina de tricotar ligada a imagens digitais.",
+     "horario": "11:00–13:00 + 14:30–16:30",
+     "tipo": "Cultura",
+     "local": "Sir Tile, Rua de Miguel Bombarda, 198/200",
+     "preco": "Gratuito, inscrição obrigatória",
+     "url": "https://www.agenda-porto.pt/evento/do-pixel-a-malha/",
+     "ligacao": "Agenda Porto",
+     "nota": "Maiores de 16 anos; vagas individuais de 30 minutos, limitadas."
+    }
+   ]
+  }
+ ],
+ "agenda_aviso": "Agenda de arquivo recuperada em 10/12/2026. Não se confirmou retroativamente a disponibilidade de bilhetes. Datas futuras: confirmar horários, preços e lotação nas ligações indicadas. A conversa com Kilos e Filipa Loureiro de 10 de dezembro aparece adiada na programação oficial de Serralves e não é recomendada como evento confirmado.",
+ "em_2_minutos": [
+  {
+   "texto": "Enxurradas em São Miguel deixam casas inundadas e dezenas de desalojados",
+   "noticia": 13
+  },
+  {
+   "texto": "Chrome prepara fim da confiança em chaves P-256 de autoridades certificadoras",
+   "noticia": 1
+  },
+  {
+   "texto": "OpenAI e Anthropic confirmam descobertas matemáticas na origem dos alertas de encriptação",
+   "noticia": 4
+  },
+  {
+   "texto": "UE diz que ataques russos a civis na Ucrânia podem constituir crimes de guerra",
+   "noticia": 9
+  },
+  {
+   "texto": "Évora terá de abrir novo concurso para a radioterapia",
+   "noticia": 15
+  },
+  {
+   "texto": "China anuncia primeira recolha de amostras de um asteroide pela Tianwen-2",
+   "noticia": 17
+  }
+ ],
+ "acompanhar": [
+  {
+   "quando": "2026-12-06",
+   "texto": "«Auto da Barca do Inferno», de Gil Vicente, encenação de Marta Pazos — 16:00. Confirmar condições na agenda.",
+   "ancora": "agenda"
+  },
+  {
+   "quando": "2026-12-07",
+   "texto": "Alice Neel — 10:00–18:00. Confirmar condições na agenda.",
+   "ancora": "agenda"
+  },
+  {
+   "quando": "2026-12-08",
+   "texto": "Do pixel à malha — 11:00–13:00 + 14:30–16:30. Confirmar condições na agenda.",
+   "ancora": "agenda"
+  }
+ ],
+ "linkedin_abertura": "Enxurradas em São Miguel deixam casas inundadas e dezenas de desalojados",
+ "resumo": "Enxurradas em São Miguel deixam casas inundadas e dezenas de desalojados. Reposição preparada em 10/12/2026.",
+ "tema_palavras": "Notícias e cultura desta edição"
+}

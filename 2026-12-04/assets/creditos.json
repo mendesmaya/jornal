@@ -1,0 +1,56 @@
+{
+ "img/01-nasa-earth-america-2002.jpg": {
+  "estado": "ok",
+  "autor": "NASA Goddard Space Flight Center Image by Reto Stöckl",
+  "licenca": "Public domain",
+  "origem": "https://commons.wikimedia.org/wiki/File:NASA_Earth_America_2002.jpg"
+ },
+ "img/02-datacenter-server-racks-22370909788.jpg": {
+  "estado": "ok",
+  "autor": "Carl Lender from Sunrise, USA",
+  "licenca": "CC BY 2.0",
+  "origem": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg"
+ },
+ "img/03-lagarde-christine-official-portrait-2011.jpg": {
+  "estado": "ok",
+  "autor": "Français : Fonds monétaire international (identité du photographe non mentionnée)",
+  "licenca": "Public domain",
+  "origem": "https://commons.wikimedia.org/wiki/File:Lagarde,_Christine_(official_portrait_2011).jpg"
+ },
+ "img/04-assembleia-da-rep-blica-portugal-pal-cio-de-s-o-bento-lisboa.jpg": {
+  "estado": "ok",
+  "autor": "Jose Manuel",
+  "licenca": "CC BY-SA 3.0",
+  "origem": "https://commons.wikimedia.org/wiki/File:Assembleia_da_Rep%C3%BAblica_(Portugal)_Pal%C3%A1cio_de_S%C3%A3o_Bento,_Lisboa.JPG"
+ },
+ "img/05-bepicolombo-meets-mercury-esa23493072.png": {
+  "estado": "ok",
+  "autor": "ESA/BepiColombo/MTM",
+  "licenca": "CC BY-SA 3.0 igo",
+  "origem": "https://commons.wikimedia.org/wiki/File:BepiColombo_meets_Mercury_ESA23493072.png"
+ },
+ "img/06-35mm-cinema-projectors.jpg": {
+  "estado": "ok",
+  "autor": "LDGE",
+  "licenca": "CC BY 3.0",
+  "origem": "https://commons.wikimedia.org/wiki/File:35mm_cinema_projectors.jpg"
+ },
+ "img/07-henri-matisse-1913-photograph-by-alvin-langdon-coburn.jpg": {
+  "estado": "ok",
+  "autor": "Alvin Langdon Coburn",
+  "licenca": "Public domain",
+  "origem": "https://commons.wikimedia.org/wiki/File:Henri_Matisse,_1913,_photograph_by_Alvin_Langdon_Coburn.jpg"
+ },
+ "img/08-foley-room-at-the-sound-design-campus.jpg": {
+  "estado": "ok",
+  "autor": "Vancouver Film School",
+  "licenca": "CC BY 2.0",
+  "origem": "https://commons.wikimedia.org/wiki/File:Foley_Room_at_the_Sound_Design_Campus.jpg"
+ },
+ "img/09-turntables-and-mixer.jpg": {
+  "estado": "ok",
+  "autor": "Baskoner",
+  "licenca": "CC BY 3.0",
+  "origem": "https://commons.wikimedia.org/wiki/File:Turntables_and_mixer.jpg"
+ }
+}

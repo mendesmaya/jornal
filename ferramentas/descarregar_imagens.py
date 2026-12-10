@@ -43,7 +43,9 @@ def info_commons(nome):
             return None
         ii = pag["imageinfo"][0]
         md = ii.get("extmetadata", {})
-        autor = limpar(md.get("Artist", {}).get("value", "")) or "Autor não indicado no Commons"
+        autor = (limpar(md.get("Artist", {}).get("value", ""))
+                 or limpar(md.get("Attribution", {}).get("value", ""))
+                 or "Autor não indicado no Commons")
         lic = limpar(md.get("LicenseShortName", {}).get("value", "")) or "Licença não indicada"
         return {"thumb": ii.get("thumburl") or ii.get("url"), "autor": autor[:160], "licenca": lic,
                 "origem": ii.get("descriptionurl", "")}

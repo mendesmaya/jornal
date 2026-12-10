@@ -1,0 +1,778 @@
+{
+ "data": "2026-12-04",
+ "numero": "042",
+ "noticias": [
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "UK announces ransom-payment ban for public services and critical infrastructure",
+   "data": "2026-12-04",
+   "estado": "Proposal; implementation not yet confirmed",
+   "texto": [
+    "The UK government announced plans to prevent hospitals, schools, councils and critical infrastructure operators from paying ransomware gangs, which lock systems or threaten to disclose data.",
+    "The plan also provides for incident-reporting duties. It aims to remove criminal revenue, but the announcement does not mean every obligation is already in force. Implementation and legal deadlines still need to be followed."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+     "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Data-centre equipment. Illustrative image; not the reported attack.",
+    "legenda": "Data-centre equipment. Illustrative image; not the reported attack"
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Zimbra: a password change may not end unauthorised mailbox access",
+   "data": "2026-12-04",
+   "estado": "Report attributed to the consulted source",
+   "texto": [
+    "Rapid7 described a way to retain access to a Zimbra mailbox after its owner changes the password. The issue involves permissions between accounts, according to the report covered by The Hacker News.",
+    "The research includes flaws without public fixes and distinguishes them from version 10.1.22, which addresses other issues. No attacks using these techniques were reported. The specific lesson is that account recovery may require reviewing permissions as well as ending sessions."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+     "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Data-centre equipment. Illustrative image; not the reported attack.",
+    "legenda": "Data-centre equipment. Illustrative image; not the reported attack"
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "GitHub history helps researchers reconstruct an espionage campaign",
+   "data": "2026-12-04",
+   "estado": "Report attributed to the consulted source",
+   "texto": [
+    "Apiiro researchers identified 80,409 espionage commands in the history of repositories used by a campaign known as ShadowCloud. Their analysis points to victims in 23 countries and roughly two years of activity.",
+    "GitHub was used as a command-and-control channel; the report does not describe a breach of GitHub itself. The findings extend research previously published by Kaspersky. Attribution remains the researchers’ assessment."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+     "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Data-centre equipment. Illustrative image; not the reported attack.",
+    "legenda": "Data-centre equipment. Illustrative image; not the reported attack"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Qwen4 arrives with open weights and text, image and video input",
+   "data": "2026-12-04",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "Alibaba’s Qwen4-35B-A3B was made available on Hugging Face under the Apache 2.0 licence. It accepts text, images and video and provides a context window of around one million tokens.",
+    "Open weights let other teams study and run the system, subject to hardware requirements. Availability does not establish equal performance across every task. Promotional comparisons are not repeated here without an equivalent independent assessment."
+   ],
+   "fontes": [
+    {
+     "nome": "Qwen / Hugging Face — Qwen / Qwen4-35B-A3B Like 7.9k Follow Qwen 127k Qwen4-35B-A3B Citation",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+     "nome": "raw.githubusercontent.com",
+     "url": "https://raw.githubusercontent.com/huggingface/blog/main/qwen4.md"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Code on a monitor. Illustrative image; not documentation of the incident.",
+    "legenda": "Code on a monitor. Illustrative image; not documentation of the incident"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Google introduces Pillowfort for creating and editing games with AI",
+   "data": "2026-12-04",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "Google introduced Pillowfort, an experiment for building 2D and 3D games with the Gemini 4 family. Users can begin with an idea or drawings and adjust the result through instructions and annotations on screen.",
+    "The company says games can be shared in a browser or exported as projects. Direct publishing to Playground remains a later addition. This report describes the announced features without assuming they replace every part of game development."
+   ],
+   "fontes": [
+    {
+     "nome": "theverge.com — Google has a new game-making tool for ‘co-creation’ with AI",
+     "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Code on a monitor. Illustrative image; not documentation of the incident.",
+    "legenda": "Code on a monitor. Illustrative image; not documentation of the incident"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Portugal recognises strategic importance of its AI gigafactory bid",
+   "data": "2026-12-04",
+   "estado": "Fact confirmed in the consulted source",
+   "texto": [
+    "Council of Ministers Resolution 234/2026 recognises the strategic importance of Portugal’s bid in the European AI gigafactory competition. The measure was published in the official gazette on 4 December.",
+    "Political recognition does not mean the bid has won or the infrastructure has been built. The competition is run by EuroHPC, the European high-performance computing initiative. The final decision and implementation remain separate stages."
+   ],
+   "fontes": [
+    {
+     "nome": "Diário da República — Resolução do Conselho de Ministros n.º 234/2026",
+     "url": "https://files.diariodarepublica.pt/gratuitos/1s/2026/12/23500.pdf"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Code on a monitor. Illustrative image; not documentation of the incident.",
+    "legenda": "Code on a monitor. Illustrative image; not documentation of the incident"
+   }
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "Nvidia faces further scrutiny after Jensen Huang’s Senate hearing",
+   "data": "2026-12-04",
+   "estado": "Investigation ongoing; no conviction",
+   "texto": [
+    "Nvidia faces pressure to preserve records concerning business linked to Megaspeed after Jensen Huang’s US Senate hearing. Senators are seeking to establish how advanced chips may have reached China.",
+    "The company also faced a deadline to complete its quarterly filing. Document requests and suspicions about chip diversion do not amount to a judicial finding of responsibility against the company or its executives."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Estados Unidos: Nvidia enfrenta novo teste após inquérito duro no Senado",
+     "url": "https://pt.euronews.com/2026/12/04/estados-unidos-nvidia-enfrenta-novo-teste-apos-inquerito-duro-no-senado"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Code on a monitor. Illustrative image; not documentation of the incident.",
+    "legenda": "Code on a monitor. Illustrative image; not documentation of the incident"
+   }
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "Hamburg tests electricity generation from lorry braking",
+   "data": "2026-12-04",
+   "estado": "Study; findings have limitations",
+   "texto": [
+    "An Austrian company is testing a system at Hamburg’s port that turns some of the energy from heavy vehicles braking into electricity. The experiment seeks to capture motion that normally loses energy as heat.",
+    "The report describes a real-world trial, rather than a proven solution for an entire road network. Its value lies in measuring whether frequent braking can produce useful power without disrupting traffic or increasing other costs."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Alemanha: porto de Hamburgo gera eletricidade limpa com travagens de camiões",
+     "url": "https://pt.euronews.com/2026/12/04/alemanha-porto-de-hamburgo-gera-eletricidade-limpa-com-travagens-de-camioes-pesados"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Code on a monitor. Illustrative image; not documentation of the incident.",
+    "legenda": "Code on a monitor. Illustrative image; not documentation of the incident"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "World Economic Forum chooses Lagarde, subject to ethics review",
+   "data": "2026-12-04",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "The World Economic Forum’s board unanimously chose Christine Lagarde to lead the organisation. The appointment is subject to the European Central Bank ethics committee’s assessment, according to the 4 December announcement.",
+    "She is expected to take up the role in March, following her announced ECB departure in February. These are future stages: the choice does not mean she has already left the central bank or begun the new job."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Christine Lagarde eleita presidente do Fórum Económico Mundial",
+     "url": "https://pt.euronews.com/2026/12/04/christine-lagarde-eleita-presidente-do-forum-economico-mundial"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Lagarde, Christine (official portrait 2011).jpg",
+    "tipo": "arquivo",
+    "alt": "Christine Lagarde in an official 2011 portrait. Archive image.",
+    "legenda": "Christine Lagarde in an official 2011 portrait. Archive image"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Eisenkot promises to present a new Israeli government the following week",
+   "data": "2026-12-04",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "Gadi Eisenkot said he intends to present a new Israeli government the following week after rejecting Benjamin Netanyahu’s unity proposal. He is still seeking a broader coalition.",
+    "The announcement is not parliamentary approval of a government. Eisenkot said he could put forward an emergency administration and widen it later, or return to voters if support proves insufficient. Its composition and confidence vote remain unresolved."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Israel: Eisenkot promete formar novo governo na próxima semana sem Netanyahu",
+     "url": "https://pt.euronews.com/2026/12/04/israel-eisenkot-promete-formar-novo-governo-na-proxima-semana-sem-netanyahu"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "European Council building in Brussels. Archive image.",
+    "legenda": "European Council building in Brussels. Archive image"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Guterres calls for aid access as rain and floods hit Gaza",
+   "data": "2026-12-04",
+   "estado": "Report attributed to the consulted source",
+   "texto": [
+    "António Guterres urged Israel to remove obstacles to humanitarian aid in Gaza, where rain and flooding are worsening conditions for displaced families. The UN is seeking tents, water pumps, spare parts and machinery.",
+    "The cited figures put around 1.4 million people in displacement, living in tents or makeshift shelters. The appeal does not establish that the equipment has entered Gaza. The immediate aim is to protect people facing winter without safe housing."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Israel enfrenta pressão da ONU para levantar barreiras à ajuda numa altura em que Gaza enfrenta tempestades",
+     "url": "https://pt.euronews.com/2026/12/04/israel-enfrenta-pressao-da-onu-para-levantar-barreiras-a-ajuda-numa-altura-em-que-gaza-enf"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "European Council building in Brussels. Archive image.",
+    "legenda": "European Council building in Brussels. Archive image"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "González Urrutia returns to Caracas after exile",
+   "data": "2026-12-03",
+   "estado": "Report attributed to the consulted source",
+   "texto": [
+    "Edmundo González Urrutia returned to Caracas on Thursday after more than two years in exile in Spain, according to the report published on 4 December. He entered without being detained and reunited with María Corina Machado.",
+    "Opposition supporters greeted him at the airport. His return is politically significant, but does not by itself resolve Venezuela’s institutional disputes. Meetings and commitments announced for subsequent days require their own confirmation."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Venezuela: González Urrutia regressa a Caracas sem ser detido",
+     "url": "https://pt.euronews.com/2026/12/04/venezuela-gonzalez-urrutia-regressa-a-caracas-sem-ser-detido"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "European Council building in Brussels. Archive image.",
+    "legenda": "European Council building in Brussels. Archive image"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Portugal chooses a financial contribution to the EU solidarity mechanism",
+   "data": "2026-12-04",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "Portugal opted to pay €12.26 million into the EU solidarity mechanism for 2027 instead of relocating 609 refugees and asylum seekers. The decision followed the Home Affairs Council.",
+    "The government cites pressure on the national system. This choice concerns that particular European mechanism; it is not a general ban on seeking protection in Portugal. The figures must be read within that specific scope."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Portugal volta a escolher pagar para não receber refugiados e requerentes de asilo",
+     "url": "https://pt.euronews.com/2026/12/04/portugal-volta-a-escolher-pagar-para-nao-receber-refugiados-e-requerentes-de-asilo"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisbon. Archive image; not the reported event.",
+    "legenda": "Palácio de São Bento, Lisbon. Archive image; not the reported event"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "DECO’s monitored Christmas basket rises almost 11% in a year",
+   "data": "2026-12-04",
+   "estado": "Study; findings have limitations",
+   "texto": [
+    "A basket of 16 Christmas products monitored by DECO PROteste costs €60.22, €5.87 more than a year earlier. Cod is among the items contributing most, according to the analysis cited by Euronews.",
+    "The basket is a comparison tool, rather than a compulsory price for dinner in every shop. The change concerns the monitored products and quantities. Local prices still need checking to understand each household’s actual spending."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Natal mais caro em Portugal: cabaz de 16 produtos já custa mais 11% do que há um ano",
+     "url": "https://pt.euronews.com/2026/12/04/natal-mais-caro-em-portugal-cabaz-de-16-produtos-ja-custa-mais-11-do-que-ha-um-ano"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisbon. Archive image; not the reported event.",
+    "legenda": "Palácio de São Bento, Lisbon. Archive image; not the reported event"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Environment ministry orders an audit of wastewater-sludge management",
+   "data": "2026-12-04",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "Minister Maria da Graça Carvalho ordered an audit of sludge management at wastewater treatment plants. IGAMAOT will examine collection, transport, treatment and final destinations following weaknesses in available capacity.",
+    "The order provides for a plan within 15 days, followed by interim and final reports after approval. The audit seeks to identify risks and responsibilities; it does not establish that crimes occurred or that the whole chain operates unlawfully."
+   ],
+   "fontes": [
+    {
+     "nome": "jornaleconomico.sapo.pt — Ministra do Ambiente manda auditar todo o sistema de gestão de lamas das ETAR",
+     "url": "https://jornaleconomico.sapo.pt/noticias/ministra-do-ambiente-manda-auditar-todo-o-sistema-de-gestao-de-lamas-das-etar/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisbon. Archive image; not the reported event.",
+    "legenda": "Palácio de São Bento, Lisbon. Archive image; not the reported event"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Santa Casa opens temporary accommodation for 12 single-parent families",
+   "data": "2026-12-04",
+   "estado": "Fact confirmed in the consulted source",
+   "texto": [
+    "Santa Casa da Misericórdia de Lisboa opened temporary accommodation for 12 families, intended for mothers bringing up children alone. RTP reported the opening on 4 December.",
+    "The service adds accommodation capacity amid housing difficulties. The consulted report does not specify admission criteria or maximum stays. Those details cannot be inferred from the number of places."
+   ],
+   "fontes": [
+    {
+     "nome": "RTP — Santa Casa de Lisboa inaugura alojamento temporário para 12 famílias",
+     "url": "https://www.rtp.pt/noticias/pais/santa-casa-de-lisboa-inaugura-alojamento-temporario-para-12-familias_v1783392"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisbon. Archive image; not the reported event.",
+    "legenda": "Palácio de São Bento, Lisbon. Archive image; not the reported event"
+   }
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "Portugal and Finland sign a memorandum for four satellites",
+   "data": "2026-12-04",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "Portugal and Finland signed a memorandum to acquire and produce four satellites, with an announced €88 million investment through the SAFE programme. Three are expected to be built in Portugal.",
+    "The memorandum sets out an intention and industrial cooperation; it does not mean the satellites are complete or launched. Production and operational dates remain stages to follow, with relevance to Portugal’s space capabilities."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Portugal e Finlândia assinam acordo de 88 milhões de euros para aquisição e produção de quatro satélites",
+     "url": "https://pt.euronews.com/2026/12/04/portugal-e-finlandia-assinam-acordo-de-88-milhoes-de-euros-para-aquisicao-e-producao-de-qu"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "manchete": true,
+   "imagem": {
+    "commons": "NASA Earth America 2002.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Earth in a 2002 NASA composite. Subject illustration; not the announced satellites.",
+    "legenda": "Earth in a 2002 NASA composite. Subject illustration; not the announced satellites"
+   }
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "BepiColombo prepares to separate its two Mercury orbiters",
+   "data": "2026-12-04",
+   "estado": "Planned operation; subject to change",
+   "texto": [
+    "ESA confirmed that the European MPO and Japanese Mio orbiters are scheduled to separate on the night of 9–10 December. They have travelled together since 2018 and are already orbiting Mercury.",
+    "The manoeuvre requires disconnecting power and data links and safely moving the spacecraft apart. Success confirmation is planned for 10 December. In this 4 December edition, it remains a future operation rather than an achieved result."
+   ],
+   "fontes": [
+    {
+     "nome": "ESA — BepiColombo orbiters to separate on 9–10 December",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "BepiColombo meets Mercury ESA23493072.png",
+    "tipo": "arquivo",
+    "alt": "Mercury photographed by BepiColombo on 1 October 2021. Archive; not the orbiters’ separation",
+    "legenda": "Mercury photographed by BepiColombo on 1 October 2021. Archive; not the orbiters’ separation"
+   }
+  }
+ ],
+ "cultura": [
+  {
+   "rubrica": "cinema",
+   "titulo": "“Yalda”: when justice enters a television studio",
+   "texto": [
+    "A condemned young woman depends on another woman’s forgiveness during a television broadcast. Massoud Bakhshi uses this situation to connect justice, inequality and spectacle. Made in 2019, “Yalda: A Noite do Perdão” appears in Portugal’s 3 December release calendar.",
+    "Screen International highlights the melodrama’s accessibility and pace while warning that it risks simplifying matters of life and death. The television format concentrates tension and exposes the pressure on both women. The critical reservation lies in that concentration: the dramatic mechanism may overshadow social complexity."
+   ],
+   "fontes": [
+    {
+     "nome": "cinevisao.pt",
+     "url": "https://cinevisao.pt/estreias-de-filmes/dezembro-2026/"
+    },
+    {
+     "nome": "screendaily.com — ‘Yalda, A Night For Forgiveness’: Sundance Review",
+     "url": "https://www.screendaily.com/reviews/yalda-a-night-for-forgiveness-sundance-review/5146074.article"
+    }
+   ],
+   "nota": "Spoiler-free analysis based on the identified reviews, without personal viewing. The release is listed by Portuguese sources; a screening at every cinema on this date was not confirmed. Check the exhibitor’s programme.",
+   "imagem": {
+    "commons": "35mm cinema projectors.jpg",
+    "tipo": "ilustrativa",
+    "alt": "35 mm cinema projectors. Illustrative image; not a still from this film.",
+    "legenda": "35 mm cinema projectors. Illustrative image; not a still from this film"
+   },
+   "ficha": {
+    "Director": "Massoud Bakhshi",
+    "Portuguese release": "3 December 2026"
+   }
+  },
+  {
+   "rubrica": "artista",
+   "titulo": "Matisse: colour that builds space",
+   "texto": [
+    "Henri Matisse, born in 1869, helped free colour from naturalistic description. In Fauvism, intense tones and contrasts organise the picture. “The Dance” is one of the best-known works in that search for rhythm and balance.",
+    "Later, painted-paper cut-outs opened another phase. “Icarus”, from the book “Jazz”, shows how a silhouette and a few colours can create tension. Apparent simplicity comes from choices of shape, scale and spacing; it does not mean an absence of work."
+   ],
+   "fontes": [
+    {
+     "nome": "Wikipedia — Henri Matisse",
+     "url": "https://en.wikipedia.org/wiki/Henri_Matisse"
+    }
+   ],
+   "nota": "Background article; sources consulted on 10 December 2026.",
+   "imagem": {
+    "commons": "Henri Matisse, 1913, photograph by Alvin Langdon Coburn.jpg",
+    "tipo": "arquivo",
+    "alt": "Henri Matisse photographed by Alvin Langdon Coburn in 1913. Archive.",
+    "legenda": "Henri Matisse photographed by Alvin Langdon Coburn in 1913. Archive"
+   }
+  },
+  {
+   "rubrica": "sabias",
+   "titulo": "Did you know many film footsteps are recorded afterwards?",
+   "texto": [
+    "Foley recreates sounds of movement and objects in synchronisation with pictures: footsteps, clothing, doors and gestures. Artists watch the scene and build a controlled sound layer. The name recalls sound technician Jack Foley.",
+    "The aim is not always to reproduce the visible object literally. A different material may produce a sound that reads more clearly in the mix. What sounds natural often results from a deliberate, highly precise construction."
+   ],
+   "fontes": [
+    {
+     "nome": "Wikipedia — Foley (sound design)",
+     "url": "https://en.wikipedia.org/wiki/Foley_(filmmaking)"
+    }
+   ],
+   "nota": "Background article; sources consulted on 10 December 2026.",
+   "imagem": {
+    "commons": "Foley Room at the Sound Design Campus.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Foley workroom. Illustrative image of sound-effects production.",
+    "legenda": "Foley workroom. Illustrative image of sound-effects production"
+   }
+  },
+  {
+   "rubrica": "movimento",
+   "titulo": "gnration: music and digital culture in Braga",
+   "texto": [
+    "gnration combines music, visual arts and digital culture in Braga. Its official programme includes concerts, residencies and work investigating technology, images and experience. Digital culture need not be reduced to a collection of devices.",
+    "The project provides a space to observe tools and ideas becoming artistic language. Its agenda already presents early 2027, indicating continued activity. Dates, access arrangements and tickets should be checked on each event’s page."
+   ],
+   "fontes": [
+    {
+     "nome": "gnration.pt",
+     "url": "https://www.gnration.pt/"
+    }
+   ],
+   "nota": "Background article; sources consulted on 10 December 2026.",
+   "imagem": {
+    "commons": "Turntables and mixer.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Turntables and mixer. Illustrative image; not a gnration performance.",
+    "legenda": "Turntables and mixer. Illustrative image; not a gnration performance"
+   }
+  }
+ ],
+ "preparada_em": "2026-12-10",
+ "reposicao": true,
+ "ia_credito": "OpenAI — ChatGPT/Codex",
+ "ia_so_rodape": true,
+ "agenda": [
+  {
+   "dia": "2026-12-04",
+   "eventos": [
+    {
+     "nome": "Planetarium session chosen by the audience",
+     "descricao": "In the late afternoon on weekdays, the Porto Planetarium opens its dome to the general public for a session whose film is chosen by the first visitors to arrive.",
+     "horario": "16:00",
+     "tipo": "Family / Science",
+     "local": "Planetário do Porto – Centro Ciência Viva, Rua das Estrelas, s/n, 4150-762 Porto",
+     "preco": "€6.60 (adult); €4.40 (ages 3–17 and over-65s); €15.40 (family); free up to age 2",
+     "url": "https://www.planetario.up.pt/pt/planear/horarios",
+     "ligacao": "Planetário do Porto",
+     "nota": "Record restored from the archive and page consulted again on 10 December 2026. Past seat availability was not retrospectively confirmed; check arrangements with the source."
+    },
+    {
+     "nome": "ProVocal Ensemble – «Coros pela cidade» (Choirs around the city) at the Christmas Market",
+     "descricao": "A Christmas concert mixing sacred music, works by contemporary composers and seasonal classics, among the stalls of the 9th Batalha Christmas Market.",
+     "horario": "18:00",
+     "tipo": "Christmas / Music (free)",
+     "local": "Praça da Batalha, Porto",
+     "preco": "Free entry",
+     "url": "https://www.agenda-porto.pt/en/evento/0412-coros-pela-cidade/",
+     "ligacao": "Agenda Porto",
+     "nota": "Record restored from the archive and page consulted again on 10 December 2026. Past seat availability was not retrospectively confirmed; check arrangements with the source."
+    },
+    {
+     "nome": "Ali Chahrour: «When I Saw the Sea»",
+     "descricao": "Three women give voice to the many migrant domestic workers in Lebanon and to the Kafala system that binds them, in a show of movement and music that swings between exploitation and freedom, mourning and the celebration of life.",
+     "horario": "19:30",
+     "tipo": "Dance / Theatre",
+     "local": "Teatro Campo Alegre (Auditório), Rua das Estrelas, 4150-762 Porto",
+     "preco": "€9",
+     "url": "https://mail.teatromunicipaldoporto.pt/en/programa/ali-charour-when-i-saw-the-sea-962/",
+     "ligacao": "Teatro Municipal do Porto",
+     "nota": "Record restored from the archive and page consulted again on 10 December 2026. Past seat availability was not retrospectively confirmed; check arrangements with the source."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-05",
+   "eventos": [
+    {
+     "nome": "Serralves Christmas Market",
+     "descricao": "Serralves park fills with stalls selling design, decorations, accessories, children's items, illustration, gourmet and organic products and street food, with concerts, theatre and workshops for families.",
+     "horario": "10:00–19:00",
+     "tipo": "Christmas / Market and family (free)",
+     "local": "Parque de Serralves, Rua D. João de Castro, 210, 4150-417 Porto",
+     "preco": "Free entry",
+     "url": "https://www.timeout.pt/porto/pt/coisas-para-fazer/mercado-de-natal-de-serralves",
+     "ligacao": "Time Out Porto",
+     "nota": "Record restored from the archive and page consulted again on 10 December 2026. Past seat availability was not retrospectively confirmed; check arrangements with the source."
+    },
+    {
+     "nome": "«Roda-Viva (a Menina e o Círculo)» (Merry-Go-Round: the Girl and the Circle)",
+     "descricao": "Circus, dance, drawing and music tell the story of Carolina, a collector who tries to catch and keep what she finds most beautiful and important in the world: dreams. On stage, a dancer, an illustrator and a musician.",
+     "horario": "11:00",
+     "tipo": "Theatre / Family",
+     "local": "Teatro Carlos Alberto, Rua das Oliveiras, 43, 4050-449 Porto",
+     "preco": "€12",
+     "url": "https://www.timeout.pt/porto/pt/teatro/roda-viva-a-menina-e-o-circulo",
+     "ligacao": "Time Out Porto",
+     "nota": "Record restored from the archive and page consulted again on 10 December 2026. Past seat availability was not retrospectively confirmed; check arrangements with the source."
+    },
+    {
+     "nome": "«A Carrinha» (The Van), by Eloy Calvo – special screening for families",
+     "descricao": "Oso, 45 and newly divorced, lives in a van in Barcelona with his six-year-old daughter while he tries to rebuild his life; a film between live action and animation, adapted from a comic book, about life on the margins, family ties and second chances.",
+     "horario": "15:15",
+     "tipo": "Cinema / Family",
+     "local": "Batalha Centro de Cinema, Praça da Batalha, 47, 4000-101 Porto",
+     "preco": "To be confirmed (Batalha's family screenings: €2.50, according to the box office page)",
+     "url": "https://www.batalhacentrodecinema.pt/en/program/a-carrinha-1784286974829/",
+     "ligacao": "Batalha Centro de Cinema",
+     "nota": "Record restored from the archive and page consulted again on 10 December 2026. Past seat availability was not retrospectively confirmed; check arrangements with the source."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-06",
+   "eventos": [
+    {
+     "nome": "Serralves Christmas Market (and free museum entry on the first Sunday of the month)",
+     "descricao": "Second day of the market in Serralves park, with design, decorations, children's items, gourmet products and street food, concerts, theatre and workshops; as it is the first Sunday of the month, entry to the Museum of Contemporary Art is also free.",
+     "horario": "10:00–19:00",
+     "tipo": "Christmas / Market and exhibitions (free)",
+     "local": "Parque de Serralves, Rua D. João de Castro, 210, 4150-417 Porto",
+     "preco": "Free entry",
+     "url": "https://www.timeout.pt/porto/pt/coisas-para-fazer/mercado-de-natal-de-serralves",
+     "ligacao": "Time Out Porto",
+     "nota": "Record restored from the archive and page consulted again on 10 December 2026. Past seat availability was not retrospectively confirmed; check arrangements with the source."
+    },
+    {
+     "nome": "«Um Lugar Desconhecido» (An Unknown Place), by Teatro Pé de Vento",
+     "descricao": "A show for families about love, with a hedgehog, a mouse and the Moon in the Mata dos Medos (Forest of Fears), designed for children of various ages, with or without special needs.",
+     "horario": "11:00",
+     "tipo": "Christmas / Theatre and family (free)",
+     "local": "Largo do Amor de Perdição (Campo dos Mártires da Pátria), Porto",
+     "preco": "Free entry",
+     "url": "https://www.agenda-porto.pt/en/evento/0612-um-lugar-desconhecido/",
+     "ligacao": "Agenda Porto",
+     "nota": "Record restored from the archive and page consulted again on 10 December 2026. Past seat availability was not retrospectively confirmed; check arrangements with the source."
+    },
+    {
+     "nome": "«Auto da Barca do Inferno» (The Boat to Hell), by Gil Vicente, directed by Marta Pazos",
+     "descricao": "Now dead, the characters arrive at a quay where an Angel and a Devil decide who goes on to Paradise and who goes to Hell; Gil Vicente's play returns to the stage in a colourful version, between theatre, dance and visual arts, co-produced with the Centro Dramático Galego (Galician Drama Centre).",
+     "horario": "16:00",
+     "tipo": "Theatre",
+     "local": "Teatro Nacional São João, Praça da Batalha, 4000-101 Porto",
+     "preco": "€7 to €16.80 (according to Time Out Porto; to be confirmed with the TNSJ)",
+     "url": "https://www.timeout.pt/porto/pt/teatro/auto-da-barca-do-inferno-1",
+     "ligacao": "Time Out Porto",
+     "nota": "Record restored from the archive and page consulted again on 10 December 2026. Past seat availability was not retrospectively confirmed; check arrangements with the source."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-07",
+   "eventos": [
+    {
+     "nome": "Batalha Christmas Market",
+     "descricao": "Crafts and seasonal offerings.",
+     "horario": "10:00 — closing time to be confirmed",
+     "tipo": "Culture",
+     "local": "Praça da Batalha",
+     "preco": "Free entry",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Check closing time and weather conditions."
+    },
+    {
+     "nome": "Serralves Christmas Market",
+     "descricao": "Stalls and activities in the park.",
+     "horario": "10:00–19:00",
+     "tipo": "Culture",
+     "local": "Parque de Serralves",
+     "preco": "Free park entry",
+     "url": "https://www.timeout.pt/porto/pt/coisas-para-fazer/mercado-de-natal-de-serralves",
+     "ligacao": "Time Out Porto",
+     "nota": "Programme announced for 5–8 December; check activities and capacity."
+    },
+    {
+     "nome": "Alice Neel",
+     "descricao": "Painting and portrait exhibition.",
+     "horario": "10:00–18:00",
+     "tipo": "Culture",
+     "local": "Museu de Serralves",
+     "preco": "To be confirmed",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-alice-neel/",
+     "ligacao": "Serralves",
+     "nota": "Museum admission ticket; price to be confirmed. Winter opening hours, subject to change."
+    }
+   ]
+  }
+ ],
+ "agenda_aviso": "Archive listings restored on 10 December 2026. Past ticket availability was not retrospectively confirmed. For future dates, check times, prices and capacity using the supplied links. The 10 December Kilos and Filipa Loureiro talk is marked postponed by Serralves and is not recommended as a confirmed event.",
+ "em_2_minutos": [
+  {
+   "texto": "Portugal and Finland sign a memorandum for four satellites",
+   "noticia": 17
+  },
+  {
+   "texto": "UK announces ransom-payment ban for public services and critical infrastructure",
+   "noticia": 1
+  },
+  {
+   "texto": "Qwen4 arrives with open weights and text, image and video input",
+   "noticia": 4
+  },
+  {
+   "texto": "Eisenkot promises to present a new Israeli government the following week",
+   "noticia": 10
+  },
+  {
+   "texto": "Portugal chooses a financial contribution to the EU solidarity mechanism",
+   "noticia": 13
+  },
+  {
+   "texto": "BepiColombo prepares to separate its two Mercury orbiters",
+   "noticia": 18
+  }
+ ],
+ "acompanhar": [
+  {
+   "quando": "2026-12-05",
+   "texto": "«A Carrinha» (The Van), by Eloy Calvo – special screening for families — 15:15. Check arrangements in the events section.",
+   "ancora": "agenda"
+  },
+  {
+   "quando": "2026-12-06",
+   "texto": "«Auto da Barca do Inferno» (The Boat to Hell), by Gil Vicente, directed by Marta Pazos — 16:00. Check arrangements in the events section.",
+   "ancora": "agenda"
+  },
+  {
+   "quando": "2026-12-07",
+   "texto": "Alice Neel — 10:00–18:00. Check arrangements in the events section.",
+   "ancora": "agenda"
+  }
+ ],
+ "linkedin_abertura": "Portugal and Finland sign a memorandum for four satellites",
+ "resumo": "Portugal and Finland sign a memorandum for four satellites. Restored on 10 December 2026.",
+ "tema_palavras": "News and culture from this edition"
+}

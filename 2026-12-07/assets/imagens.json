@@ -1,0 +1,65 @@
+[
+ {
+  "id": 1,
+  "ficheiro": "img/01-tap-a330-200-cs-toe-arp.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tap.a330-200.cs-toe.arp.jpg?width=1000",
+  "commons": "Tap.a330-200.cs-toe.arp.jpg",
+  "reserva": "assets/reserva-portugal.svg"
+ },
+ {
+  "id": 2,
+  "ficheiro": "img/02-datacenter-server-racks-22370909788.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Datacenter_Server_Racks_%2822370909788%29.jpg?width=1000",
+  "commons": "Datacenter Server Racks (22370909788).jpg",
+  "reserva": "assets/reserva-ciberseguranca.svg"
+ },
+ {
+  "id": 3,
+  "ficheiro": "img/03-european-council-building-in-brussels.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/European_council_building_in_Brussels.jpg?width=1000",
+  "commons": "European council building in Brussels.jpg",
+  "reserva": "assets/reserva-mundo.svg"
+ },
+ {
+  "id": 4,
+  "ficheiro": "img/04-assembleia-da-rep-blica-portugal-pal-cio-de-s-o-bento-lisboa.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Assembleia_da_Rep%C3%BAblica_%28Portugal%29_Pal%C3%A1cio_de_S%C3%A3o_Bento%2C_Lisboa.JPG?width=1000",
+  "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+  "reserva": "assets/reserva-portugal.svg"
+ },
+ {
+  "id": 5,
+  "ficheiro": "img/05-milky-way-map-by-gaia-labelled-esa506075.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Milky_Way_map_by_Gaia_%28labelled%29_ESA506075.jpg?width=1000",
+  "commons": "Milky Way map by Gaia (labelled) ESA506075.jpg",
+  "reserva": "assets/reserva-espaco.svg"
+ },
+ {
+  "id": 6,
+  "ficheiro": "img/06-35mm-cinema-projectors.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/35mm_cinema_projectors.jpg?width=1000",
+  "commons": "35mm cinema projectors.jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ },
+ {
+  "id": 7,
+  "ficheiro": "img/07-camille-claudel.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille_Claudel.jpg?width=1000",
+  "commons": "Camille Claudel.jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ },
+ {
+  "id": 8,
+  "ficheiro": "img/08-zoetrope-am-2001-6-1-1.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zoetrope_%28AM_2001.6.1-1%29.jpg?width=1000",
+  "commons": "Zoetrope (AM 2001.6.1-1).jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ },
+ {
+  "id": 9,
+  "ficheiro": "img/09-photobooks-by-jason-eskenazi.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Photobooks_by_Jason_Eskenazi.jpg?width=1000",
+  "commons": "Photobooks by Jason Eskenazi.jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ }
+]

@@ -1,0 +1,778 @@
+{
+ "data": "2026-12-07",
+ "numero": "045",
+ "noticias": [
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Microsoft confirms exploitation of an Exchange webmail flaw",
+   "data": "2026-12-07",
+   "estado": "Report attributed to the consulted source",
+   "texto": [
+    "Microsoft confirmed attacks on a flaw in Outlook Web Access for on-premises Exchange. A specially prepared email can run code in the reader’s session under interaction conditions. Exchange Online is unaffected.",
+    "The company re-enabled a temporary mitigation and had not announced a permanent fix in that day’s information. Code running in a user’s browser must be distinguished from directly taking over the server."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+     "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Data-centre equipment. Illustrative image; not the reported attack.",
+    "legenda": "Data-centre equipment. Illustrative image; not the reported attack"
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "TeamViewer releases fixes for a maximum-severity flaw",
+   "data": "2026-12-07",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "TeamViewer released updates for a vulnerability chain that could allow code execution over a network. CVE-2026-125690 received a maximum severity rating of 10 out of 10.",
+    "The vendor said it had no evidence of exploitation and withheld technical details to give customers time to update. Potential severity must not be confused with confirmation that every affected device has been attacked."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+     "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Data-centre equipment. Illustrative image; not the reported attack.",
+    "legenda": "Data-centre equipment. Illustrative image; not the reported attack"
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Apereo CAS attacks exposed authentication secrets, CrowdStrike says",
+   "data": "2026-12-07",
+   "estado": "Report attributed to the consulted source",
+   "texto": [
+    "CrowdStrike described three October intrusions into Apereo CAS systems used for signing into multiple services. In one case, attackers stole about 9,000 secrets used to generate multi-factor authentication codes.",
+    "Researchers assess that AI assisted the attacks with human intervention. Initial entry was not directly observed. The distinction matters: the report does not prove a fully autonomous operation or attribute the campaign to a known group."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+     "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Data-centre equipment. Illustrative image; not the reported attack.",
+    "legenda": "Data-centre equipment. Illustrative image; not the reported attack"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Meta’s Muse agent reaches Europe, including Portugal",
+   "data": "2026-12-07",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "Meta announced that its Muse agent is available in Europe, including Portugal. The system turns requests into multi-step plans and can work with email, calendars and websites.",
+    "According to the company’s description, important actions such as sending messages or making purchases require permission. Announced availability is not an independent reliability test. User-granted access continues to define the scope of its tasks."
+   ],
+   "fontes": [
+    {
+     "nome": "ECO — Meta lança agente de IA Muse na Europa, incluindo Portugal",
+     "url": "https://eco.sapo.pt/2026/12/07/meta-lanca-agente-de-ia-muse-na-europa-incluindo-portugal/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Code on a monitor. Illustrative image; not documentation of the incident.",
+    "legenda": "Code on a monitor. Illustrative image; not documentation of the incident"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "ByteDance acknowledges an AI gap and stresses its own research",
+   "data": "2026-12-07",
+   "estado": "Report attributed to the consulted source",
+   "texto": [
+    "TikTok owner ByteDance acknowledged a considerable gap with leading AI laboratories. Zhu Wenjia, responsible for model post-training, defended independent research in a speech released by the company.",
+    "This is the executive’s assessment, not a universal performance ranking. He highlighted difficulties involving data, computing resources and experience. Developing internal capabilities aims to reduce dependencies but retains technical and commercial risks."
+   ],
+   "fontes": [
+    {
+     "nome": "ECO — Dona do TikTok admite atraso na corrida à IA e aposta em investigação própria",
+     "url": "https://eco.sapo.pt/2026/12/07/dona-do-tiktok-admite-atraso-na-corrida-a-ia-e-aposta-em-investigacao-propria/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Code on a monitor. Illustrative image; not documentation of the incident.",
+    "legenda": "Code on a monitor. Illustrative image; not documentation of the incident"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Guterres warns of a gap between technology and biological-weapons controls",
+   "data": "2026-12-07",
+   "estado": "Report attributed to the consulted source",
+   "texto": [
+    "António Guterres called for stronger controls over advances in biotechnology and AI at a Geneva meeting on biological weapons. The UN secretary-general said institutional capacity is not keeping pace with technology.",
+    "The warning concerns risks and governance needs, rather than confirmation of a new attack. Discussions include incident reporting and assessments of the most powerful systems. These oversight proposals still depend on decisions and international cooperation."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — ONU reforça alertas sobre IA e risco de armas biológicas",
+     "url": "https://pt.euronews.com/2026/12/07/onu-reforca-alertas-sobre-ia-e-risco-de-armas-biologicas"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Code on a monitor. Illustrative image; not documentation of the incident.",
+    "legenda": "Code on a monitor. Illustrative image; not documentation of the incident"
+   }
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "DayOne announces an Abrantes data-centre campus for 2029",
+   "data": "2026-12-07",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "DayOne announced a planned €5 billion investment in a campus at Pego, Abrantes. The project is presented in three phases over roughly 82 hectares, with operations expected to begin from 2029.",
+    "The company projects 450 direct jobs and a maximum capacity of 440 megawatts. These are announced targets, not achieved results. Permits, power and construction remain necessary to turn the municipal agreement into operating infrastructure."
+   ],
+   "fontes": [
+    {
+     "nome": "ECO — Empresa de Singapura vai investir cinco mil milhões em centro de dados em Abrantes",
+     "url": "https://eco.sapo.pt/2026/12/07/empresa-de-singapura-vai-investir-cinco-mil-milhoes-em-centro-de-dados-em-abrantes/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Code on a monitor. Illustrative image; not documentation of the incident.",
+    "legenda": "Code on a monitor. Illustrative image; not documentation of the incident"
+   }
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "Tesla and SpaceX merger talks end without a deal",
+   "data": "2026-12-07",
+   "estado": "Report attributed to the consulted source",
+   "texto": [
+    "Tesla and SpaceX ended talks on a possible merger without agreeing terms, including company valuations, according to Reuters as reported by ECO. The groups had formed committees to examine the transaction.",
+    "The end of the talks does not end every partnership between the businesses. A corporate merger is distinct from shared projects, as vehicles, energy, robotics and computing bring previously more separate activities closer together."
+   ],
+   "fontes": [
+    {
+     "nome": "ECO — Tesla e SpaceX falham acordo de fusão. Seria um dos maiores negócios de sempre",
+     "url": "https://eco.sapo.pt/2026/12/07/tesla-e-spacex-falham-acordo-de-fusao-seria-um-dos-maiores-negocios-de-sempre/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Code on a monitor. Illustrative image; not documentation of the incident.",
+    "legenda": "Code on a monitor. Illustrative image; not documentation of the incident"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Metsola seeks a third term as European Parliament president",
+   "data": "2026-12-07",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "Roberta Metsola submitted her candidacy for a third term as European Parliament president to the European People’s Party. The vote is scheduled for 19 January.",
+    "She needs support to secure a majority of votes cast. Talks among conservatives, socialists and liberals remain important, particularly amid disagreements over alliances further right. Encouraging discussions are not a guaranteed re-election."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Roberta Metsola candidata-se a terceiro mandato: tensões entre PPE, socialistas e liberais complicam eleição",
+     "url": "https://pt.euronews.com/2026/12/07/metsola-procura-terceiro-mandato-tensoes-entre-ppe-socialistas-e-liberais-complicam-eleica"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "European Council building in Brussels. Archive image.",
+    "legenda": "European Council building in Brussels. Archive image"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "UK announces a new Storm Shadow package for Ukraine",
+   "data": "2026-12-07",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "British Prime Minister Andy Burnham announced a further supply of Storm Shadow missiles to Ukraine. Deliveries are expected to begin the following month, according to the London announcement.",
+    "Volodymyr Zelensky welcomed the support and also discussed winter assistance and sanctions. The announcement does not confirm that equipment has already been delivered. Military developments and civilian protection require continued, separate scrutiny."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Reino Unido vai fornecer à Ucrânia novo pacote de mísseis Storm Shadow",
+     "url": "https://pt.euronews.com/2026/12/07/reino-unido-vai-fornecer-a-ucrania-novo-pacote-de-misseis-storm-shadow"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "European Council building in Brussels. Archive image.",
+    "legenda": "European Council building in Brussels. Archive image"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "UN seeks funding to assist 148 million people in 2027",
+   "data": "2026-12-07",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "The United Nations launched an appeal for about €34 billion in humanitarian assistance for 2027. The plan aims to reach 148 million people in especially severe circumstances.",
+    "The organisation estimates needs beyond those the plan can cover. An appeal is a funding target, not money already received. Resource gaps, access restrictions and insecurity constrain the help that reaches communities."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — ONU pede 34 mil milhões de euros para ajuda humanitária em 2027 a 148 milhões de pessoas",
+     "url": "https://pt.euronews.com/2026/12/07/onu-pede-34-mil-milhoes-de-euros-para-ajuda-humanitaria-em-2027-a-148-milhoes-de-pessoas"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "European Council building in Brussels. Archive image.",
+    "legenda": "European Council building in Brussels. Archive image"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Cuba receives 36 tonnes of medical aid from the EU and UN",
+   "data": "2026-12-07",
+   "estado": "Report attributed to the consulted source",
+   "texto": [
+    "A shipment of 36 tonnes of medical aid reached Cuba through an operation involving the European Union and the UN Population Fund. It includes medicines and basic healthcare supplies.",
+    "The delivery responds to shortages in a system under economic and energy pressure. One shipment does not resolve every need, but can support specific services, including maternal and reproductive healthcare."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Cuba recebe 36 toneladas de ajuda da UE e da ONU perante escassez de medicamentos e material sanitário",
+     "url": "https://pt.euronews.com/2026/12/07/cuba-recebe-36-toneladas-de-ajuda-da-ue-e-da-onu-perante-escassez-de-medicamentos-e-materi"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "European Council building in Brussels. Archive image.",
+    "legenda": "European Council building in Brussels. Archive image"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Government argues for a full TAP sale following Lufthansa’s proposal",
+   "data": "2026-12-07",
+   "estado": "Proposal; implementation not yet confirmed",
+   "texto": [
+    "Secretary of State Hugo Espírito Santo argued for bringing forward full TAP privatisation, citing a €2.552 billion Lufthansa proposal. Opposition parties are seeking explanations for the timetable change.",
+    "The amount is a proposal, not a completed sale. Political decisions, transaction terms and necessary approvals are separate stages. Workers are urging caution over jobs and territorial connectivity."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Lufthansa propõe 2.552 milhões de euros pela TAP e Governo português defende privatização total imediata",
+     "url": "https://pt.euronews.com/2026/12/07/lufthansa-propoe-2552-milhoes-de-euros-pela-tap-e-governo-portugues-defende-privatizacao-t"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "manchete": true,
+   "imagem": {
+    "commons": "Tap.a330-200.cs-toe.arp.jpg",
+    "tipo": "arquivo",
+    "alt": "TAP Airbus A330 at Heathrow in 2006. Archive; not the current fleet or negotiation.",
+    "legenda": "TAP Airbus A330 at Heathrow in 2006. Archive; not the current fleet or negotiation"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Azores move from rescue to damage assessment and support",
+   "data": "2026-12-07",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "The Azorean government announced support for recovery from São Miguel’s flash floods, including through the regional climate emergency fund. Initial estimates already point to damage worth several million euros.",
+    "Assessments remain provisional and distinguish public infrastructure from private property. Municipalities are seeking rapid help for families while discussing how to reduce future flood risks. An announced support scheme does not confirm that every payment has been made."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Temporal nos Açores deixa prejuízo de vários milhões de euros",
+     "url": "https://pt.euronews.com/2026/12/07/temporal-nos-acores-deixa-prejuizo-de-varios-milhoes-de-euros"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisbon. Archive image; not the reported event.",
+    "legenda": "Palácio de São Bento, Lisbon. Archive image; not the reported event"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Search continues for three Portuguese occupants after aircraft crash off Galicia",
+   "data": "2026-12-07",
+   "estado": "Report attributed to the consulted source",
+   "texto": [
+    "The search resumed off Galicia for three Portuguese occupants of an aircraft. The leisure flight departed from Maia airfield on Sunday, and wreckage was found at sea.",
+    "Portugal’s foreign ministry is following the operation with Spanish authorities. Finding wreckage does not establish the missing people’s fate or the accident’s cause. This edition continues to describe them as missing."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Três portugueses desaparecidos após queda de aeronave na Galiza",
+     "url": "https://pt.euronews.com/2026/12/07/tres-portugueses-desaparecidos-apos-queda-de-aeronave-na-galiza"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisbon. Archive image; not the reported event.",
+    "legenda": "Palácio de São Bento, Lisbon. Archive image; not the reported event"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Parishes and volunteers restore properties to help with housing needs",
+   "data": "2026-12-07",
+   "estado": "Report attributed to the consulted source",
+   "texto": [
+    "Projects presented on the 70×7 programme bring parishes, associations and municipalities together to restore homes and provide affordable rents. Reported examples cover Vila do Conde, Braga, Porto and Lisbon.",
+    "The projects combine accommodation with support for families. They are local responses with limited capacity, rather than an already measured solution to the national problem. They show how existing buildings and networks can address specific needs."
+   ],
+   "fontes": [
+    {
+     "nome": "Diocese de Leiria-Fátima — Paróquias e voluntários respondem à crise da habitação, 7 dezembro",
+     "url": "https://www.leiria-fatima.pt/paroquias-e-voluntarios-mobilizam-se-para-responder-a-crise-da-habitacao/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisbon. Archive image; not the reported event.",
+    "legenda": "Palácio de São Bento, Lisbon. Archive image; not the reported event"
+   }
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "Roman reveals its first images ahead of the science phase",
+   "data": "2026-12-07",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "NASA released seven first views from the Nancy Grace Roman Space Telescope, presented in San Francisco on 7 December. They show star-forming regions and other cosmic fields over wide areas.",
+    "The telescope launched in August. The images demonstrate instruments and observing capacity; they do not themselves answer questions about dark matter or dark energy. Scientific operations and published studies must test the new possibilities."
+   ],
+   "fontes": [
+    {
+     "nome": "NASA — NASA Releases First Images From Nancy Grace Roman Space Telescope",
+     "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Milky Way map by Gaia (labelled) ESA506075.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Milky Way map from the Gaia mission. Subject illustration; not a Roman image.",
+    "legenda": "Milky Way map from the Gaia mission. Subject illustration; not a Roman image"
+   }
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "Hera shows the face of Dimorphos marked by DART’s impact",
+   "data": "2026-12-03",
+   "estado": "Report attributed to the consulted source",
+   "texto": [
+    "An image released by ESA on 3 December shows the large crater left by DART’s collision with Dimorphos. Shadows reveal the rim and an interior feature whose interpretation remains uncertain.",
+    "DART changed the asteroid’s orbit in 2022. Hera is measuring the physical effects to improve planetary-defence knowledge. The image does not indicate an imminent threat to Earth; it examines a planned experiment."
+   ],
+   "fontes": [
+    {
+     "nome": "ESA — Hera’s asteroid shows its crater face (3 dez.)",
+     "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "BepiColombo meets Mercury ESA23493072.png",
+    "tipo": "arquivo",
+    "alt": "Mercury photographed by BepiColombo on 1 October 2021. Archive; not the orbiters’ separation",
+    "legenda": "Mercury photographed by BepiColombo on 1 October 2021. Archive; not the orbiters’ separation"
+   }
+  }
+ ],
+ "cultura": [
+  {
+   "rubrica": "cinema",
+   "titulo": "“Eu Sou Rocky”: the film before the film",
+   "texto": [
+    "Peter Farrelly follows young Sylvester Stallone’s struggle to bring “Rocky” to the screen and play its lead. Anthony Ippolito takes that role in a story about writing, persistence and negotiation. Its Portuguese release is listed for 3 December.",
+    "Folha highlights Ippolito’s performance and the combination of humour and emotion. Scream & Yell values the depiction of filmmaking but finds the romantic relationship less developed. The attraction lies in the process of making cinema; the reservation is the smaller space afforded to some relationships outside that process."
+   ],
+   "fontes": [
+    {
+     "nome": "cinevisao.pt",
+     "url": "https://cinevisao.pt/estreias-de-filmes/dezembro-2026/"
+    },
+    {
+     "nome": "www1.folha.uol.com.br — 'Eu Sou o Rocky' lembra bastidores de filme clássico e emociona",
+     "url": "https://www1.folha.uol.com.br/ilustrada/2026/11/eu-sou-o-rocky-lembra-bastidores-de-filme-classico-e-emociona.shtml"
+    },
+    {
+     "nome": "screamyell.com.br — SCREAM & YELL Crítica: “Eu Sou o Rocky” entrega um olhar aprofundado sobre a criação de um ”filme formador de caráter”",
+     "url": "https://screamyell.com.br/site/2026/11/24/critica-eu-sou-o-rocky-entrega-uma-olhar-aprofundado-sobre-a-criacao-de-filme-formador-de-carater/"
+    }
+   ],
+   "nota": "Spoiler-free analysis based on the identified reviews, without personal viewing. The release is listed by Portuguese sources; a screening at every cinema on this date was not confirmed. Check the exhibitor’s programme.",
+   "imagem": {
+    "commons": "35mm cinema projectors.jpg",
+    "tipo": "ilustrativa",
+    "alt": "35 mm cinema projectors. Illustrative image; not a still from this film.",
+    "legenda": "35 mm cinema projectors. Illustrative image; not a still from this film"
+   },
+   "ficha": {
+    "Director": "Peter Farrelly",
+    "Portuguese release": "3 December 2026"
+   }
+  },
+  {
+   "rubrica": "artista",
+   "titulo": "Camille Claudel: giving sculpture a voice of its own",
+   "texto": [
+    "Camille Claudel developed work centred on gesture, movement and relationships between figures. She worked with Auguste Rodin, but her career deserves to be read through her sculptures’ autonomy. “The Age of Maturity” and “The Waltz” offer ways into that work.",
+    "At the Musée Rodin, Claudel’s sculptures reveal her own investigation of balance and expression. The artists’ biographical closeness cannot replace looking at form. Positions of bodies, spaces between them and surfaces are where the work begins to speak."
+   ],
+   "fontes": [
+    {
+     "nome": "musee-rodin.fr — Camille Claudel",
+     "url": "https://www.musee-rodin.fr/musee/collections/galerie-des-themes/camille-claudel"
+    }
+   ],
+   "nota": "Background article; sources consulted on 10 December 2026.",
+   "imagem": {
+    "commons": "Camille Claudel.jpg",
+    "tipo": "arquivo",
+    "alt": "Portrait of Camille Claudel. Archive photograph.",
+    "legenda": "Portrait of Camille Claudel. Archive photograph"
+   }
+  },
+  {
+   "rubrica": "sabias",
+   "titulo": "Did you know a zoetrope animates drawings without a screen?",
+   "texto": [
+    "A slotted drum rotates around a sequence of pictures. Viewed through the openings, each drawing appears briefly and the sequence can be perceived as movement. The zoetrope was one of the popular optical devices preceding cinema.",
+    "The sequence must loop: the final drawing prepares the return to the first. That short cycle resembles a GIF despite the different materials. The effect depends on spacing between images as well as each drawing."
+   ],
+   "fontes": [
+    {
+     "nome": "Wikipedia — Zoetrope",
+     "url": "https://en.wikipedia.org/wiki/Zoetrope"
+    }
+   ],
+   "nota": "Background article; sources consulted on 10 December 2026.",
+   "imagem": {
+    "commons": "Zoetrope (AM 2001.6.1-1).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Zoetrope from a museum collection. Illustrative image.",
+    "legenda": "Zoetrope from a museum collection. Illustrative image"
+   }
+  },
+  {
+   "rubrica": "movimento",
+   "titulo": "Carpintarias de São Lázaro: from workshop to cultural space",
+   "texto": [
+    "Carpintarias de São Lázaro in Lisbon hosts exhibitions and live programming. The former workplace has become a meeting point for artistic practices. Its official agenda presents João Tabarra’s “It goes without saying” from 24 October to 10 January.",
+    "The proposition connects experiencing a building with discovering contemporary art. Exhibitions open Thursday to Sunday according to the official website; performances have separate schedules. Checking an event avoids confusing regular activity with unrestricted access at any time."
+   ],
+   "fontes": [
+    {
+     "nome": "carpintariasdesaolazaro.pt",
+     "url": "https://www.carpintariasdesaolazaro.pt/"
+    }
+   ],
+   "nota": "Background article; sources consulted on 10 December 2026.",
+   "imagem": {
+    "commons": "Photobooks by Jason Eskenazi.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Photography books. Illustration of publishing and exhibition; not documentation of Carpintarias.",
+    "legenda": "Photography books. Illustration of publishing and exhibition; not documentation of Carpintarias"
+   }
+  }
+ ],
+ "preparada_em": "2026-12-10",
+ "reposicao": true,
+ "ia_credito": "OpenAI — ChatGPT/Codex",
+ "ia_so_rodape": true,
+ "agenda": [
+  {
+   "dia": "2026-12-07",
+   "eventos": [
+    {
+     "nome": "Batalha Christmas Market",
+     "descricao": "Crafts and seasonal offerings.",
+     "horario": "10:00 — closing time to be confirmed",
+     "tipo": "Culture",
+     "local": "Praça da Batalha",
+     "preco": "Free entry",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Check closing time and weather conditions."
+    },
+    {
+     "nome": "Serralves Christmas Market",
+     "descricao": "Stalls and activities in the park.",
+     "horario": "10:00–19:00",
+     "tipo": "Culture",
+     "local": "Parque de Serralves",
+     "preco": "Free park entry",
+     "url": "https://www.timeout.pt/porto/pt/coisas-para-fazer/mercado-de-natal-de-serralves",
+     "ligacao": "Time Out Porto",
+     "nota": "Programme announced for 5–8 December; check activities and capacity."
+    },
+    {
+     "nome": "Alice Neel",
+     "descricao": "Painting and portrait exhibition.",
+     "horario": "10:00–18:00",
+     "tipo": "Culture",
+     "local": "Museu de Serralves",
+     "preco": "To be confirmed",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-alice-neel/",
+     "ligacao": "Serralves",
+     "nota": "Museum admission ticket; price to be confirmed. Winter opening hours, subject to change."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-08",
+   "eventos": [
+    {
+     "nome": "Batalha Christmas Market",
+     "descricao": "Crafts and seasonal offerings.",
+     "horario": "10:00 — closing time to be confirmed",
+     "tipo": "Culture",
+     "local": "Praça da Batalha",
+     "preco": "Free entry",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Check closing time and weather conditions."
+    },
+    {
+     "nome": "Serralves Christmas Market",
+     "descricao": "Stalls and activities in the park.",
+     "horario": "10:00–19:00",
+     "tipo": "Culture",
+     "local": "Parque de Serralves",
+     "preco": "Free park entry",
+     "url": "https://www.timeout.pt/porto/pt/coisas-para-fazer/mercado-de-natal-de-serralves",
+     "ligacao": "Time Out Porto",
+     "nota": "Programme announced for 5–8 December; check activities and capacity."
+    },
+    {
+     "nome": "Do pixel à malha",
+     "descricao": "Workshop connecting a knitting machine with digital images.",
+     "horario": "11:00–13:00 + 14:30–16:30",
+     "tipo": "Culture",
+     "local": "Sir Tile, Rua de Miguel Bombarda, 198/200",
+     "preco": "Free, registration required",
+     "url": "https://www.agenda-porto.pt/evento/do-pixel-a-malha/",
+     "ligacao": "Agenda Porto",
+     "nota": "Ages 16+; limited individual 30-minute slots."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-09",
+   "eventos": [
+    {
+     "nome": "Batalha Christmas Market",
+     "descricao": "Crafts and seasonal offerings.",
+     "horario": "10:00 — closing time to be confirmed",
+     "tipo": "Culture",
+     "local": "Praça da Batalha",
+     "preco": "Free entry",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Check closing time and weather conditions."
+    },
+    {
+     "nome": "Alice Neel",
+     "descricao": "Painting and portrait exhibition.",
+     "horario": "10:00–18:00",
+     "tipo": "Culture",
+     "local": "Museu de Serralves",
+     "preco": "To be confirmed",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-alice-neel/",
+     "ligacao": "Serralves",
+     "nota": "Museum admission ticket; price to be confirmed. Winter opening hours, subject to change."
+    },
+    {
+     "nome": "Travessia",
+     "descricao": "Artists’ books at the intersection of art and health.",
+     "horario": "10:00–18:00",
+     "tipo": "Culture",
+     "local": "Museu Nacional Soares dos Reis, Rua de Dom Manuel II, 44",
+     "preco": "To be confirmed",
+     "url": "https://www.agenda-porto.pt/evento/mnsr-travessia/",
+     "ligacao": "Agenda Porto",
+     "nota": "Admission price to be confirmed; exhibition announced until 13 December."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-10",
+   "eventos": [
+    {
+     "nome": "Batalha Christmas Market",
+     "descricao": "Crafts and seasonal offerings.",
+     "horario": "10:00 — closing time to be confirmed",
+     "tipo": "Culture",
+     "local": "Praça da Batalha",
+     "preco": "Free entry",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Check closing time and weather conditions."
+    },
+    {
+     "nome": "Alice Neel",
+     "descricao": "Painting and portrait exhibition.",
+     "horario": "10:00–18:00",
+     "tipo": "Culture",
+     "local": "Museu de Serralves",
+     "preco": "To be confirmed",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-alice-neel/",
+     "ligacao": "Serralves",
+     "nota": "Museum admission ticket; price to be confirmed. Winter opening hours, subject to change."
+    },
+    {
+     "nome": "Lee Ufan — Fragmentos do Infinito",
+     "descricao": "Painting and sculpture in dialogue with space.",
+     "horario": "10:00–18:00",
+     "tipo": "Culture",
+     "local": "Casa e Parque de Serralves",
+     "preco": "To be confirmed",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-lee-ufan/",
+     "ligacao": "Serralves",
+     "nota": "Check the ticket and price covering these spaces."
+    }
+   ]
+  }
+ ],
+ "agenda_aviso": "Archive listings restored on 10 December 2026. Past ticket availability was not retrospectively confirmed. For future dates, check times, prices and capacity using the supplied links. The 10 December Kilos and Filipa Loureiro talk is marked postponed by Serralves and is not recommended as a confirmed event.",
+ "em_2_minutos": [
+  {
+   "texto": "Government argues for a full TAP sale following Lufthansa’s proposal",
+   "noticia": 13
+  },
+  {
+   "texto": "Microsoft confirms exploitation of an Exchange webmail flaw",
+   "noticia": 1
+  },
+  {
+   "texto": "Meta’s Muse agent reaches Europe, including Portugal",
+   "noticia": 4
+  },
+  {
+   "texto": "DayOne announces an Abrantes data-centre campus for 2029",
+   "noticia": 7
+  },
+  {
+   "texto": "UN seeks funding to assist 148 million people in 2027",
+   "noticia": 11
+  },
+  {
+   "texto": "Roman reveals its first images ahead of the science phase",
+   "noticia": 17
+  }
+ ],
+ "acompanhar": [
+  {
+   "quando": "2026-12-08",
+   "texto": "Do pixel à malha — 11:00–13:00 + 14:30–16:30. Check arrangements in the events section.",
+   "ancora": "agenda"
+  },
+  {
+   "quando": "2026-12-09",
+   "texto": "Travessia — 10:00–18:00. Check arrangements in the events section.",
+   "ancora": "agenda"
+  },
+  {
+   "quando": "2026-12-10",
+   "texto": "Lee Ufan — Fragmentos do Infinito — 10:00–18:00. Check arrangements in the events section.",
+   "ancora": "agenda"
+  }
+ ],
+ "linkedin_abertura": "Government argues for a full TAP sale following Lufthansa’s proposal",
+ "resumo": "Government argues for a full TAP sale following Lufthansa’s proposal. Restored on 10 December 2026.",
+ "tema_palavras": "News and culture from this edition"
+}

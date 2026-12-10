@@ -1,0 +1,770 @@
+{
+ "data": "2026-12-09",
+ "numero": "047",
+ "noticias": [
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Microsoft closes the year with a major security-fix package",
+   "data": "2026-12-09",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "Microsoft released fixes for 1,329 flaws across its products, according to The Hacker News’s tally. The package includes vulnerabilities already being exploited as well as publicly known issues.",
+    "The total spans different products and does not mean every computer has every flaw. Priority depends on versions, exposure and observed exploitation. Product inventories and official advisories are needed to apply the right updates."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+     "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Data-centre equipment. Illustrative image; not the reported attack.",
+    "legenda": "Data-centre equipment. Illustrative image; not the reported attack"
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Long-standing glibc flaw can allow privilege escalation on Linux",
+   "data": "2026-12-09",
+   "estado": "Report attributed to the consulted source",
+   "texto": [
+    "A flaw in glibc dating from 2000 can allow a local attacker to gain higher privileges. The disclosure identifies fixed packages for distributions including Ubuntu and Debian.",
+    "An attacker must already have machine access and meet specific conditions. This is not an automatic remote breach of every Linux system. Distributions using another library are not affected merely because they share the kernel."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — 26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+     "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Data-centre equipment. Illustrative image; not the reported attack.",
+    "legenda": "Data-centre equipment. Illustrative image; not the reported attack"
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "WordPress plugin notices are abused to create administrator accounts",
+   "data": "2026-12-09",
+   "estado": "Report attributed to the consulted source",
+   "texto": [
+    "Wordfence described an attack on notification feeds used by eight plugins in the ExtendThemes ecosystem. Altered notices can run code in a visitor’s WordPress administration browser and create unauthorised accounts.",
+    "Researchers say plugin source code on WordPress.org was not altered. The incident abuses externally supplied content. That distinction guides investigation: examining only the installed file may not reveal the problem’s origin."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News — Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+     "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Data-centre equipment. Illustrative image; not the reported attack.",
+    "legenda": "Data-centre equipment. Illustrative image; not the reported attack"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Anthropic restricts Claude’s use for discovering new cryptographic attacks",
+   "data": "2026-12-09",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "Anthropic changed Claude’s usage policy to prohibit developing new attacks on widely used cryptography. The safeguards also cover the mathematical problems underpinning those systems’ security.",
+    "The company distinguishes this work from legitimate tasks such as adding encryption or fixing insecure implementations. Filters may block legitimate requests and do not guarantee prevention of every abuse. The measure follows recent warnings about model capabilities."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Anthropic proíbe uso do Claude para quebrar criptografia",
+     "url": "https://pt.euronews.com/2026/12/09/anthropic-proibe-uso-do-claude-para-quebrar-criptografia"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Code on a monitor. Illustrative image; not documentation of the incident.",
+    "legenda": "Code on a monitor. Illustrative image; not documentation of the incident"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "UK regulator investigates Meta’s restrictions on rival WhatsApp AI agents",
+   "data": "2026-12-09",
+   "estado": "Investigation ongoing; no conviction",
+   "texto": [
+    "The UK competition authority opened an investigation into rival AI assistants’ and agents’ access to WhatsApp. The CMA is concerned that Meta’s restrictions may reduce consumer choice.",
+    "Opening proceedings does not prove abuse of dominance. Investigators must assess platform rules, their effects and the company’s position. The case follows the arrival of agents that do more than answer messages."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Reino Unido investiga domínio da IA da Meta no WhatsApp",
+     "url": "https://pt.euronews.com/2026/12/09/reino-unido-investiga-dominio-da-ia-da-meta-no-whatsapp"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Code on a monitor. Illustrative image; not documentation of the incident.",
+    "legenda": "Code on a monitor. Illustrative image; not documentation of the incident"
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Draft EU law would prevent dismissals decided solely by algorithms",
+   "data": "2026-12-09",
+   "estado": "Proposal; implementation not yet confirmed",
+   "texto": [
+    "A European Commission draft would require dismissal decisions to be taken by a person rather than an algorithmic management system. Euronews consulted an advance version of the proposed Quality Jobs Act.",
+    "Presentation is expected on 15 December. The text may change and is not law in force. Proposed measures include challenging systems and restricting data use, aiming to strengthen human responsibility at work."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — União Europeia prepara lei para proibir que trabalhadores sejam despedidos por algoritmos",
+     "url": "https://pt.euronews.com/2026/12/09/uniao-europeia-prepara-lei-para-proibir-que-trabalhadores-sejam-despedidos-por-algoritmos"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Code on a monitor. Illustrative image; not documentation of the incident.",
+    "legenda": "Code on a monitor. Illustrative image; not documentation of the incident"
+   }
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "Spotify announces around 400 job cuts",
+   "data": "2026-12-09",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "Spotify announced a reorganisation involving around 400 job cuts. It proposes closing its Netherlands office and reducing its engineering presence in Germany.",
+    "The announcement does not identify every affected role. The company places the changes within a transformation of streaming, also under pressure from AI-generated music. That explanation does not show that each job is being directly replaced by technology."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Suécia: Spotify corta 400 empregos e propõe fechar escritório nos Países Baixos",
+     "url": "https://pt.euronews.com/2026/12/09/suecia-spotify-corta-400-empregos-e-propoe-fechar-escritorio-nos-paises-baixos"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Code on a monitor. Illustrative image; not documentation of the incident.",
+    "legenda": "Code on a monitor. Illustrative image; not documentation of the incident"
+   }
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "Samsung announces a data-centre cooling acquisition",
+   "data": "2026-12-09",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "Samsung announced the acquisition of US cooling specialist Modexus Solutions for about $14.5 billion. The transaction follows demand for computing and AI infrastructure.",
+    "An announced acquisition must be distinguished from completion and integration. Cooling is central because high-power equipment must dissipate heat reliably. The transaction shows how digital expansion also involves manufacturing and physical engineering."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Coreia do Sul: Samsung vai comprar empresa de arrefecimento dos EUA por 14,5 mil milhões de dólares",
+     "url": "https://pt.euronews.com/2026/12/09/coreia-do-sul-samsung-vai-comprar-empresa-de-arrefecimento-dos-eua-por-145-mil-milhoes-de"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Code on computer monitor (Unsplash).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Code on a monitor. Illustrative image; not documentation of the incident.",
+    "legenda": "Code on a monitor. Illustrative image; not documentation of the incident"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Federal Reserve raises rates to the 4%–4.25% range",
+   "data": "2026-12-09",
+   "estado": "Fact confirmed in the consulted source",
+   "texto": [
+    "The US Federal Reserve raised its benchmark rate by a quarter-point to 4%–4.25%. The unanimous decision came as the central bank continued to highlight inflation concerns.",
+    "Officials’ projections suggest further increases in 2027, but are not irrevocable commitments. Economic developments may alter the path. The decision runs against Donald Trump’s requests for lower rates."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Estados Unidos: Reserva Federal sobe juros e prevê novas subidas em 2027",
+     "url": "https://pt.euronews.com/2026/12/09/estados-unidos-reserva-federal-sobe-juros-e-preve-novas-subidas-em-2027"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "manchete": true,
+   "imagem": {
+    "commons": "Eccles Building (26088200676).jpg",
+    "tipo": "arquivo",
+    "alt": "Federal Reserve Eccles Building, Washington. Archive photograph.",
+    "legenda": "Federal Reserve Eccles Building, Washington. Archive photograph"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Austria approves longer compulsory military service",
+   "data": "2026-12-09",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "Austria’s lower house approved extending compulsory military service from six to nine months. The government links the reform to European security concerns and hybrid threats.",
+    "The change renews debate over military preparedness in a traditionally neutral country. Parliamentary approval must be distinguished from the exact implementation timetable for different intakes, which this summary does not confirm."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Áustria prolonga serviço militar obrigatório em plena guerra Rússia-Ucrânia",
+     "url": "https://pt.euronews.com/2026/12/09/austria-prolonga-servico-militar-obrigatorio-em-plena-guerra-russia-ucrania"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "European Council building in Brussels. Archive image.",
+    "legenda": "European Council building in Brussels. Archive image"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "New Zealand investigators raise concerns over Airbus engine switches",
+   "data": "2026-12-09",
+   "estado": "Report attributed to the consulted source",
+   "texto": [
+    "New Zealand’s accident investigation commission warned about faults involving an Airbus engine-fire switch. Its investigation followed a 2024 incident in which an aircraft landed safely after losing an engine.",
+    "Investigators are seeking wider inspections. The warning does not mean every referenced aircraft has suffered the fault or that a general flight ban exists. Technical assessments and regulators’ instructions determine operational measures."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Nova Zelândia alerta: falhas em interruptores podem desligar motores de milhares de Airbus",
+     "url": "https://pt.euronews.com/2026/12/09/nova-zelandia-alerta-falhas-em-interruptores-podem-desligar-motores-de-milhares-de-airbus"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "European Council building in Brussels. Archive image.",
+    "legenda": "European Council building in Brussels. Archive image"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Uzbekistan prepares to become an International Development Association donor",
+   "data": "2026-12-09",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "Uzbekistan announced that it is expected to become an International Development Association donor in 2028. The World Bank Group institution supports low-income countries with concessional finance.",
+    "The announced transition signals a change of role but does not show that future contributions have already been paid. Development finance depends on commitments turning into resources available for projects."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Uzbequistão prepara estatuto de doador da IDA (9 dez.)",
+     "url": "https://pt.euronews.com/2026/12/09/usbequistao-vai-tornar-se-doador-da-associacao-internacional-de-desenvolvimento-em-2028"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "European council building in Brussels.jpg",
+    "tipo": "arquivo",
+    "alt": "European Council building in Brussels. Archive image.",
+    "legenda": "European Council building in Brussels. Archive image"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Portugal needs around 39,000 new teachers by 2035",
+   "data": "2026-12-09",
+   "estado": "Study; findings have limitations",
+   "texto": [
+    "The National Education Council’s State of Education 2025 report points to a need to recruit around 39,000 teachers by 2035. More than half of teachers are at least 50 years old.",
+    "The projection connects recruitment with ageing and learning quality. It is not a count of vacancies all open today. The report distinguishes progress in school access from the challenges of learning and equity."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Estado da educação: Portugal precisa de contratar quase 4.000 professores por ano",
+     "url": "https://pt.euronews.com/2026/12/09/estado-da-educacao-portugal-precisa-de-contratar-quase-4000-professores-por-ano"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Summer empty classroom, blackboard and flowers on tables, 2023.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Classroom in a 2023 photograph. Illustrative image; not identified as a Portuguese school.",
+    "legenda": "Classroom in a 2023 photograph. Illustrative image; not identified as a Portuguese school"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Chega rejects the budget’s final drafting, while the approved budget remains",
+   "data": "2026-12-09",
+   "estado": "Fact confirmed in the consulted source",
+   "texto": [
+    "Chega rejected the proposed final wording of the 2027 state budget in committee. The text resulting from the votes remains without the parliamentary services’ proposed harmonisation.",
+    "This is not a fresh rejection of the already approved budget. The stage addresses style, organisation and errors without changing legislative decisions. Disagreement over zero VAT continues to affect the route to presidential consideration."
+   ],
+   "fontes": [
+    {
+     "nome": "24noticias.sapo.pt — Chega chumba redação final do OE2027 e obriga Orçamento a seguir sem correções para Belém",
+     "url": "https://24noticias.sapo.pt/economia/artigos/chega-chumba-redacao-final-do-oe2027-e-obriga-orcamento-a-seguir-sem-correcoes-para-belem"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisbon. Archive image; not the reported event.",
+    "legenda": "Palácio de São Bento, Lisbon. Archive image; not the reported event"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "EPAL confirms an attack without impact on water supply or quality",
+   "data": "2026-12-09",
+   "estado": "Report attributed to the consulted source",
+   "texto": [
+    "EPAL confirmed an attack affecting part of its information systems and began gradual recovery. The company says water supply and quality were not put at risk.",
+    "The intrusion’s scope and any compromised data still require confirmation. Online groups’ claims should not be treated as proof. This report distinguishes administrative systems from water-supply operations."
+   ],
+   "fontes": [
+    {
+     "nome": "ECO — Ciberataque à EPAL sem impacto no “abastecimento e qualidade” da água",
+     "url": "https://eco.sapo.pt/2026/12/09/ciberataque-a-epal-sem-impacto-no-abastecimento-e-qualidade-da-agua/"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisbon. Archive image; not the reported event.",
+    "legenda": "Palácio de São Bento, Lisbon. Archive image; not the reported event"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Theatre and Dance Museum prepares to reopen with “Parece Impossível”",
+   "data": "2026-12-09",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "The National Theatre and Dance Museum announces the opening of “Parece Impossível” for 12 December, from 16:00 to 20:00. The exhibition brings collection objects together with other references in five sections.",
+    "It is curated by Daniel Tércio, Sara Barros Leitão and Mariana Viterbo Brandão. The programme examines the incomplete memory of performing arts. On this edition’s date, the opening is still ahead; it is not presented as a visit already made."
+   ],
+   "fontes": [
+    {
+     "nome": "Museu Nacional do Teatro e da Dança — Parece Impossível",
+     "url": "https://www.mntd.pt/programa/parece-impossivel"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Assembleia da República (Portugal) Palácio de São Bento, Lisboa.JPG",
+    "tipo": "arquivo",
+    "alt": "Palácio de São Bento, Lisbon. Archive image; not the reported event.",
+    "legenda": "Palácio de São Bento, Lisbon. Archive image; not the reported event"
+   }
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "Hera performs an autonomous manoeuvre near the asteroids",
+   "data": "2026-12-09",
+   "estado": "Announcement; implementation to be followed",
+   "texto": [
+    "ESA announced that Hera fired its thrusters to change course without direct supervision from ground control. Its autonomous navigation system recognises environmental features to guide the spacecraft.",
+    "Autonomy was demonstrated in a bounded task, not unrestricted control of the whole mission. The experiment seeks more responsive operations near small bodies, where communication delays complicate immediate decisions from Earth."
+   ],
+   "fontes": [
+    {
+     "nome": "ESA — Hera aprende a manobrar autonomamente (9 dez.)",
+     "url": "https://www.esa.int/nl/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "Last image showing all of Dimorphos by DART.png",
+    "tipo": "arquivo",
+    "alt": "Dimorphos seen by DART in 2022. Archive; not the new Hera image.",
+    "legenda": "Dimorphos seen by DART in 2022. Archive; not the new Hera image"
+   }
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "Andøya strengthens the debate on independent European access to orbit",
+   "data": "2026-12-09",
+   "estado": "Report attributed to the consulted source",
+   "texto": [
+    "A Euronews report examines Norway’s Andøya spaceport following Spectrum’s September orbital launch. The location offers a European alternative for particular types of missions.",
+    "The September milestone is not presented as a launch happening today. This 9 December follow-up concerns infrastructure and access autonomy, a theme returning to ESA’s agenda before its Rome ministerial meeting."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews — Noruega: porto espacial de Andøya reforça acesso independente da Europa ao espaço",
+     "url": "https://pt.euronews.com/2026/12/09/noruega-porto-espacial-de-andoya-reforca-acesso-independente-da-europa-ao-espaco"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named source, consulted on 10 December 2026. A second independent confirmation was not obtained for every detail."
+   },
+   "imagem": {
+    "commons": "BepiColombo meets Mercury ESA23493072.png",
+    "tipo": "arquivo",
+    "alt": "Mercury photographed by BepiColombo on 1 October 2021. Archive; not the orbiters’ separation",
+    "legenda": "Mercury photographed by BepiColombo on 1 October 2021. Archive; not the orbiters’ separation"
+   }
+  }
+ ],
+ "cultura": [
+  {
+   "rubrica": "cinema",
+   "titulo": "“Raios e Sombras”: the difficult areas of French memory",
+   "texto": [
+    "Xavier Giannoli follows Jean Luchaire and his daughter Corinne in a drama about occupied France and collaboration. Jean Dujardin and Nastya Golubeva embody a story that seeks to understand moral choices without simplifying them. Diário de Notícias confirms the Portuguese release on 3 December, including a cinema in Arrábida.",
+    "DN’s review praises the performances and the combination of spectacle with historical complexity. A running time exceeding three hours makes a concrete demand on viewers. As an editorial assessment of the proposition, its interest appears to lie in the characters’ ambiguity; that density may also make entry harder for those seeking a brief narrative."
+   ],
+   "fontes": [
+    {
+     "nome": "dn.pt — 'Raios e Sombras'. Memórias e fantasmas da história de França",
+     "url": "https://www.dn.pt/cultura/raios-e-sombras-memrias-e-fantasmasda-histria-de-frana"
+    }
+   ],
+   "nota": "Spoiler-free analysis based on the identified reviews, without personal viewing. The release is listed by Portuguese sources; a screening at every cinema on this date was not confirmed. Check the exhibitor’s programme.",
+   "imagem": {
+    "commons": "35mm cinema projectors.jpg",
+    "tipo": "ilustrativa",
+    "alt": "35 mm cinema projectors. Illustrative image; not a still from this film.",
+    "legenda": "35 mm cinema projectors. Illustrative image; not a still from this film"
+   },
+   "ficha": {
+    "Director": "Xavier Giannoli",
+    "Portuguese release": "3 December 2026"
+   }
+  },
+  {
+   "rubrica": "artista",
+   "titulo": "Frida Kahlo: self-portraiture as a language",
+   "texto": [
+    "Frida Kahlo was born in 1907 in Coyoacán, Mexico. She made self-portraiture a space for exploring identity, the body and personal experience. “The Two Fridas” and “The Broken Column” show symbols and reality coexisting within one image.",
+    "Connections to Mexican culture appear in clothing, objects and visual references. Biography helps us understand the work but does not explain it completely. Each composition also results from choices of colour, framing and the gaze directed towards the viewer."
+   ],
+   "fontes": [
+    {
+     "nome": "Wikipedia — Frida Kahlo",
+     "url": "https://en.wikipedia.org/wiki/Frida_Kahlo"
+    }
+   ],
+   "nota": "Background article; sources consulted on 10 December 2026.",
+   "imagem": {
+    "commons": "Frida Kahlo, by Guillermo Kahlo 3.jpg",
+    "tipo": "arquivo",
+    "alt": "Frida Kahlo photographed by Guillermo Kahlo. Archive image.",
+    "legenda": "Frida Kahlo photographed by Guillermo Kahlo. Archive image"
+   }
+  },
+  {
+   "rubrica": "sabias",
+   "titulo": "Did you know risography prints one colour at a time?",
+   "texto": [
+    "A Risograph duplicator pushes ink through a perforated master. In multicolour work, each pass adds a layer. Small registration shifts may become a visual feature rather than a defect to conceal.",
+    "The technique is common in posters, zines and artists’ publications. Preparation requires thinking about overlapping inks because optical mixing changes the result. It is not the same process as laser printing, even when both produce a printed sheet."
+   ],
+   "fontes": [
+    {
+     "nome": "Wikipedia — Risograph",
+     "url": "https://en.wikipedia.org/wiki/Risograph"
+    }
+   ],
+   "nota": "Background article; sources consulted on 10 December 2026.",
+   "imagem": {
+    "commons": "Volcán Press.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Print-workshop image used to illustrate the subject; it does not necessarily show a risograph pass.",
+    "legenda": "Print-workshop image used to illustrate the subject; it does not necessarily show a risograph pass"
+   }
+  },
+  {
+   "rubrica": "movimento",
+   "titulo": "Cultura em Expansão: creating with Porto’s communities",
+   "texto": [
+    "Cultura em Expansão offers free programmes developed with Porto communities. Artists and local organisations work through processes combining creation, listening and participation. Its agenda includes associations, neighbourhood spaces and groups of different ages.",
+    "Listed partners include Viga, Teatro da Palmilha Dentada and Encontro MEXE. Its interest extends beyond moving a stage away from the centre to who participates in making the work. Specific sessions should be checked in the official programme."
+   ],
+   "fontes": [
+    {
+     "nome": "culturaemexpansao.pt",
+     "url": "https://www.culturaemexpansao.pt/"
+    }
+   ],
+   "nota": "Background article; sources consulted on 10 December 2026.",
+   "imagem": {
+    "commons": "Porto Praca D Joao I.JPG",
+    "tipo": "ilustrativa",
+    "alt": "Praça de D. João I, Porto. Illustrative city context; not a programme event.",
+    "legenda": "Praça de D. João I, Porto. Illustrative city context; not a programme event"
+   }
+  }
+ ],
+ "preparada_em": "2026-12-10",
+ "reposicao": true,
+ "ia_credito": "OpenAI — ChatGPT/Codex",
+ "ia_so_rodape": true,
+ "agenda": [
+  {
+   "dia": "2026-12-09",
+   "eventos": [
+    {
+     "nome": "Batalha Christmas Market",
+     "descricao": "Crafts and seasonal offerings.",
+     "horario": "10:00 — closing time to be confirmed",
+     "tipo": "Culture",
+     "local": "Praça da Batalha",
+     "preco": "Free entry",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Check closing time and weather conditions."
+    },
+    {
+     "nome": "Alice Neel",
+     "descricao": "Painting and portrait exhibition.",
+     "horario": "10:00–18:00",
+     "tipo": "Culture",
+     "local": "Museu de Serralves",
+     "preco": "To be confirmed",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-alice-neel/",
+     "ligacao": "Serralves",
+     "nota": "Museum admission ticket; price to be confirmed. Winter opening hours, subject to change."
+    },
+    {
+     "nome": "Travessia",
+     "descricao": "Artists’ books at the intersection of art and health.",
+     "horario": "10:00–18:00",
+     "tipo": "Culture",
+     "local": "Museu Nacional Soares dos Reis, Rua de Dom Manuel II, 44",
+     "preco": "To be confirmed",
+     "url": "https://www.agenda-porto.pt/evento/mnsr-travessia/",
+     "ligacao": "Agenda Porto",
+     "nota": "Admission price to be confirmed; exhibition announced until 13 December."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-10",
+   "eventos": [
+    {
+     "nome": "Batalha Christmas Market",
+     "descricao": "Crafts and seasonal offerings.",
+     "horario": "10:00 — closing time to be confirmed",
+     "tipo": "Culture",
+     "local": "Praça da Batalha",
+     "preco": "Free entry",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Check closing time and weather conditions."
+    },
+    {
+     "nome": "Alice Neel",
+     "descricao": "Painting and portrait exhibition.",
+     "horario": "10:00–18:00",
+     "tipo": "Culture",
+     "local": "Museu de Serralves",
+     "preco": "To be confirmed",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-alice-neel/",
+     "ligacao": "Serralves",
+     "nota": "Museum admission ticket; price to be confirmed. Winter opening hours, subject to change."
+    },
+    {
+     "nome": "Lee Ufan — Fragmentos do Infinito",
+     "descricao": "Painting and sculpture in dialogue with space.",
+     "horario": "10:00–18:00",
+     "tipo": "Culture",
+     "local": "Casa e Parque de Serralves",
+     "preco": "To be confirmed",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-lee-ufan/",
+     "ligacao": "Serralves",
+     "nota": "Check the ticket and price covering these spaces."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-11",
+   "eventos": [
+    {
+     "nome": "Batalha Christmas Market",
+     "descricao": "Crafts and seasonal offerings.",
+     "horario": "10:00 — closing time to be confirmed",
+     "tipo": "Culture",
+     "local": "Praça da Batalha",
+     "preco": "Free entry",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Check closing time and weather conditions."
+    },
+    {
+     "nome": "Quarteirão Aberto",
+     "descricao": "Artistic interventions and a neighbourhood route.",
+     "horario": "To be confirmed",
+     "tipo": "Culture",
+     "local": "Viga Galeria e Atelier, Rua de Oliveira Monteiro, 149",
+     "preco": "Free entry",
+     "url": "https://www.agenda-porto.pt/evento/quarteirao-aberto-1112/",
+     "ligacao": "Agenda Porto",
+     "nota": "Sources give conflicting times; confirm directly with the organiser."
+    },
+    {
+     "nome": "Marbling clay workshop — Nerikomi",
+     "descricao": "Ceramics workshop with Hossceramics.",
+     "horario": "17:00–19:00",
+     "tipo": "Culture",
+     "local": "The Alchemist, Rua Formosa, 325",
+     "preco": "€40",
+     "url": "https://www.agenda-porto.pt/en/evento/oficina-de-argila-marmoreada-nerikomi/",
+     "ligacao": "Agenda Porto",
+     "nota": "Ages 10+. Registration and availability to be confirmed; materials and firing included according to the source."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-12",
+   "eventos": [
+    {
+     "nome": "Batalha Christmas Market",
+     "descricao": "Crafts and seasonal offerings.",
+     "horario": "10:00 — closing time to be confirmed",
+     "tipo": "Culture",
+     "local": "Praça da Batalha",
+     "preco": "Free entry",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Check closing time and weather conditions."
+    },
+    {
+     "nome": "Marbling clay workshop — Nerikomi",
+     "descricao": "Ceramics workshop with Hossceramics.",
+     "horario": "15:00–17:00",
+     "tipo": "Culture",
+     "local": "The Alchemist, Rua Formosa, 325",
+     "preco": "€40",
+     "url": "https://www.agenda-porto.pt/en/evento/oficina-de-argila-marmoreada-nerikomi/",
+     "ligacao": "Agenda Porto",
+     "nota": "Ages 10+. Registration and availability to be confirmed; materials and firing included according to the source."
+    },
+    {
+     "nome": "Espelho Meu, Espelho Teu",
+     "descricao": "Performance-workshop for babies, children and families.",
+     "horario": "15:00 + 17:00",
+     "tipo": "Culture",
+     "local": "O LUGAR da Palmilha Dentada, Travessa das Águas, 125",
+     "preco": "Free entry",
+     "url": "https://www.agenda-porto.pt/evento/espelho-meu-espelho-teu-1212/",
+     "ligacao": "Agenda Porto",
+     "nota": "Check reservations and capacity."
+    }
+   ]
+  }
+ ],
+ "agenda_aviso": "Archive listings restored on 10 December 2026. Past ticket availability was not retrospectively confirmed. For future dates, check times, prices and capacity using the supplied links. The 10 December Kilos and Filipa Loureiro talk is marked postponed by Serralves and is not recommended as a confirmed event.",
+ "em_2_minutos": [
+  {
+   "texto": "Federal Reserve raises rates to the 4%–4.25% range",
+   "noticia": 9
+  },
+  {
+   "texto": "Microsoft closes the year with a major security-fix package",
+   "noticia": 1
+  },
+  {
+   "texto": "Anthropic restricts Claude’s use for discovering new cryptographic attacks",
+   "noticia": 4
+  },
+  {
+   "texto": "Portugal needs around 39,000 new teachers by 2035",
+   "noticia": 13
+  },
+  {
+   "texto": "EPAL confirms an attack without impact on water supply or quality",
+   "noticia": 15
+  },
+  {
+   "texto": "Hera performs an autonomous manoeuvre near the asteroids",
+   "noticia": 17
+  }
+ ],
+ "acompanhar": [
+  {
+   "quando": "2026-12-10",
+   "texto": "Lee Ufan — Fragmentos do Infinito — 10:00–18:00. Check arrangements in the events section.",
+   "ancora": "agenda"
+  },
+  {
+   "quando": "2026-12-11",
+   "texto": "Marbling clay workshop — Nerikomi — 17:00–19:00. Check arrangements in the events section.",
+   "ancora": "agenda"
+  },
+  {
+   "quando": "2026-12-12",
+   "texto": "Espelho Meu, Espelho Teu — 15:00 + 17:00. Check arrangements in the events section.",
+   "ancora": "agenda"
+  }
+ ],
+ "linkedin_abertura": "Federal Reserve raises rates to the 4%–4.25% range",
+ "resumo": "Federal Reserve raises rates to the 4%–4.25% range. Restored on 10 December 2026.",
+ "tema_palavras": "News and culture from this edition"
+}
