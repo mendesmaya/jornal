@@ -1,0 +1,65 @@
+[
+ {
+  "id": 1,
+  "ficheiro": "img/01-summer-empty-classroom-blackboard-and-flowers-on-tables-2023.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Summer_empty_classroom%2C_blackboard_and_flowers_on_tables%2C_2023.jpg?width=1000",
+  "commons": "Summer empty classroom, blackboard and flowers on tables, 2023.jpg",
+  "reserva": "assets/reserva-portugal.svg"
+ },
+ {
+  "id": 2,
+  "ficheiro": "img/02-datacenter-server-racks-22370909788.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Datacenter_Server_Racks_%2822370909788%29.jpg?width=1000",
+  "commons": "Datacenter Server Racks (22370909788).jpg",
+  "reserva": "assets/reserva-ciberseguranca.svg"
+ },
+ {
+  "id": 3,
+  "ficheiro": "img/03-gadi-eisenkot-r-h-3639.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gadi_Eisenkot_%28R_H_3639%29.jpg?width=1000",
+  "commons": "Gadi Eisenkot (R H 3639).jpg",
+  "reserva": "assets/reserva-mundo.svg"
+ },
+ {
+  "id": 4,
+  "ficheiro": "img/04-android-smartphones.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Android_Smartphones.jpg?width=1000",
+  "commons": "Android Smartphones.jpg",
+  "reserva": "assets/reserva-portugal.svg"
+ },
+ {
+  "id": 5,
+  "ficheiro": "img/05-last-image-showing-all-of-dimorphos-by-dart.png",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Last_image_showing_all_of_Dimorphos_by_DART.png?width=1000",
+  "commons": "Last image showing all of Dimorphos by DART.png",
+  "reserva": "assets/reserva-espaco.svg"
+ },
+ {
+  "id": 6,
+  "ficheiro": "img/06-35mm-cinema-projectors.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/35mm_cinema_projectors.jpg?width=1000",
+  "commons": "35mm cinema projectors.jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ },
+ {
+  "id": 7,
+  "ficheiro": "img/07-f-lix-nadar-1820-1910-portraits-hector-berlioz.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix_Nadar_1820-1910_portraits_Hector_Berlioz.jpg?width=1000",
+  "commons": "Félix Nadar 1820-1910 portraits Hector Berlioz.jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ },
+ {
+  "id": 8,
+  "ficheiro": "img/08-puente-de-don-luis-i-oporto-portugal-2019-06-02-dd-29-31-hdr.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Puente_de_Don_Luis_I%2C_Oporto%2C_Portugal%2C_2019-06-02%2C_DD_29-31_HDR.jpg?width=1000",
+  "commons": "Puente de Don Luis I, Oporto, Portugal, 2019-06-02, DD 29-31 HDR.jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ },
+ {
+  "id": 9,
+  "ficheiro": "img/09-photobooks-by-jason-eskenazi.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Photobooks_by_Jason_Eskenazi.jpg?width=1000",
+  "commons": "Photobooks by Jason Eskenazi.jpg",
+  "reserva": "assets/reserva-cultura.svg"
+ }
+]

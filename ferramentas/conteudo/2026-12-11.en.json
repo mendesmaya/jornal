@@ -1,0 +1,703 @@
+{
+ "data": "2026-12-11",
+ "numero": "049",
+ "noticias": [
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "GitHub confirms exposure of enterprise customers’ administrative data",
+   "data": "2026-12-11",
+   "estado": "Report attributed to the source",
+   "texto": [
+    "The investigation into GitHub’s May attack identified around 4,300 stolen internal repositories. Some held information supplied by enterprise customers for support and administration. The company says data hosted in customers’ own repositories and accounts were unaffected.",
+    "Affected customers were notified through security contacts. The distinction matters: exposure occurred in GitHub’s internal systems and does not establish a breach of every public or private project on the platform. The company has not disclosed how many customers were affected."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named sources, consulted on 11 December 2026. Not every detail was confirmed with a second independent source."
+   },
+   "imagem": {
+    "commons": "Datacenter Server Racks (22370909788).jpg",
+    "tipo": "ilustrativa",
+    "alt": "Data-centre equipment. Illustration; not GitHub’s attacked systems",
+    "legenda": "Data-centre equipment. Illustration; not GitHub’s attacked systems"
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Espionage campaign combines SharePoint flaws with persistence on Citrix equipment",
+   "data": "2026-12-11",
+   "estado": "Report attributed to the source",
+   "texto": [
+    "Google and Mandiant researchers link Plume Castle to prolonged intrusions in telecommunications, aerospace and other organisations. The investigation identifies exploitation of a SharePoint flaw about two months before a fix and persistent malicious software on Citrix equipment.",
+    "The described persistence can survive firmware upgrades. Installing a fix remains necessary but may not remove an existing intruder. Attribution to a China-linked espionage operation is the researchers’ assessment rather than judicial identification of the perpetrators."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named sources, consulted on 11 December 2026. Not every detail was confirmed with a second independent source."
+   }
+  },
+  {
+   "seccao": "ciberseguranca",
+   "titulo": "Malicious extension changes transfers while concealing the change from victims",
+   "data": "2026-12-11",
+   "estado": "Report attributed to the source",
+   "texto": [
+    "Cleafy identified WalletLink, a tool using a malicious browser extension to alter payments during banking sessions. The company describes targets across 14 banking applications in Italy and Germany. The screen may keep displaying the details the victim believes they are using.",
+    "The attack requires the extension to be installed and interferes with a session on the bank’s legitimate website. It does not mean every extension or account is compromised. The research shows how manipulating the browser itself can conceal visible signs of fraud."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named sources, consulted on 11 December 2026. Not every detail was confirmed with a second independent source."
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "Sans AI seeks to hinder automated text collection without blocking every method",
+   "data": "2026-12-11",
+   "estado": "Tool announced; effectiveness has limits",
+   "texto": [
+    "Australia’s RMIT University presented Sans AI, a typeface changing the mapping between characters and the text a person sees. It aims to hinder automated copying for AI systems while retaining a readable appearance for people.",
+    "The university acknowledges limits: screenshots and image recognition can bypass the protection. The tool does not guarantee prevention of reuse. It opens a debate about consent and authorship, alongside the need to test accessibility and compatibility before adoption."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews",
+     "url": "https://pt.euronews.com/2026/12/11/australia-universidade-cria-fonte-para-travar-recolha-automatica-de-texto-por-ia"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named sources, consulted on 11 December 2026. Not every detail was confirmed with a second independent source."
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "GitLab’s hidden instructions raise questions about control of AI agents",
+   "data": "2026-12-11",
+   "estado": "Report attributed to the source",
+   "texto": [
+    "GitLab includes instructions for coding agents in task pages inside elements not displayed to users by the browser. According to The Hacker News, one instruction points to an external document the company can update.",
+    "The mechanism was designed to provide context but raises a trust question: text received from a page should not automatically gain authority over an agent. The proposed change was merged into code, although the source does not identify a released version carrying the new wording."
+   ],
+   "fontes": [
+    {
+     "nome": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named sources, consulted on 11 December 2026. Not every detail was confirmed with a second independent source."
+   }
+  },
+  {
+   "seccao": "ia",
+   "titulo": "France and China call for AI to remain under human control",
+   "data": "2026-12-11",
+   "estado": "Political statement",
+   "texto": [
+    "Jean-Noël Barrot said in Beijing that France and China share the goal of keeping artificial intelligence under human control. France’s foreign minister expressed that position in a meeting with Chinese officials.",
+    "The stated convergence is not an implemented international rule. Common assessment, enforcement and accountability mechanisms remain to be established. Nevertheless, the dialogue brings countries with different political systems together around the need for technology to serve people."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews",
+     "url": "https://pt.euronews.com/2026/12/11/franca-e-china-partilham-objetivo-de-manter-ia-sob-controlo-humano"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named sources, consulted on 11 December 2026. Not every detail was confirmed with a second independent source."
+   }
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "Nvidia announces a new supply model to curb chip diversion",
+   "data": "2026-12-10",
+   "estado": "Plan announced",
+   "texto": [
+    "Jensen Huang committed to changing the supply of advanced systems to regional computing-service operators. According to Euronews, Nvidia plans to retain equipment ownership, verify location and require information on end users.",
+    "The plan was presented amid scrutiny of export controls. Announcing a new commercial model does not prove that all diversion has been eliminated. Implementation must be followed through the specific rules and verification results."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews",
+     "url": "https://pt.euronews.com/2026/12/11/eua-chefe-da-nvidia-muda-fornecimento-para-travar-chips-de-ia-a-chegar-a-china"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named sources, consulted on 11 December 2026. Not every detail was confirmed with a second independent source."
+   }
+  },
+  {
+   "seccao": "tecnologia",
+   "titulo": "US lawmakers press Brussels over a proposed digital tax",
+   "data": "2026-12-11",
+   "estado": "Proposal under negotiation",
+   "texto": [
+    "Twenty-seven US Congress members asked António Costa to withdraw a proposed European digital-services tax from the European Union’s future budget. The letter brings together Republicans and Democrats and is dated 9 December.",
+    "The signatories argue that the tax would mainly affect American companies. That is their position rather than a neutral finding about its impact. The measure remains under negotiation; the letter neither removes it nor turns it into a tax already being collected."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews",
+     "url": "https://pt.euronews.com/2026/12/11/estados-unidos-congressistas-pressionam-ue-a-abandonar-taxa-digital-sobre-gigantes-tecnolo"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named sources, consulted on 11 December 2026. Not every detail was confirmed with a second independent source."
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Eisenkot promises change but warns that Israel’s divisions will outlast his inauguration",
+   "data": "2026-12-11",
+   "estado": "Report attributed to the source",
+   "texto": [
+    "Gadi Eisenkot promised a new political direction after becoming Israel’s prime minister. The former military chief acknowledged the country’s divisions and warned that meaningful changes will take time. International leaders welcomed the transition.",
+    "Donald Trump invited the new prime minister to the White House without an announced date. Attention now moves from congratulations to decisions on Gaza, regional security and parliamentary stability. A change of leadership does not itself establish an immediate change on the ground."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews",
+     "url": "https://pt.euronews.com/2026/12/11/eisenkot-promete-novo-capitulo-enquanto-lideres-mundiais-saudam-mudanca"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named sources, consulted on 11 December 2026. Not every detail was confirmed with a second independent source."
+   },
+   "imagem": {
+    "commons": "Gadi Eisenkot (R H 3639).jpg",
+    "tipo": "arquivo",
+    "alt": "Gadi Eisenkot in an archive photograph; not this speech",
+    "legenda": "Gadi Eisenkot in an archive photograph; not this speech"
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Trump announces proposed festive truces while Kyiv’s acceptance remains unconfirmed",
+   "data": "2026-12-11",
+   "estado": "Announcement; acceptance and implementation unconfirmed",
+   "texto": [
+    "Donald Trump said Vladimir Putin had accepted two temporary pauses in the war: 31 December–2 January and 6–8 January. According to Euronews, a Kremlin official confirmed the agreement, but Kyiv had not publicly confirmed its acceptance.",
+    "The US president also announced preparations for an exchange of 3,404 prisoners. These announcements require implementation and verification. The report does not mean a ceasefire is already in force or a release has been completed."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews",
+     "url": "https://pt.euronews.com/2026/12/11/trump-diz-que-putin-aceita-treguas-de-ano-novo-na-ucrania-e-troca-de-prisioneiros"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named sources, consulted on 11 December 2026. Not every detail was confirmed with a second independent source."
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "EU reaches preliminary agreement on new Russia sanctions",
+   "data": "2026-12-11",
+   "estado": "Preliminary agreement; approval expected",
+   "texto": [
+    "EU member-state ambassadors reached an understanding on a new Russia sanctions package. Euronews reports measures concerning banks, cryptocurrency platforms, ships and sporting participation under Russian symbols.",
+    "Formal approval is expected from foreign ministers on Monday 14 December. Preliminary agreement must be distinguished from legal acts entering into force. Applicable details depend on the texts officially adopted and published."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews",
+     "url": "https://pt.euronews.com/2026/12/11/uniao-europeia-aprova-novas-sancoes-contra-russia-bancos-soldados-e-atletas"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named sources, consulted on 11 December 2026. Not every detail was confirmed with a second independent source."
+   }
+  },
+  {
+   "seccao": "mundo",
+   "titulo": "Cyprus agreement envisages two new crossings between communities",
+   "data": "2026-12-11",
+   "estado": "Agreement announced; opening unconfirmed",
+   "texto": [
+    "António Guterres announced an agreement to open two new crossings on divided Cyprus. The understanding followed New York talks with the two sides’ leaders and forms part of confidence-building measures.",
+    "The proposed crossings are at Mia Milia and the Atenou–Pyroi–Aglantzia area. This summary did not confirm a public opening date. The measure may ease everyday contacts but is not a final agreement on the island’s reunification."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews",
+     "url": "https://pt.euronews.com/2026/12/11/chipre-acordo-para-dois-novos-pontos-de-passagem-apos-reuniao-em-nova-iorque"
+    },
+    {
+     "nome": "RTP",
+     "url": "https://www.rtp.pt/noticias/mundo/guterres-anuncia-novos-pontos-de-passagem-entre-as-duas-partes-da-ilha-dividida-de-chipre_n1784733"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named sources, consulted on 11 December 2026. Not every detail was confirmed with a second independent source."
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Government announces secondary-school reorganisation and English from year one",
+   "data": "2026-12-11",
+   "estado": "Changes announced; transition unconfirmed",
+   "texto": [
+    "The government announced the end of the current organisation of four scientific-humanities secondary courses and English teaching from the first school year. Minister Fernando Alexandre presented the changes after the Council of Ministers, according to RTP.",
+    "The stated goal is stronger learning and equal opportunities. The announcement does not automatically change each pupil’s situation today. This summary did not confirm the full timetable or transition rules; those details require official information before families and schools make decisions."
+   ],
+   "fontes": [
+    {
+     "nome": "RTP",
+     "url": "https://www.rtp.pt/noticias/pais/mudancas-na-educacao-governo-aprova-fim-dos-quatro-cursos-cientifico-humanisticos-do-secundario_n1784865"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named sources, consulted on 11 December 2026. Not every detail was confirmed with a second independent source."
+   },
+   "imagem": {
+    "commons": "Summer empty classroom, blackboard and flowers on tables, 2023.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Classroom in a 2023 photograph. Illustration; not identified as a school affected by the changes",
+    "legenda": "Classroom in a 2023 photograph. Illustration; not identified as a school affected by the changes"
+   },
+   "manchete": true
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Cyberattack affects Jogos Santa Casa’s digital channels",
+   "data": "2026-12-11",
+   "estado": "Report attributed to the source",
+   "texto": [
+    "A cyberattack affected Jogos Santa Casa’s website and application on Thursday. The organisation confirmed temporary unavailability and activation of response procedures in coordination with the competent authorities.",
+    "According to the statement cited by Euronews, records of completed operations were safeguarded. The attack’s nature, attribution and any personal-data compromise were not clarified. This edition did not confirm full restoration of services."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews",
+     "url": "https://pt.euronews.com/2026/12/11/jogos-santa-casa-alvo-de-ciberataque-apostas-estao-salvaguardadas"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named sources, consulted on 11 December 2026. Not every detail was confirmed with a second independent source."
+   },
+   "imagem": {
+    "commons": "Android Smartphones.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Android phones. Illustration of digital access; not the attacked application",
+    "legenda": "Android phones. Illustration of digital access; not the attacked application"
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "GRECO lifts its non-compliance procedure while five recommendations remain outstanding",
+   "data": "2026-12-11",
+   "estado": "GRECO assessment",
+   "texto": [
+    "Portugal is no longer subject to GRECO’s non-compliance procedure in this anti-corruption evaluation round. The Council of Europe body considers ten of fifteen recommendations on MPs, judges and prosecutors satisfactorily implemented.",
+    "The remaining five are partially implemented. Reservations include sanctions for lesser irregularities in asset declarations. Recognised progress does not mean weaknesses have disappeared or every recommendation has been fulfilled."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews",
+     "url": "https://pt.euronews.com/2026/12/11/corrupcao-ainda-faltam-sancoes-para-deputados-por-declaracoes-de-patrimonio-incompletas-ou"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named sources, consulted on 11 December 2026. Not every detail was confirmed with a second independent source."
+   }
+  },
+  {
+   "seccao": "portugal",
+   "titulo": "Porto fashion students exchange used clothes for food to support homeless people",
+   "data": "2026-12-11",
+   "estado": "Report attributed to the source",
+   "texto": [
+    "Porto fashion-school students organised an exchange of used clothing for food, according to an RTP report. The initiative aims to collect more than one hundred products for CASA, which supports people experiencing homelessness.",
+    "The collection target is an objective rather than a confirmed result. The proposal combines clothing reuse with food support in a local action. This summary did not confirm the final total, deadline or arrangements for further donations."
+   ],
+   "fontes": [
+    {
+     "nome": "RTP",
+     "url": "https://www.rtp.pt/noticias/pais/alunos-da-escola-de-moda-do-porto-trocam-pecas-de-roupa-usadas-por-alimentos_v1784848"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named sources, consulted on 11 December 2026. Not every detail was confirmed with a second independent source."
+   }
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "Hera shows Dimorphos aligned with its larger asteroid, though the pair remain separate",
+   "data": "2026-12-11",
+   "estado": "Images released by ESA",
+   "texto": [
+    "New Hera images show Dimorphos apparently sitting on Didymos. This is a perspective effect: the asteroids remain about one kilometre apart, ESA explains. The images were acquired on 7 December from approximately 27 kilometres away.",
+    "The mission investigates the effects of DART’s 2022 impact and aims to improve planetary-defence techniques. Observed shapes help study the surface and system evolution. Hypotheses about the smaller asteroid’s origin remain scientific interpretations rather than direct observations of its formation."
+   ],
+   "fontes": [
+    {
+     "nome": "ESA",
+     "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named sources, consulted on 11 December 2026. Not every detail was confirmed with a second independent source."
+   },
+   "imagem": {
+    "commons": "Last image showing all of Dimorphos by DART.png",
+    "tipo": "arquivo",
+    "alt": "Dimorphos seen by DART in 2022. Archive; not the new Hera image",
+    "legenda": "Dimorphos seen by DART in 2022. Archive; not the new Hera image"
+   }
+  },
+  {
+   "seccao": "espaco",
+   "titulo": "Air force links the luminous trail to a rocket-stage re-entry",
+   "data": "2026-12-10",
+   "estado": "Authorities’ probable identification",
+   "texto": [
+    "The luminous trail seen on Thursday night in northern Portugal and Galicia is thought to be linked to a Chinese rocket-stage re-entry. Portugal’s air force identifies the object as CZ-2F R/B with high probability, according to Euronews.",
+    "The assessment indicated that most material would burn up during re-entry and did not anticipate a significant surface-impact risk. These are conclusions attributed to authorities rather than identification from an isolated video. The consulted information recorded no associated incidents."
+   ],
+   "fontes": [
+    {
+     "nome": "Euronews",
+     "url": "https://pt.euronews.com/2026/12/11/restos-de-foguetao-chines-avistados-nos-ceus-de-portugal"
+    }
+   ],
+   "verificacao": {
+    "independentes": 1,
+    "nota": "Original summary of the named sources, consulted on 11 December 2026. Not every detail was confirmed with a second independent source."
+   }
+  }
+ ],
+ "cultura": [
+  {
+   "rubrica": "cinema",
+   "titulo": "“Club Kid”: when adult life acquires an unexpected responsibility",
+   "texto": [
+    "Jordan Firstman writes, directs and stars in the story of a New York club promoter who discovers he has a ten-year-old son. The Portuguese release took place on 10 December, according to RTP Antena 3. Their relationship changes the direction of this comedy-drama.",
+    "Sight and Sound highlights the humour, atmosphere and rapport between Firstman and Reggie Absolom. It also finds the portrait of the protagonist’s vulnerabilities incomplete. The invitation lies in the meeting of irreverence and care; the reservation concerns what remains unexplored in the character."
+   ],
+   "fontes": [
+    {
+     "nome": "antena3.rtp.pt",
+     "url": "https://antena3.rtp.pt/noticias/o-primeiro-filme-de-jordan-firstman-club-kid-estreia-hoje/"
+    },
+    {
+     "nome": "bfi.org.uk",
+     "url": "https://www.bfi.org.uk/sight-and-sound/reviews/club-kid-outrageously-funny-crowdpleaser"
+    },
+    {
+     "nome": "cinecartaz.publico.pt",
+     "url": "https://cinecartaz.publico.pt/filme/clube-kid-416278"
+    }
+   ],
+   "nota": "Spoiler-free analysis based on consulted reviews, without personal viewing. Rated M/16 by Cinecartaz. Portuguese release confirmed; check screenings with the exhibitor.",
+   "imagem": {
+    "commons": "35mm cinema projectors.jpg",
+    "tipo": "ilustrativa",
+    "alt": "35 mm projectors. Illustrative image; not a Club Kid still",
+    "legenda": "35 mm projectors. Illustrative image; not a Club Kid still"
+   }
+  },
+  {
+   "rubrica": "artista",
+   "titulo": "Hector Berlioz: an orchestra can tell stories too",
+   "texto": [
+    "Born on 11 December 1803, Hector Berlioz made the orchestra a space for dramatic imagination. In “Symphonie fantastique”, a musical idea returns transformed throughout a narrative. Timbre participates in the story as much as melody.",
+    "The French composer also wrote “Harold en Italie” and the opera “Les Troyens”. He was a conductor and critic as well as the author of an instrumentation treatise. His career helps us hear music as an arrangement of colours and contrasts rather than merely a succession of themes."
+   ],
+   "fontes": [
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Hector_Berlioz"
+    }
+   ],
+   "nota": "Biographical background; sources consulted on 11 December 2026.",
+   "imagem": {
+    "commons": "Félix Nadar 1820-1910 portraits Hector Berlioz.jpg",
+    "tipo": "arquivo",
+    "alt": "Hector Berlioz photographed by Félix Nadar. Archive image",
+    "legenda": "Hector Berlioz photographed by Félix Nadar. Archive image"
+   }
+  },
+  {
+   "rubrica": "sabias",
+   "titulo": "Did you know blue hour does not necessarily last an hour?",
+   "texto": [
+    "The expression describes a twilight period when ambient light takes on a blue hue. It can occur before sunrise or after sunset. Duration varies with latitude, season and viewing conditions.",
+    "In photography, the interval allows a still-luminous sky to be combined with artificial lighting. There is no universal minute for every city. Comparing pictures taken just minutes apart shows how quickly the balance between sky and buildings changes."
+   ],
+   "fontes": [
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Blue_hour"
+    }
+   ],
+   "nota": "Photography background; the term describes a condition rather than a fixed duration.",
+   "imagem": {
+    "commons": "Puente de Don Luis I, Oporto, Portugal, 2019-06-02, DD 29-31 HDR.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Dom Luís I Bridge and Porto during blue hour in 2019. Illustrative photograph",
+    "legenda": "Dom Luís I Bridge and Porto during blue hour in 2019. Illustrative photograph"
+   }
+  },
+  {
+   "rubrica": "movimento",
+   "titulo": "MIRA: photography and creation in dialogue with Campanhã",
+   "texto": [
+    "MIRA Galerias began in 2013 in former railway-related warehouses on Rua de Miraflor, Porto. Photographers Manuela Matos Monteiro and João Lafuente founded the project. MIRA FORUM combines exhibitions, books, discussions and other artistic languages.",
+    "Espaço MIRA focuses on contemporary art under José Maia’s artistic direction; MIRA performing arts began in 2017. Work with neighbours and local institutions forms part of its proposition. Programming remains active, but dates and visiting arrangements should be checked on the official website."
+   ],
+   "fontes": [
+    {
+     "nome": "miragalerias.net",
+     "url": "https://miragalerias.net/sobre/"
+    },
+    {
+     "nome": "miragalerias.net",
+     "url": "https://miragalerias.net/"
+    }
+   ],
+   "nota": "Origins and organisation according to the official presentation; free admission and daily opening are not presumed.",
+   "imagem": {
+    "commons": "Photobooks by Jason Eskenazi.jpg",
+    "tipo": "ilustrativa",
+    "alt": "Jason Eskenazi photobooks. Subject illustration; not a MIRA exhibition",
+    "legenda": "Jason Eskenazi photobooks. Subject illustration; not a MIRA exhibition"
+   }
+  }
+ ],
+ "preparada_em": "2026-12-11",
+ "reposicao": false,
+ "ia_credito": "OpenAI — ChatGPT/Codex",
+ "ia_so_rodape": true,
+ "em_2_minutos": [
+  {
+   "texto": "Government announces secondary-school reorganisation and English from year one",
+   "noticia": 13
+  },
+  {
+   "texto": "GitHub confirms exposure of enterprise customers’ administrative data",
+   "noticia": 1
+  },
+  {
+   "texto": "Sans AI seeks to hinder automated text collection without blocking every method",
+   "noticia": 4
+  },
+  {
+   "texto": "Trump announces proposed festive truces while Kyiv’s acceptance remains unconfirmed",
+   "noticia": 10
+  },
+  {
+   "texto": "GRECO lifts its non-compliance procedure while five recommendations remain outstanding",
+   "noticia": 15
+  },
+  {
+   "texto": "Hera shows Dimorphos aligned with its larger asteroid, though the pair remain separate",
+   "noticia": 17
+  }
+ ],
+ "linkedin_abertura": "Government announces secondary-school reorganisation and English from year one",
+ "resumo": "Government announces secondary-school reorganisation and English from year one. GitHub confirms exposure of enterprise customers’ administrative data.",
+ "agenda": [
+  {
+   "dia": "2026-12-11",
+   "eventos": [
+    {
+     "nome": "Batalha Christmas Market",
+     "descricao": "Crafts and seasonal offerings.",
+     "horario": "10:00 — closing time to be confirmed",
+     "tipo": "Culture",
+     "local": "Praça da Batalha",
+     "preco": "Free entry",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Check closing time and weather conditions."
+    },
+    {
+     "nome": "Quarteirão Aberto",
+     "descricao": "Artistic interventions and a neighbourhood route.",
+     "horario": "To be confirmed",
+     "tipo": "Culture",
+     "local": "Viga Galeria e Atelier, Rua de Oliveira Monteiro, 149",
+     "preco": "Free entry",
+     "url": "https://www.agenda-porto.pt/evento/quarteirao-aberto-1112/",
+     "ligacao": "Agenda Porto",
+     "nota": "Sources give conflicting times; confirm directly with the organiser."
+    },
+    {
+     "nome": "Marbling clay workshop — Nerikomi",
+     "descricao": "Ceramics workshop with Hossceramics.",
+     "horario": "17:00–19:00",
+     "tipo": "Culture",
+     "local": "The Alchemist, Rua Formosa, 325",
+     "preco": "€40",
+     "url": "https://www.agenda-porto.pt/en/evento/oficina-de-argila-marmoreada-nerikomi/",
+     "ligacao": "Agenda Porto",
+     "nota": "Ages 10+. Registration and availability to be confirmed; materials and firing included according to the source."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-12",
+   "eventos": [
+    {
+     "nome": "Batalha Christmas Market",
+     "descricao": "Crafts and seasonal offerings.",
+     "horario": "10:00 — closing time to be confirmed",
+     "tipo": "Culture",
+     "local": "Praça da Batalha",
+     "preco": "Free entry",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Check closing time and weather conditions."
+    },
+    {
+     "nome": "Marbling clay workshop — Nerikomi",
+     "descricao": "Ceramics workshop with Hossceramics.",
+     "horario": "15:00–17:00",
+     "tipo": "Culture",
+     "local": "The Alchemist, Rua Formosa, 325",
+     "preco": "€40",
+     "url": "https://www.agenda-porto.pt/en/evento/oficina-de-argila-marmoreada-nerikomi/",
+     "ligacao": "Agenda Porto",
+     "nota": "Ages 10+. Registration and availability to be confirmed; materials and firing included according to the source."
+    },
+    {
+     "nome": "Espelho Meu, Espelho Teu",
+     "descricao": "Performance-workshop for babies, children and families.",
+     "horario": "15:00 + 17:00",
+     "tipo": "Culture",
+     "local": "O LUGAR da Palmilha Dentada, Travessa das Águas, 125",
+     "preco": "Free entry",
+     "url": "https://www.agenda-porto.pt/evento/espelho-meu-espelho-teu-1212/",
+     "ligacao": "Agenda Porto",
+     "nota": "Check reservations and capacity."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-13",
+   "eventos": [
+    {
+     "nome": "Batalha Christmas Market",
+     "descricao": "Crafts and seasonal offerings.",
+     "horario": "10:00 — closing time to be confirmed",
+     "tipo": "Culture",
+     "local": "Praça da Batalha",
+     "preco": "Free entry",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Check closing time and weather conditions."
+    },
+    {
+     "nome": "Alice Neel",
+     "descricao": "Painting and portrait exhibition.",
+     "horario": "10:00–19:00",
+     "tipo": "Culture",
+     "local": "Museu de Serralves",
+     "preco": "To be confirmed",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-alice-neel/",
+     "ligacao": "Serralves",
+     "nota": "Museum admission ticket; price to be confirmed. Winter opening hours, subject to change."
+    },
+    {
+     "nome": "Simetrias Ocultas em Muros de Vidro",
+     "descricao": "Guided tour of the diatom exhibition.",
+     "horario": "11:00",
+     "tipo": "Culture",
+     "local": "Serralves; encontro na bilheteira exterior",
+     "preco": "€12 Portugal resident / €15 non-resident; children up to 12 free",
+     "url": "https://www.serralves.pt/atividades-serralves/1312-visita-guiada-a-exposicao-simetrias-ocultas-em-muros-de-vidro/",
+     "ligacao": "Serralves",
+     "nota": "Other discounts on the source page; check booking."
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-14",
+   "eventos": [
+    {
+     "nome": "Batalha Christmas Market",
+     "descricao": "Crafts and seasonal offerings.",
+     "horario": "10:00 — closing time to be confirmed",
+     "tipo": "Culture",
+     "local": "Praça da Batalha",
+     "preco": "Free entry",
+     "url": "https://www.timeout.pt/porto/pt/compras/mercado-de-natal-na-praca-da-batalha",
+     "ligacao": "Time Out Porto",
+     "nota": "Check closing time and weather conditions."
+    },
+    {
+     "nome": "Alice Neel",
+     "descricao": "Painting and portrait exhibition.",
+     "horario": "10:00–18:00",
+     "tipo": "Culture",
+     "local": "Museu de Serralves",
+     "preco": "To be confirmed",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-alice-neel/",
+     "ligacao": "Serralves",
+     "nota": "Museum admission ticket; price to be confirmed. Winter opening hours, subject to change."
+    },
+    {
+     "nome": "Lee Ufan — Fragmentos do Infinito",
+     "descricao": "Painting and sculpture in dialogue with space.",
+     "horario": "10:00–18:00",
+     "tipo": "Culture",
+     "local": "Casa e Parque de Serralves",
+     "preco": "To be confirmed",
+     "url": "https://www.serralves.pt/ciclo-serralves/2607-lee-ufan/",
+     "ligacao": "Serralves",
+     "nota": "Check the ticket and price covering these spaces."
+    }
+   ]
+  }
+ ],
+ "agenda_aviso": "Programme consulted on 11 December 2026. Check times, tickets and capacity with the sources. Quarteirão Aberto has conflicting times in the consulted pages; confirm directly with the organiser.",
+ "acompanhar": [
+  {
+   "quando": "2026-12-13",
+   "texto": "Serralves tour of “Simetrias Ocultas em Muros de Vidro”, 11:00; check booking.",
+   "ancora": "agenda"
+  },
+  {
+   "quando": "2026-12-14",
+   "texto": "Expected formal approval of the EU Russia sanctions package.",
+   "noticia": 11
+  },
+  {
+   "quando": "2026-12-14",
+   "texto": "Alice Neel and Lee Ufan exhibitions at Serralves; check admission arrangements.",
+   "ancora": "agenda"
+  }
+ ]
+}
